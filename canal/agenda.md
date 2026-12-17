@@ -7,3 +7,6 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 |---|---|---|---|---|---|
 | 2026-12-18 | #001 Kodak | P1byFoe95ZM | eDzHHSrHwwI | D4r6K1AWZaA | 80BSrikToxo |
 | 2026-12-19 | #002 Blockbuster | 8NfBR8B1pQc | gyczAxA2ljU | BSAoY86GoLE | HxMhLGJn7m0 |
+
+Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
+Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.

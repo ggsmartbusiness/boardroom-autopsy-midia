@@ -1,14 +1,37 @@
-# Rotina noturna de produção (um caso por noite)
+# Rotina noturna de produção
 
-Objetivo: produzir e agendar no YouTube o próximo caso de `canal/casos.md` para a primeira data livre de `canal/agenda.md`
-(1 longo com mais de 10 min + 3 shorts com mais de 1 min). Tudo sobe **privado com publishAt**; a pessoa revisa de manhã.
+Roda todo dia às 05:17 (Brasília), logo depois da cota grátis do Gemini TTS renovar. Cada rodada faz **um trabalho** (veja "Qual trabalho fazer hoje").
+Tudo sobe **privado com publishAt**; a pessoa revisa de manhã. Datas e IDs ficam em `canal/agenda.md`.
+
+## Calendário (decidido em 17/12/2026)
+- **Fase diária, até 24/12/2026:** 1 longo (~13-14 min, ~2.100 palavras) + 3 shorts por dia, os 3 sobre o longo do dia.
+- **Fase semanal, a partir de 26/12/2026:** 1 longo por semana, **sábado às 13:00**, com **20 a 25 min (~3.300 palavras)**, mais caprichado
+  (mais capítulos, mais variedade de cenas, mais imagens de arquivo). Shorts continuam **3 por dia, todos os dias**.
+  - Os shorts de cada dia levam para um longo já publicado: de preferência o longo semanal mais recente; entre 25/12 e 1/1, os longos da fase diária.
+  - No máximo 9 shorts por longo, e nunca dois shorts do mesmo quadro sobre o mesmo longo.
+  - Na descrição de cada short: "Full case on Boardroom Autopsy: Case #NNN · <Empresa>" e o link do longo (https://youtu.be/<id>).
+- **Quadros dos shorts (6, em rodízio; 3 diferentes por dia):**
+  1. The Fatal Decision: a decisão que matou a empresa.
+  2. By the Numbers: a queda contada em números.
+  3. Myth vs Fact: um mito popular sobre o caso e o que aconteceu de fato.
+  4. Who Killed It?: quem é o culpado, em 60 segundos (sem acusar de crime quem não foi condenado).
+  5. What Would You Do?: a decisão real vira pergunta para quem assiste; a resposta vem no fim.
+  6. Then vs Now: a empresa no auge comparada com hoje.
+  Dias pares do mês: quadros 1, 2, 3. Dias ímpares: 4, 5, 6. Horários: 15:00, 19:00 e 22:00 (Brasília), na ordem dos quadros.
+
+## Qual trabalho fazer hoje (uma rodada = um trabalho, nesta ordem de prioridade)
+1. **Fase diária** (datas até 24/12/2026): se a próxima data livre da agenda for até 24/12 e houver menos de 3 dias agendados à frente, produzir o caso inteiro dessa data (longo + 3 shorts).
+2. **Longo semanal:** se o próximo sábado (ou o seguinte, se o próximo já estiver feito) ainda não tiver longo e faltarem 7 dias ou menos, produzir esse longo (só o longo, sem shorts).
+3. **Shorts:** se houver menos de 3 dias com shorts agendados à frente, produzir os 3 shorts da próxima data sem shorts.
+4. Se nada disso faltar, não produzir nada e dizer isso no resumo.
+Se sobrar tempo e cota depois do trabalho, pode fazer o próximo da lista.
 
 ## Regras do canal (não negociáveis)
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
 - Contar a história da empresa. **Nunca** dar dica de investimento. Descrição termina com "Narration voice is AI-generated. Not financial advice."
 - Monetização primeiro: **variar** gancho, ordem dos capítulos, cenas, gráficos e transições a cada caso (regra de conteúdo inautêntico). Não copiar a estrutura do caso anterior. Casos "recentes" da fila: confirmar na web a situação atual da empresa.
-- Shorts = 3 quadros ligados ao longo do dia: s1 The Fatal Decision, s2 By the Numbers, s3 Myth vs Fact. Cada um com 1 min ou mais (~185 palavras).
-- Longo ~2.100 palavras (fica ~13-14 min com RATE 155–160). Fim promete o próximo caso da fila.
+- Shorts com 1 min ou mais (~185 palavras), quadros conforme o calendário acima.
+- Longo da fase diária ~2.100 palavras (~13-14 min com RATE 155–160); longo semanal ~3.300 palavras (20-25 min). Fim promete o próximo caso da fila.
   Motivo (estudo de 17/12): os vídeos do nicho que mais cresceram em 2026 têm 13 a 20 min, e duração maior rende mais horas assistidas para o YPP.
 - Títulos curtos de curiosidade, no padrão dos vídeos que mais performaram no nicho:
   "What Happened to X?", "Why Everyone Stopped Buying X", "How X Lost $N Billion", "The Collapse of X", "X's Fatal Mistake".
