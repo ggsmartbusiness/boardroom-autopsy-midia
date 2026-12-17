@@ -1,0 +1,7 @@
+__pycache__/
+casos/*/frames_*/
+casos/*/audio/
+casos/*/*.wav
+casos/*/*.mp4
+casos/*/*.log
+casos/*/tm_*.json

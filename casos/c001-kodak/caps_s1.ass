@@ -1,0 +1,68 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.34,C,,0,0,0,,One meeting.
+Dialogue: 0,0:00:01.38,0:00:02.50,C,,0,0,0,,One box.
+Dialogue: 0,0:00:02.57,0:00:03.44,C,,0,0,0,,One decision that
+Dialogue: 0,0:00:03.48,0:00:03.90,C,,0,0,0,,killed a
+Dialogue: 0,0:00:03.94,0:00:04.93,C,,0,0,0,,hundred-year-old
+Dialogue: 0,0:00:04.97,0:00:06.93,C,,0,0,0,,giant. Rochester, New
+Dialogue: 0,0:00:06.97,0:00:08.73,C,,0,0,0,,York, 1975.
+Dialogue: 0,0:00:09.04,0:00:09.97,C,,0,0,0,,A twenty-four-year-old
+Dialogue: 0,0:00:10.01,0:00:11.09,C,,0,0,0,,engineer named Steve
+Dialogue: 0,0:00:11.13,0:00:12.19,C,,0,0,0,,Sasson puts an
+Dialogue: 0,0:00:12.23,0:00:13.27,C,,0,0,0,,eight-pound box on the
+Dialogue: 0,0:00:13.31,0:00:13.97,C,,0,0,0,,table in front of
+Dialogue: 0,0:00:14.01,0:00:15.51,C,,0,0,0,,Kodak's executives.
+Dialogue: 0,0:00:15.92,0:00:16.78,C,,0,0,0,,It takes twenty-three
+Dialogue: 0,0:00:16.82,0:00:17.92,C,,0,0,0,,seconds to save one
+Dialogue: 0,0:00:17.96,0:00:18.89,C,,0,0,0,,black-and-white photo
+Dialogue: 0,0:00:18.93,0:00:20.24,C,,0,0,0,,onto a cassette tape.
+Dialogue: 0,0:00:20.38,0:00:20.92,C,,0,0,0,,It is the world's
+Dialogue: 0,0:00:20.96,0:00:22.08,C,,0,0,0,,first digital camera.
+Dialogue: 0,0:00:22.12,0:00:23.43,C,,0,0,0,,And the room has to
+Dialogue: 0,0:00:23.47,0:00:24.43,C,,0,0,0,,decide what to do with
+Dialogue: 0,0:00:24.47,0:00:25.72,C,,0,0,0,,it. Here's the
+Dialogue: 0,0:00:25.76,0:00:26.55,C,,0,0,0,,problem.
+Dialogue: 0,0:00:26.59,0:00:27.57,C,,0,0,0,,Kodak makes its money
+Dialogue: 0,0:00:27.61,0:00:28.77,C,,0,0,0,,from film.
+Dialogue: 0,0:00:28.95,0:00:29.86,C,,0,0,0,,Every photo anyone
+Dialogue: 0,0:00:29.90,0:00:30.76,C,,0,0,0,,takes means another
+Dialogue: 0,0:00:30.80,0:00:32.21,C,,0,0,0,,roll, more paper, more
+Dialogue: 0,0:00:32.25,0:00:33.65,C,,0,0,0,,chemicals, more cash
+Dialogue: 0,0:00:33.69,0:00:34.66,C,,0,0,0,,flowing to Rochester.
+Dialogue: 0,0:00:34.70,0:00:36.38,C,,0,0,0,,A camera that needs no
+Dialogue: 0,0:00:36.42,0:00:37.80,C,,0,0,0,,film is a camera that
+Dialogue: 0,0:00:37.84,0:00:39.16,C,,0,0,0,,doesn't need Kodak.
+Dialogue: 0,0:00:39.46,0:00:40.40,C,,0,0,0,,So the decision is
+Dialogue: 0,0:00:40.44,0:00:41.94,C,,0,0,0,,made. Not to destroy
+Dialogue: 0,0:00:41.98,0:00:43.59,C,,0,0,0,,it. To protect film
+Dialogue: 0,0:00:43.63,0:00:45.39,C,,0,0,0,,first. Patent it,
+Dialogue: 0,0:00:45.43,0:00:46.67,C,,0,0,0,,study it, and keep it
+Dialogue: 0,0:00:46.71,0:00:47.33,C,,0,0,0,,away from the main
+Dialogue: 0,0:00:47.37,0:00:48.42,C,,0,0,0,,business.
+Dialogue: 0,0:00:48.64,0:00:49.24,C,,0,0,0,,Sasson later
+Dialogue: 0,0:00:49.28,0:00:49.70,C,,0,0,0,,remembered the
+Dialogue: 0,0:00:49.74,0:00:50.79,C,,0,0,0,,reaction as:
+Dialogue: 0,0:00:50.84,0:00:52.00,C,,0,0,0,,that's cute, but don't
+Dialogue: 0,0:00:52.04,0:00:53.09,C,,0,0,0,,tell anyone.
+Dialogue: 0,0:00:53.65,0:00:54.27,C,,0,0,0,,Kodak would get a
+Dialogue: 0,0:00:54.31,0:00:54.97,C,,0,0,0,,written warning in
+Dialogue: 0,0:00:55.01,0:00:56.49,C,,0,0,0,,1981 that digital was
+Dialogue: 0,0:00:56.53,0:00:57.35,C,,0,0,0,,coming within about
+Dialogue: 0,0:00:57.39,0:00:58.44,C,,0,0,0,,ten years.
+Dialogue: 0,0:00:58.56,0:00:59.42,C,,0,0,0,,It would keep choosing
+Dialogue: 0,0:00:59.46,0:01:00.56,C,,0,0,0,,film anyway.
+Dialogue: 0,0:01:01.20,0:01:01.91,C,,0,0,0,,Thirty-seven years
+Dialogue: 0,0:01:01.95,0:01:02.99,C,,0,0,0,,after that meeting,
+Dialogue: 0,0:01:03.03,0:01:03.88,C,,0,0,0,,Kodak filed for
+Dialogue: 0,0:01:03.92,0:01:04.97,C,,0,0,0,,bankruptcy.
+Dialogue: 0,0:01:05.60,0:01:06.27,C,,0,0,0,,The future was on the
+Dialogue: 0,0:01:06.31,0:01:07.66,C,,0,0,0,,table. They chose the
+Dialogue: 0,0:01:07.70,0:01:09.56,C,,0,0,0,,past. Full case on
+Dialogue: 0,0:01:09.60,0:01:10.90,C,,0,0,0,,Boardroom Autopsy.
