@@ -1,0 +1,7 @@
+{
+ "mapa": {"name": "MAPA EM 1 MINUTO", "color": "#2f5e8c", "icon": ""},
+ "mito": {"name": "MITO OU BÍBLIA?", "color": "#a8452c", "icon": ""},
+ "comoera": {"name": "COMO ERA NA BÍBLIA", "color": "#7a5a2a", "icon": ""},
+ "existiu": {"name": "ISSO EXISTIU?", "color": "#1f3a63", "icon": ""},
+ "personagem": {"name": "PERSONAGEM EM 1 MINUTO", "color": "#5b3a6b", "icon": ""}
+}

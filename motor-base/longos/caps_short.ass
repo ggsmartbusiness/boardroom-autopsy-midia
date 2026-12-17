@@ -1,0 +1,60 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Special Elite,78,&H00FFFFFF,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,16,0,2,60,60,330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:01.39,C,,0,0,0,,A cinco quilômetros
+Dialogue: 0,0:00:01.43,0:00:02.31,C,,0,0,0,,do lugar onde Jesus
+Dialogue: 0,0:00:02.35,0:00:03.37,C,,0,0,0,,nasceu, havia um
+Dialogue: 0,0:00:03.41,0:00:04.25,C,,0,0,0,,morro feito à mão,
+Dialogue: 0,0:00:04.29,0:00:05.34,C,,0,0,0,,com um
+Dialogue: 0,0:00:05.43,0:00:05.95,C,,0,0,0,,palácio-fortaleza
+Dialogue: 0,0:00:05.99,0:00:06.69,C,,0,0,0,,dentro.
+Dialogue: 0,0:00:06.73,0:00:08.13,C,,0,0,0,,O dono era Herodes,
+Dialogue: 0,0:00:08.17,0:00:08.93,C,,0,0,0,,o Grande.
+Dialogue: 0,0:00:08.97,0:00:09.67,C,,0,0,0,,Herodes foi um dos
+Dialogue: 0,0:00:09.71,0:00:10.99,C,,0,0,0,,maiores construtores
+Dialogue: 0,0:00:11.03,0:00:12.08,C,,0,0,0,,da Antiguidade.
+Dialogue: 0,0:00:12.15,0:00:13.11,C,,0,0,0,,Ampliou o Templo de
+Dialogue: 0,0:00:13.15,0:00:14.27,C,,0,0,0,,Jerusalém, criou uma
+Dialogue: 0,0:00:14.31,0:00:15.35,C,,0,0,0,,cidade com porto no
+Dialogue: 0,0:00:15.39,0:00:16.47,C,,0,0,0,,mar aberto e ergueu
+Dialogue: 0,0:00:16.51,0:00:17.62,C,,0,0,0,,a fortaleza de
+Dialogue: 0,0:00:17.72,0:00:18.13,C,,0,0,0,,Massada.
+Dialogue: 0,0:00:18.17,0:00:19.03,C,,0,0,0,,Mas ele vivia com
+Dialogue: 0,0:00:19.07,0:00:19.83,C,,0,0,0,,medo de perder o
+Dialogue: 0,0:00:19.87,0:00:20.83,C,,0,0,0,,trono. Mandou matar
+Dialogue: 0,0:00:20.87,0:00:22.51,C,,0,0,0,,a esposa, Mariane, e
+Dialogue: 0,0:00:22.55,0:00:23.43,C,,0,0,0,,três dos próprios
+Dialogue: 0,0:00:23.47,0:00:24.25,C,,0,0,0,,filhos.
+Dialogue: 0,0:00:24.29,0:00:24.93,C,,0,0,0,,Conta-se que o
+Dialogue: 0,0:00:24.97,0:00:25.69,C,,0,0,0,,imperador Augusto
+Dialogue: 0,0:00:25.73,0:00:26.33,C,,0,0,0,,brincou:
+Dialogue: 0,0:00:26.37,0:00:27.39,C,,0,0,0,,é melhor ser o porco
+Dialogue: 0,0:00:27.43,0:00:28.17,C,,0,0,0,,de Herodes do que
+Dialogue: 0,0:00:28.21,0:00:29.31,C,,0,0,0,,filho dele, porque
+Dialogue: 0,0:00:29.35,0:00:30.31,C,,0,0,0,,Herodes, que seguia
+Dialogue: 0,0:00:30.35,0:00:31.13,C,,0,0,0,,a lei judaica, não
+Dialogue: 0,0:00:31.17,0:00:32.22,C,,0,0,0,,comia porco.
+Dialogue: 0,0:00:32.39,0:00:33.63,C,,0,0,0,,Agora imagina esse
+Dialogue: 0,0:00:33.67,0:00:34.51,C,,0,0,0,,rei ouvindo
+Dialogue: 0,0:00:34.55,0:00:35.07,C,,0,0,0,,estrangeiros
+Dialogue: 0,0:00:35.11,0:00:36.01,C,,0,0,0,,perguntarem:
+Dialogue: 0,0:00:36.05,0:00:37.09,C,,0,0,0,,onde está o rei dos
+Dialogue: 0,0:00:37.13,0:00:38.23,C,,0,0,0,,judeus que acabou de
+Dialogue: 0,0:00:38.27,0:00:39.21,C,,0,0,0,,nascer?
+Dialogue: 0,0:00:39.25,0:00:39.99,C,,0,0,0,,Segundo o Evangelho
+Dialogue: 0,0:00:40.03,0:00:40.81,C,,0,0,0,,de Mateus, foi
+Dialogue: 0,0:00:40.85,0:00:41.87,C,,0,0,0,,exatamente isso que
+Dialogue: 0,0:00:41.91,0:00:42.67,C,,0,0,0,,aconteceu.
+Dialogue: 0,0:00:42.71,0:00:43.53,C,,0,0,0,,E aquele bebê estava
+Dialogue: 0,0:00:43.57,0:00:44.37,C,,0,0,0,,num vilarejo que
+Dialogue: 0,0:00:44.41,0:00:45.29,C,,0,0,0,,dava para ver do
+Dialogue: 0,0:00:45.33,0:00:46.40,C,,0,0,0,,alto do palácio.
+Dialogue: 0,0:00:46.57,0:00:47.23,C,,0,0,0,,O episódio completo,
+Dialogue: 0,0:00:47.27,0:00:48.69,C,,0,0,0,,com o mapa da Judeia
+Dialogue: 0,0:00:48.73,0:00:49.55,C,,0,0,0,,de Herodes, está no
+Dialogue: 0,0:00:49.59,0:00:50.64,C,,0,0,0,,canal.
