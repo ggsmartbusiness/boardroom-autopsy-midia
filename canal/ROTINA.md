@@ -6,9 +6,14 @@ Objetivo: produzir e agendar no YouTube o próximo caso de `canal/casos.md` para
 ## Regras do canal (não negociáveis)
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
 - Contar a história da empresa. **Nunca** dar dica de investimento. Descrição termina com "Narration voice is AI-generated. Not financial advice."
-- Monetização primeiro: **variar** gancho, ordem dos capítulos, cenas, gráficos e transições a cada caso (regra de conteúdo inautêntico). Não copiar a estrutura do caso anterior.
+- Monetização primeiro: **variar** gancho, ordem dos capítulos, cenas, gráficos e transições a cada caso (regra de conteúdo inautêntico). Não copiar a estrutura do caso anterior. Casos "recentes" da fila: confirmar na web a situação atual da empresa.
 - Shorts = 3 quadros ligados ao longo do dia: s1 The Fatal Decision, s2 By the Numbers, s3 Myth vs Fact. Cada um com 1 min ou mais (~185 palavras).
-- Longo ~1.650 palavras (fica ~11 min com RATE 155–160). Fim promete o próximo caso da fila.
+- Longo ~2.100 palavras (fica ~13-14 min com RATE 155–160). Fim promete o próximo caso da fila.
+  Motivo (estudo de 17/12): os vídeos do nicho que mais cresceram em 2026 têm 13 a 20 min, e duração maior rende mais horas assistidas para o YPP.
+- Títulos curtos de curiosidade, no padrão dos vídeos que mais performaram no nicho:
+  "What Happened to X?", "Why Everyone Stopped Buying X", "How X Lost $N Billion", "The Collapse of X", "X's Fatal Mistake".
+  Até ~60 caracteres, nome da empresa no começo ou no meio, sem caixa alta excessiva. A capa diz outra coisa que o título (não repetir o texto).
+- Os primeiros 30 s do longo mostram a contradição central (o auge contra a queda) e prometem a resposta; nada de introdução do canal antes do gancho.
 - Todo número checado em fonte (busca na web) e registrado em `canal/roteiros/epNN-<caso>-fontes.md`. Sem fonte, reescrever sem o número.
 - Credenciais nunca em arquivo, memória, log ou mensagem.
 
