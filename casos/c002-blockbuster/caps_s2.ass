@@ -1,0 +1,74 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:01.79,C,,0,0,0,,Blockbuster's entire
+Dialogue: 0,0:00:01.83,0:00:03.31,C,,0,0,0,,collapse, told only in
+Dialogue: 0,0:00:03.35,0:00:04.40,C,,0,0,0,,numbers.
+Dialogue: 0,0:00:04.48,0:00:06.29,C,,0,0,0,,1985. The first
+Dialogue: 0,0:00:06.33,0:00:07.49,C,,0,0,0,,Blockbuster opens in
+Dialogue: 0,0:00:07.53,0:00:08.81,C,,0,0,0,,Dallas, Texas.
+Dialogue: 0,0:00:09.23,0:00:11.06,C,,0,0,0,,One. Roughly how many
+Dialogue: 0,0:00:11.10,0:00:12.22,C,,0,0,0,,new stores Blockbuster
+Dialogue: 0,0:00:12.26,0:00:13.49,C,,0,0,0,,opened per day at its
+Dialogue: 0,0:00:13.53,0:00:14.58,C,,0,0,0,,fastest.
+Dialogue: 0,0:00:15.23,0:00:16.31,C,,0,0,0,,Eight hundred million
+Dialogue: 0,0:00:16.35,0:00:17.31,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:17.35,0:00:17.94,C,,0,0,0,,What Blockbuster
+Dialogue: 0,0:00:17.98,0:00:19.21,C,,0,0,0,,collected in late fees
+Dialogue: 0,0:00:19.25,0:00:20.31,C,,0,0,0,,in the year 2000
+Dialogue: 0,0:00:20.35,0:00:22.48,C,,0,0,0,,alone. Fifty million
+Dialogue: 0,0:00:22.52,0:00:23.36,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:23.40,0:00:24.25,C,,0,0,0,,The price Netflix
+Dialogue: 0,0:00:24.29,0:00:25.16,C,,0,0,0,,asked when it offered
+Dialogue: 0,0:00:25.20,0:00:25.95,C,,0,0,0,,to sell itself to
+Dialogue: 0,0:00:25.99,0:00:26.82,C,,0,0,0,,Blockbuster that same
+Dialogue: 0,0:00:26.86,0:00:28.66,C,,0,0,0,,year. Blockbuster said
+Dialogue: 0,0:00:28.70,0:00:31.25,C,,0,0,0,,no. Nine thousand.
+Dialogue: 0,0:00:31.42,0:00:31.84,C,,0,0,0,,The number of
+Dialogue: 0,0:00:31.88,0:00:32.79,C,,0,0,0,,Blockbuster stores at
+Dialogue: 0,0:00:32.83,0:00:34.67,C,,0,0,0,,the peak in 2004.
+Dialogue: 0,0:00:35.18,0:00:37.02,C,,0,0,0,,Six billion dollars.
+Dialogue: 0,0:00:37.12,0:00:38.09,C,,0,0,0,,Blockbuster's yearly
+Dialogue: 0,0:00:38.13,0:00:39.57,C,,0,0,0,,revenue at the top.
+Dialogue: 0,0:00:40.01,0:00:41.18,C,,0,0,0,,Two million.
+Dialogue: 0,0:00:41.48,0:00:42.05,C,,0,0,0,,Subscribers to
+Dialogue: 0,0:00:42.09,0:00:42.86,C,,0,0,0,,Blockbuster's own
+Dialogue: 0,0:00:42.90,0:00:43.82,C,,0,0,0,,online service by the
+Dialogue: 0,0:00:43.86,0:00:45.32,C,,0,0,0,,end of 2006.
+Dialogue: 0,0:00:45.45,0:00:46.13,C,,0,0,0,,It was catching
+Dialogue: 0,0:00:46.17,0:00:47.22,C,,0,0,0,,Netflix.
+Dialogue: 0,0:00:47.50,0:00:49.23,C,,0,0,0,,Fifty-five thousand.
+Dialogue: 0,0:00:49.33,0:00:49.97,C,,0,0,0,,The subscribers
+Dialogue: 0,0:00:50.01,0:00:51.36,C,,0,0,0,,Netflix lost in one
+Dialogue: 0,0:00:51.40,0:00:52.99,C,,0,0,0,,quarter of 2007, while
+Dialogue: 0,0:00:53.03,0:00:53.66,C,,0,0,0,,Blockbuster was
+Dialogue: 0,0:00:53.70,0:00:54.75,C,,0,0,0,,attacking.
+Dialogue: 0,0:00:55.09,0:00:56.81,C,,0,0,0,,One billion dollars.
+Dialogue: 0,0:00:56.89,0:00:57.68,C,,0,0,0,,The debt Blockbuster
+Dialogue: 0,0:00:57.72,0:00:58.48,C,,0,0,0,,was carrying while it
+Dialogue: 0,0:00:58.52,0:01:00.83,C,,0,0,0,,tried. One dollar.
+Dialogue: 0,0:01:00.99,0:01:01.95,C,,0,0,0,,The price of a Redbox
+Dialogue: 0,0:01:01.99,0:01:02.67,C,,0,0,0,,rental that ate the
+Dialogue: 0,0:01:02.71,0:01:03.93,C,,0,0,0,,stores from below.
+Dialogue: 0,0:01:04.41,0:01:06.32,C,,0,0,0,,September 23, 2010.
+Dialogue: 0,0:01:06.40,0:01:07.30,C,,0,0,0,,Blockbuster files for
+Dialogue: 0,0:01:07.34,0:01:08.39,C,,0,0,0,,bankruptcy.
+Dialogue: 0,0:01:08.66,0:01:09.46,C,,0,0,0,,Three hundred and
+Dialogue: 0,0:01:09.50,0:01:10.33,C,,0,0,0,,twenty million
+Dialogue: 0,0:01:10.37,0:01:11.35,C,,0,0,0,,dollars.
+Dialogue: 0,0:01:11.39,0:01:12.11,C,,0,0,0,,What Dish paid for
+Dialogue: 0,0:01:12.15,0:01:13.20,C,,0,0,0,,what was left.
+Dialogue: 0,0:01:13.55,0:01:14.60,C,,0,0,0,,And one.
+Dialogue: 0,0:01:14.77,0:01:15.20,C,,0,0,0,,The number of
+Dialogue: 0,0:01:15.24,0:01:15.99,C,,0,0,0,,Blockbuster stores
+Dialogue: 0,0:01:16.03,0:01:17.67,C,,0,0,0,,still open today, in
+Dialogue: 0,0:01:17.71,0:01:18.82,C,,0,0,0,,Bend, Oregon.
+Dialogue: 0,0:01:19.23,0:01:20.15,C,,0,0,0,,Every number tells the
+Dialogue: 0,0:01:20.19,0:01:21.32,C,,0,0,0,,same story.
+Dialogue: 0,0:01:21.64,0:01:22.76,C,,0,0,0,,Full case on Boardroom
+Dialogue: 0,0:01:22.80,0:01:23.85,C,,0,0,0,,Autopsy.

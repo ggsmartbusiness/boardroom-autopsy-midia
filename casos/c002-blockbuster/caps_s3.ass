@@ -1,0 +1,66 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.17,C,,0,0,0,,You think you know why
+Dialogue: 0,0:00:01.21,0:00:02.48,C,,0,0,0,,Blockbuster died.
+Dialogue: 0,0:00:02.66,0:00:03.71,C,,0,0,0,,Let's check.
+Dialogue: 0,0:00:03.96,0:00:05.11,C,,0,0,0,,Myth number one:
+Dialogue: 0,0:00:05.15,0:00:05.94,C,,0,0,0,,Netflix killed
+Dialogue: 0,0:00:05.98,0:00:06.62,C,,0,0,0,,Blockbuster with
+Dialogue: 0,0:00:06.66,0:00:07.64,C,,0,0,0,,streaming.
+Dialogue: 0,0:00:07.68,0:00:08.80,C,,0,0,0,,Fact: Netflix
+Dialogue: 0,0:00:08.84,0:00:09.75,C,,0,0,0,,streaming launched in
+Dialogue: 0,0:00:09.79,0:00:11.62,C,,0,0,0,,2007 and it was tiny
+Dialogue: 0,0:00:11.66,0:00:12.49,C,,0,0,0,,at first.
+Dialogue: 0,0:00:12.53,0:00:13.22,C,,0,0,0,,Blockbuster was
+Dialogue: 0,0:00:13.26,0:00:14.46,C,,0,0,0,,already drowning in
+Dialogue: 0,0:00:14.50,0:00:15.20,C,,0,0,0,,around a billion
+Dialogue: 0,0:00:15.24,0:00:16.44,C,,0,0,0,,dollars of debt.
+Dialogue: 0,0:00:16.63,0:00:18.02,C,,0,0,0,,Cheap Redbox kiosks
+Dialogue: 0,0:00:18.06,0:00:19.20,C,,0,0,0,,were eating its stores
+Dialogue: 0,0:00:19.24,0:00:21.23,C,,0,0,0,,too. Myth number two:
+Dialogue: 0,0:00:21.27,0:00:22.12,C,,0,0,0,,Blockbuster never
+Dialogue: 0,0:00:22.16,0:00:23.57,C,,0,0,0,,tried to go online.
+Dialogue: 0,0:00:23.80,0:00:24.93,C,,0,0,0,,Fact: Blockbuster
+Dialogue: 0,0:00:24.97,0:00:25.89,C,,0,0,0,,Online launched in
+Dialogue: 0,0:00:25.93,0:00:27.64,C,,0,0,0,,2004 and reached
+Dialogue: 0,0:00:27.68,0:00:28.45,C,,0,0,0,,around two million
+Dialogue: 0,0:00:28.49,0:00:29.49,C,,0,0,0,,subscribers.
+Dialogue: 0,0:00:29.53,0:00:31.31,C,,0,0,0,,Its Total Access plan,
+Dialogue: 0,0:00:31.35,0:00:32.26,C,,0,0,0,,return discs in any
+Dialogue: 0,0:00:32.30,0:00:33.56,C,,0,0,0,,store, was so good
+Dialogue: 0,0:00:33.60,0:00:34.55,C,,0,0,0,,that Netflix lost
+Dialogue: 0,0:00:34.59,0:00:35.47,C,,0,0,0,,subscribers in one
+Dialogue: 0,0:00:35.51,0:00:36.99,C,,0,0,0,,quarter of 2007.
+Dialogue: 0,0:00:37.43,0:00:38.39,C,,0,0,0,,Myth number three:
+Dialogue: 0,0:00:38.43,0:00:39.26,C,,0,0,0,,Blockbuster was too
+Dialogue: 0,0:00:39.30,0:00:40.36,C,,0,0,0,,greedy to drop late
+Dialogue: 0,0:00:40.40,0:00:41.85,C,,0,0,0,,fees. Fact:
+Dialogue: 0,0:00:41.89,0:00:42.51,C,,0,0,0,,It dropped them in
+Dialogue: 0,0:00:42.55,0:00:44.19,C,,0,0,0,,2005, and it cost
+Dialogue: 0,0:00:44.23,0:00:45.09,C,,0,0,0,,hundreds of millions
+Dialogue: 0,0:00:45.13,0:00:46.43,C,,0,0,0,,of dollars in revenue.
+Dialogue: 0,0:00:47.02,0:00:47.82,C,,0,0,0,,Myth number four:
+Dialogue: 0,0:00:47.86,0:00:48.52,C,,0,0,0,,Blockbuster is
+Dialogue: 0,0:00:48.56,0:00:49.82,C,,0,0,0,,completely gone.
+Dialogue: 0,0:00:49.94,0:00:51.26,C,,0,0,0,,Fact: One store is
+Dialogue: 0,0:00:51.30,0:00:52.50,C,,0,0,0,,still open, in Bend,
+Dialogue: 0,0:00:52.54,0:00:53.99,C,,0,0,0,,Oregon, and it is now
+Dialogue: 0,0:00:54.03,0:00:55.30,C,,0,0,0,,a tourist attraction.
+Dialogue: 0,0:00:55.78,0:00:56.71,C,,0,0,0,,So what really killed
+Dialogue: 0,0:00:56.75,0:00:57.80,C,,0,0,0,,Blockbuster?
+Dialogue: 0,0:00:58.00,0:00:58.99,C,,0,0,0,,A board that looked at
+Dialogue: 0,0:00:59.03,0:01:00.41,C,,0,0,0,,an expensive comeback,
+Dialogue: 0,0:01:00.45,0:01:01.40,C,,0,0,0,,and chose to protect
+Dialogue: 0,0:01:01.44,0:01:02.84,C,,0,0,0,,the stores instead.
+Dialogue: 0,0:01:02.99,0:01:03.95,C,,0,0,0,,The fatal mistake was
+Dialogue: 0,0:01:03.99,0:01:05.08,C,,0,0,0,,not the laugh.
+Dialogue: 0,0:01:05.12,0:01:06.38,C,,0,0,0,,It was quitting while
+Dialogue: 0,0:01:06.42,0:01:07.47,C,,0,0,0,,it was winning.
+Dialogue: 0,0:01:07.73,0:01:08.00,C,,0,0,0,,Full case on Boardroom
+Dialogue: 0,0:01:09.04,0:01:10.09,C,,0,0,0,,Autopsy.
