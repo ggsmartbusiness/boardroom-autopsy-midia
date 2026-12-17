@@ -1,0 +1,9 @@
+# Agenda de publicação (atualizar a cada caso agendado)
+Horários (Brasília): longo 13:00 · Fatal Decision 15:00 · By the Numbers 19:00 · Myth vs Fact 22:00.
+Em UTC durante o horário padrão dos EUA (até 8/3/2027): 16:00, 18:00, 22:00 e 01:00 do dia seguinte.
+A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de Brasília, salvo decisão nova.
+
+| Data | Caso | Longo | Short 1 | Short 2 | Short 3 |
+|---|---|---|---|---|---|
+| 2026-12-18 | #001 Kodak | P1byFoe95ZM | eDzHHSrHwwI | D4r6K1AWZaA | 80BSrikToxo |
+| 2026-12-19 | #002 Blockbuster | 8NfBR8B1pQc | gyczAxA2ljU | BSAoY86GoLE | HxMhLGJn7m0 |
