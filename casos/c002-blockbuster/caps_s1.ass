@@ -1,0 +1,72 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.38,C,,0,0,0,,The worst business
+Dialogue: 0,0:00:01.42,0:00:02.02,C,,0,0,0,,decision of the
+Dialogue: 0,0:00:02.06,0:00:03.17,C,,0,0,0,,century did not happen
+Dialogue: 0,0:00:03.21,0:00:04.07,C,,0,0,0,,in 2000.
+Dialogue: 0,0:00:04.11,0:00:06.09,C,,0,0,0,,It happened in 2007.
+Dialogue: 0,0:00:06.25,0:00:06.73,C,,0,0,0,,Everyone knows the
+Dialogue: 0,0:00:06.77,0:00:07.53,C,,0,0,0,,first part.
+Dialogue: 0,0:00:07.57,0:00:08.80,C,,0,0,0,,In 2000, Netflix
+Dialogue: 0,0:00:08.84,0:00:09.63,C,,0,0,0,,offered to sell itself
+Dialogue: 0,0:00:09.67,0:00:10.47,C,,0,0,0,,to Blockbuster for
+Dialogue: 0,0:00:10.51,0:00:11.83,C,,0,0,0,,fifty million dollars.
+Dialogue: 0,0:00:11.87,0:00:13.21,C,,0,0,0,,Blockbuster said no.
+Dialogue: 0,0:00:13.25,0:00:13.88,C,,0,0,0,,Big mistake.
+Dialogue: 0,0:00:13.92,0:00:15.72,C,,0,0,0,,But not the fatal one.
+Dialogue: 0,0:00:15.76,0:00:16.81,C,,0,0,0,,Because Blockbuster
+Dialogue: 0,0:00:16.85,0:00:17.90,C,,0,0,0,,fought back.
+Dialogue: 0,0:00:18.18,0:00:19.41,C,,0,0,0,,In 2004, it launched
+Dialogue: 0,0:00:19.45,0:00:20.64,C,,0,0,0,,its own DVD-by-mail
+Dialogue: 0,0:00:20.68,0:00:21.26,C,,0,0,0,,service.
+Dialogue: 0,0:00:21.30,0:00:22.54,C,,0,0,0,,In 2005, it killed
+Dialogue: 0,0:00:22.58,0:00:23.61,C,,0,0,0,,late fees.
+Dialogue: 0,0:00:23.65,0:00:24.95,C,,0,0,0,,In 2006, it launched
+Dialogue: 0,0:00:24.99,0:00:26.33,C,,0,0,0,,Total Access:
+Dialogue: 0,0:00:26.37,0:00:27.71,C,,0,0,0,,rent online, then swap
+Dialogue: 0,0:00:27.75,0:00:28.44,C,,0,0,0,,your disc at any
+Dialogue: 0,0:00:28.48,0:00:29.48,C,,0,0,0,,Blockbuster store,
+Dialogue: 0,0:00:29.52,0:00:30.57,C,,0,0,0,,instantly.
+Dialogue: 0,0:00:30.65,0:00:31.63,C,,0,0,0,,Netflix could not
+Dialogue: 0,0:00:31.67,0:00:32.76,C,,0,0,0,,match that.
+Dialogue: 0,0:00:33.05,0:00:34.58,C,,0,0,0,,In 2007, Netflix was
+Dialogue: 0,0:00:34.62,0:00:35.48,C,,0,0,0,,actually losing
+Dialogue: 0,0:00:35.52,0:00:36.15,C,,0,0,0,,subscribers.
+Dialogue: 0,0:00:36.19,0:00:37.30,C,,0,0,0,,Blockbuster was
+Dialogue: 0,0:00:37.34,0:00:38.31,C,,0,0,0,,winning.
+Dialogue: 0,0:00:38.35,0:00:39.53,C,,0,0,0,,But the comeback was
+Dialogue: 0,0:00:39.57,0:00:40.63,C,,0,0,0,,expensive, and
+Dialogue: 0,0:00:40.67,0:00:41.81,C,,0,0,0,,Blockbuster had around
+Dialogue: 0,0:00:41.85,0:00:42.65,C,,0,0,0,,a billion dollars of
+Dialogue: 0,0:00:42.69,0:00:44.07,C,,0,0,0,,debt. An activist
+Dialogue: 0,0:00:44.11,0:00:45.37,C,,0,0,0,,investor, Carl Icahn,
+Dialogue: 0,0:00:45.41,0:00:46.45,C,,0,0,0,,fought the CEO on the
+Dialogue: 0,0:00:46.49,0:00:48.60,C,,0,0,0,,board. The CEO who led
+Dialogue: 0,0:00:48.64,0:00:49.43,C,,0,0,0,,the comeback, John
+Dialogue: 0,0:00:49.47,0:00:52.01,C,,0,0,0,,Antioco, left in 2007.
+Dialogue: 0,0:00:52.38,0:00:53.23,C,,0,0,0,,The new CEO made the
+Dialogue: 0,0:00:53.27,0:00:54.34,C,,0,0,0,,fatal decision:
+Dialogue: 0,0:00:54.38,0:00:55.38,C,,0,0,0,,stop spending on
+Dialogue: 0,0:00:55.42,0:00:56.79,C,,0,0,0,,online, and focus on
+Dialogue: 0,0:00:56.83,0:00:57.88,C,,0,0,0,,the stores.
+Dialogue: 0,0:00:58.19,0:00:58.81,C,,0,0,0,,Three years later,
+Dialogue: 0,0:00:58.85,0:00:59.89,C,,0,0,0,,Redbox kiosks and
+Dialogue: 0,0:00:59.93,0:01:01.00,C,,0,0,0,,Netflix streaming had
+Dialogue: 0,0:01:01.04,0:01:02.53,C,,0,0,0,,emptied those stores.
+Dialogue: 0,0:01:02.66,0:01:03.75,C,,0,0,0,,In September 2010,
+Dialogue: 0,0:01:03.79,0:01:04.65,C,,0,0,0,,Blockbuster went
+Dialogue: 0,0:01:04.69,0:01:05.74,C,,0,0,0,,bankrupt.
+Dialogue: 0,0:01:05.83,0:01:06.47,C,,0,0,0,,They did not lose
+Dialogue: 0,0:01:06.51,0:01:07.20,C,,0,0,0,,because they missed
+Dialogue: 0,0:01:07.24,0:01:08.15,C,,0,0,0,,the future.
+Dialogue: 0,0:01:08.19,0:01:09.07,C,,0,0,0,,They lost because they
+Dialogue: 0,0:01:09.11,0:01:09.91,C,,0,0,0,,quit while they were
+Dialogue: 0,0:01:09.95,0:01:10.93,C,,0,0,0,,winning.
+Dialogue: 0,0:01:10.97,0:01:12.08,C,,0,0,0,,Full case on Boardroom
+Dialogue: 0,0:01:12.12,0:01:13.17,C,,0,0,0,,Autopsy.

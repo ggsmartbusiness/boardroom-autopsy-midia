@@ -20,7 +20,7 @@ def access_token():
     return d["access_token"]
 def upload(video, meta, thumb=None, srt=None):
     m = json.load(open(meta)); tok = access_token()
-    status = {"privacyStatus": m.get("privacy", "private"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
+    status = {"privacyStatus": m.get("privacy", "private"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True, "publicStatsViewable": True}
     if m.get("publishAt"): status.update(privacyStatus="private", publishAt=m["publishAt"])
     body = {"snippet": {"title": m["title"], "description": m["description"], "tags": m.get("tags", []), "categoryId": m.get("categoryId", "27"), "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
     size = os.path.getsize(video)

@@ -412,8 +412,30 @@ def ic_pill(col=None):
 def ic_flask(col=None):
     im, d = _cv(320, 420); d.polygon([(120, 20), (200, 20), (200, 160), (300, 400), (20, 400), (120, 160)], fill=(60, 110, 140, 255), outline=PAPER + (255,))
     d.polygon([(70, 290), (250, 290), (300, 400), (20, 400)], fill=GREEN + (255,)); return im
+def ic_store(col=None):
+    im, d = _cv(640, 460); B = (24, 60, 140); Y = (240, 196, 40)
+    d.rectangle([20, 120, 620, 450], fill=(40, 44, 54, 255), outline=GREY + (255,), width=6); d.rectangle([20, 40, 620, 130], fill=B + (255,))
+    d.text((320, 85), "VIDEO", font=font(AB, 60), fill=Y + (255,), anchor="mm")
+    for x in (60, 250, 440): d.rectangle([x, 170, x + 140, 330], fill=(60, 110, 140, 255))
+    d.rectangle([270, 340, 370, 450], fill=(30, 32, 40, 255)); d.rectangle([20, 440, 620, 452], fill=Y + (255,)); return im
+def ic_dvd(col=None):
+    im, d = _cv(360, 360); d.ellipse([10, 10, 350, 350], fill=(200, 205, 215, 255)); d.ellipse([40, 40, 320, 320], fill=(150, 170, 200, 255))
+    d.ellipse([150, 150, 210, 210], fill=(0, 0, 0, 0)); d.ellipse([140, 140, 220, 220], outline=PAPER + (255,), width=6); d.arc([60, 60, 300, 300], 200, 250, fill=PAPER + (255,), width=10)
+    im2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); im2.paste(im, (0, 0), im); dd = ImageDraw.Draw(im2); dd.ellipse([160, 160, 200, 200], fill=(0, 0, 0, 0)); return im2
+def ic_envelope(col=None):
+    im, d = _cv(520, 340); c = col or RED; d.rectangle([10, 10, 510, 330], fill=c + (255,)); d.line([(10, 10), (260, 190), (510, 10)], fill=(150, 30, 20, 255), width=8)
+    d.text((260, 270), "DVD BY MAIL", font=font(PB, 32), fill=PAPER + (255,), anchor="mm"); return im
+def ic_kiosk(col=None):
+    im, d = _cv(320, 560); c = col or RED; d.rounded_rectangle([20, 10, 300, 550], radius=16, fill=c + (255,)); d.rectangle([60, 80, 260, 230], fill=(30, 34, 42, 255))
+    d.text((160, 155), "$1", font=font(AB, 90), fill=GOLD + (255,), anchor="mm"); d.rectangle([90, 280, 230, 300], fill=INK + (255,)); d.rectangle([60, 360, 260, 520], fill=(150, 30, 20, 255)); return im
+def ic_play(col=None):
+    im, d = _cv(560, 380); d.rounded_rectangle([10, 10, 550, 330], radius=24, fill=(30, 34, 42, 255), outline=PAPER + (255,), width=8)
+    d.polygon([(230, 100), (230, 240), (350, 170)], fill=(col or RED) + (255,)); d.rectangle([200, 340, 360, 370], fill=GREY + (255,)); return im
+def ic_clock(col=None):
+    im, d = _cv(360, 360); c = col or RED; d.ellipse([10, 10, 350, 350], fill=(40, 44, 54, 255), outline=c + (255,), width=14)
+    d.line([(180, 180), (180, 70)], fill=PAPER + (255,), width=12); d.line([(180, 180), (260, 220)], fill=PAPER + (255,), width=12); d.text((180, 290), "LATE", font=font(AB, 40), fill=c + (255,), anchor="mm"); return im
 ICONS = {"film": ic_film, "camera75": ic_camera75, "cassette": ic_cassette, "phone": ic_phone, "dollar": ic_dollar, "building": ic_building, "booth": ic_booth,
-         "patent": ic_patent, "brownie": ic_brownie, "box1888": ic_box1888, "tv": ic_tv, "pill": ic_pill, "flask": ic_flask}
+         "patent": ic_patent, "brownie": ic_brownie, "box1888": ic_box1888, "tv": ic_tv, "pill": ic_pill, "flask": ic_flask, "store": ic_store, "dvd": ic_dvd, "envelope": ic_envelope, "kiosk": ic_kiosk, "play": ic_play, "clock": ic_clock}
 
 # ---------------- cenas, câmera e transições ----------------
 class Scene:
