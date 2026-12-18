@@ -1,0 +1,65 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:01.47,C,,0,0,0,,You think you know why
+Dialogue: 0,0:00:01.51,0:00:02.98,C,,0,0,0,,Nokia disappeared.
+Dialogue: 0,0:00:03.02,0:00:03.99,C,,0,0,0,,Let's check.
+Dialogue: 0,0:00:04.03,0:00:05.16,C,,0,0,0,,Myth number one:
+Dialogue: 0,0:00:05.20,0:00:07.16,C,,0,0,0,,Nokia is dead, gone,
+Dialogue: 0,0:00:07.20,0:00:08.19,C,,0,0,0,,finished.
+Dialogue: 0,0:00:08.23,0:00:09.90,C,,0,0,0,,Fact: Nokia sold its
+Dialogue: 0,0:00:09.94,0:00:10.94,C,,0,0,0,,phone business, not
+Dialogue: 0,0:00:10.98,0:00:11.83,C,,0,0,0,,the company.
+Dialogue: 0,0:00:11.87,0:00:12.77,C,,0,0,0,,It kept its network
+Dialogue: 0,0:00:12.81,0:00:13.65,C,,0,0,0,,business and is one of
+Dialogue: 0,0:00:13.69,0:00:14.61,C,,0,0,0,,the biggest makers of
+Dialogue: 0,0:00:14.65,0:00:16.00,C,,0,0,0,,5G base stations in
+Dialogue: 0,0:00:16.04,0:00:17.09,C,,0,0,0,,the world.
+Dialogue: 0,0:00:17.36,0:00:18.46,C,,0,0,0,,Myth number two:
+Dialogue: 0,0:00:18.50,0:00:19.67,C,,0,0,0,,Nokia never saw the
+Dialogue: 0,0:00:19.71,0:00:20.81,C,,0,0,0,,iPhone coming.
+Dialogue: 0,0:00:20.90,0:00:22.06,C,,0,0,0,,Fact: According to
+Dialogue: 0,0:00:22.10,0:00:23.15,C,,0,0,0,,former employees,
+Dialogue: 0,0:00:23.19,0:00:23.84,C,,0,0,0,,Nokia had
+Dialogue: 0,0:00:23.88,0:00:24.49,C,,0,0,0,,internet-ready
+Dialogue: 0,0:00:24.53,0:00:25.63,C,,0,0,0,,touchscreen prototypes
+Dialogue: 0,0:00:25.67,0:00:27.62,C,,0,0,0,,years before 2007.
+Dialogue: 0,0:00:27.66,0:00:28.53,C,,0,0,0,,It chose not to launch
+Dialogue: 0,0:00:28.57,0:00:29.39,C,,0,0,0,,them, partly because
+Dialogue: 0,0:00:29.43,0:00:30.14,C,,0,0,0,,they were expensive to
+Dialogue: 0,0:00:30.18,0:00:31.63,C,,0,0,0,,make. Myth number
+Dialogue: 0,0:00:31.67,0:00:32.99,C,,0,0,0,,three: Microsoft
+Dialogue: 0,0:00:33.03,0:00:34.09,C,,0,0,0,,killed Nokia.
+Dialogue: 0,0:00:34.36,0:00:35.91,C,,0,0,0,,Fact: Nokia's share of
+Dialogue: 0,0:00:35.95,0:00:36.65,C,,0,0,0,,the phone market was
+Dialogue: 0,0:00:36.69,0:00:37.90,C,,0,0,0,,already falling, from
+Dialogue: 0,0:00:37.94,0:00:38.90,C,,0,0,0,,about forty percent in
+Dialogue: 0,0:00:38.94,0:00:40.43,C,,0,0,0,,2008 to thirty-one
+Dialogue: 0,0:00:40.47,0:00:41.12,C,,0,0,0,,percent at the end of
+Dialogue: 0,0:00:41.16,0:00:42.48,C,,0,0,0,,2010, before the
+Dialogue: 0,0:00:42.52,0:00:43.64,C,,0,0,0,,Microsoft deal.
+Dialogue: 0,0:00:43.99,0:00:45.14,C,,0,0,0,,Myth number four:
+Dialogue: 0,0:00:45.18,0:00:46.30,C,,0,0,0,,Nokia was always a
+Dialogue: 0,0:00:46.34,0:00:47.43,C,,0,0,0,,phone company.
+Dialogue: 0,0:00:47.62,0:00:48.90,C,,0,0,0,,Fact: It started in
+Dialogue: 0,0:00:48.94,0:00:50.63,C,,0,0,0,,1865 as a wood pulp
+Dialogue: 0,0:00:50.67,0:00:51.79,C,,0,0,0,,mill, and for decades
+Dialogue: 0,0:00:51.83,0:00:53.00,C,,0,0,0,,it made paper, rubber
+Dialogue: 0,0:00:53.04,0:00:54.25,C,,0,0,0,,boots, tires and
+Dialogue: 0,0:00:54.29,0:00:55.34,C,,0,0,0,,cables.
+Dialogue: 0,0:00:55.43,0:00:56.59,C,,0,0,0,,So what really killed
+Dialogue: 0,0:00:56.63,0:00:57.75,C,,0,0,0,,Nokia's phones?
+Dialogue: 0,0:00:58.06,0:00:58.64,C,,0,0,0,,Researchers who
+Dialogue: 0,0:00:58.68,0:00:59.62,C,,0,0,0,,interviewed dozens of
+Dialogue: 0,0:00:59.66,0:01:00.92,C,,0,0,0,,Nokia insiders found
+Dialogue: 0,0:01:00.96,0:01:02.54,C,,0,0,0,,fear. Managers were
+Dialogue: 0,0:01:02.58,0:01:03.32,C,,0,0,0,,afraid to tell their
+Dialogue: 0,0:01:03.36,0:01:04.58,C,,0,0,0,,bosses the truth, and
+Dialogue: 0,0:01:04.62,0:01:05.68,C,,0,0,0,,the truth arrived too
+Dialogue: 0,0:01:05.72,0:01:07.33,C,,0,0,0,,late. Full case on
+Dialogue: 0,0:01:07.37,0:01:08.71,C,,0,0,0,,Boardroom Autopsy.

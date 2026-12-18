@@ -7,6 +7,9 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 |---|---|---|---|---|---|
 | 2026-12-18 | #001 Kodak | P1byFoe95ZM | eDzHHSrHwwI | D4r6K1AWZaA | 80BSrikToxo |
 | 2026-12-19 | #002 Blockbuster | 8NfBR8B1pQc | gyczAxA2ljU | BSAoY86GoLE | HxMhLGJn7m0 |
+| 2026-12-20 | #003 Nokia | L5tOSWl6sjc | OIKJhEtksWw | PENDENTE | PENDENTE |
 
 Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
 Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.
+
+Pendência 18/12: shorts 2 e 3 do #003 Nokia não subiram (YouTube: uploadLimitExceeded, limite de envios do canal atingido após 6 vídeos em ~24 h). Os mp4 estão em /mnt/project-files/boardroom-autopsy/c003-nokia/ e as metas em casos/c003-nokia/. Nova tentativa agendada pela mesma thread. Próxima rodada: antes de produzir, conferir se estes dois já subiram; se não, subir primeiro (publicam 20/12 19:00 e 22:00 BRT).
