@@ -9,3 +9,6 @@ casos/*/teste/frames/
 casos/*/teste/audio/
 casos/*/teste/*.wav
 casos/*/teste/tm_*.json
+casos/*/teste/*/frames/
+casos/*/teste/*/audio/
+casos/*/teste/*/*.wav
