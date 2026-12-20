@@ -3,7 +3,7 @@
 import json, base64, urllib.request, urllib.error, sys, time, subprocess, os
 items = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 VOICE = os.environ.get("VOICE", "Iapetus")
-MODELS = os.environ.get("MODELS", "gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",")
+MODELS = os.environ.get("MODELS", "gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,gemini-3.8-flash-lite-tts").split(",")
 H = {"Content-Type": "application/json"}
 if os.environ.get("GEMINI_KEY"): H["x-goog-api-key"] = os.environ["GEMINI_KEY"]
 def call(model, text):

@@ -45,7 +45,7 @@ Se sobrar tempo e cota depois do trabalho, pode fazer o próximo da lista.
 2. Roteiro: `canal/roteiros/epNN-<caso>.md` (longo + 3 shorts) e o arquivo de fontes.
 3. Pasta `casos/cNNN-<caso>/`: `blocks.json` (blocos do texto), `titles.json` (capítulos), `tts_items.json` (um item por capítulo é o mais seguro).
 4. Voz: `python3 ../../motor/tts.py tts_items.json audio/raw` (Iapetus, temp 0.6, seed 7; a chave vem do Network secret do ambiente).
-   O gemini-3.8-flash-tts esgota após ~12 pedidos/dia; o script alterna os modelos.
+   O gemini-3.8-flash-tts esgota após ~10-12 pedidos/dia; o script alterna para 3.1-flash-tts-preview e 3.8-flash-lite-tts (o 2.5-flash-preview-tts gerou gravações quebradas em 20/12: não usar).
 5. `python3 ../../motor/split.py`. Se der "sub-word alignment", regravar só aquele capítulo.
 6. `RATE=158 python3 ../../motor/norm.py <blocos>` (shorts lentos: `TMAX=1.15`).
 7. Cenas: escrever `longo.py` e `shorts.py` novos (motor `motor/bae.py`), ancorando cada cena numa frase exata da narração.
