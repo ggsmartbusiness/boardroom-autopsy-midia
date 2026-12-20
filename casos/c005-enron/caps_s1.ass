@@ -1,0 +1,71 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:01.90,C,,0,0,0,,Enron's fatal decision
+Dialogue: 0,0:00:01.94,0:00:03.60,C,,0,0,0,,was not a fraud.
+Dialogue: 0,0:00:03.72,0:00:04.48,C,,0,0,0,,At first, it was
+Dialogue: 0,0:00:04.52,0:00:06.04,C,,0,0,0,,perfectly legal.
+Dialogue: 0,0:00:06.41,0:00:08.82,C,,0,0,0,,In January 1992, Enron
+Dialogue: 0,0:00:08.86,0:00:09.84,C,,0,0,0,,got permission to use
+Dialogue: 0,0:00:09.88,0:00:10.49,C,,0,0,0,,something called
+Dialogue: 0,0:00:10.53,0:00:11.55,C,,0,0,0,,mark-to-market
+Dialogue: 0,0:00:11.59,0:00:12.61,C,,0,0,0,,accounting.
+Dialogue: 0,0:00:12.65,0:00:13.05,C,,0,0,0,,Here's what that
+Dialogue: 0,0:00:13.09,0:00:14.51,C,,0,0,0,,means. When most
+Dialogue: 0,0:00:14.55,0:00:15.24,C,,0,0,0,,companies sign a
+Dialogue: 0,0:00:15.28,0:00:16.61,C,,0,0,0,,ten-year contract,
+Dialogue: 0,0:00:16.65,0:00:17.65,C,,0,0,0,,they record the profit
+Dialogue: 0,0:00:17.69,0:00:19.45,C,,0,0,0,,slowly, year by year,
+Dialogue: 0,0:00:19.49,0:00:20.85,C,,0,0,0,,as the cash comes in.
+Dialogue: 0,0:00:21.11,0:00:22.39,C,,0,0,0,,Under mark-to-market,
+Dialogue: 0,0:00:22.43,0:00:23.52,C,,0,0,0,,Enron could estimate
+Dialogue: 0,0:00:23.56,0:00:24.28,C,,0,0,0,,the profit of the
+Dialogue: 0,0:00:24.32,0:00:26.10,C,,0,0,0,,entire ten years and
+Dialogue: 0,0:00:26.14,0:00:27.33,C,,0,0,0,,record all of it on
+Dialogue: 0,0:00:27.37,0:00:28.27,C,,0,0,0,,the day the deal was
+Dialogue: 0,0:00:28.31,0:00:29.36,C,,0,0,0,,signed.
+Dialogue: 0,0:00:29.46,0:00:30.36,C,,0,0,0,,The problem was that
+Dialogue: 0,0:00:30.40,0:00:31.27,C,,0,0,0,,many of Enron's
+Dialogue: 0,0:00:31.31,0:00:32.38,C,,0,0,0,,contracts had no
+Dialogue: 0,0:00:32.42,0:00:33.48,C,,0,0,0,,market price to check
+Dialogue: 0,0:00:33.52,0:00:34.35,C,,0,0,0,,against.
+Dialogue: 0,0:00:34.39,0:00:35.62,C,,0,0,0,,Enron's own people
+Dialogue: 0,0:00:35.66,0:00:36.28,C,,0,0,0,,decided what the
+Dialogue: 0,0:00:36.32,0:00:37.55,C,,0,0,0,,future was worth.
+Dialogue: 0,0:00:37.94,0:00:38.94,C,,0,0,0,,Now imagine running a
+Dialogue: 0,0:00:38.98,0:00:40.17,C,,0,0,0,,company like that.
+Dialogue: 0,0:00:40.46,0:00:41.53,C,,0,0,0,,This year, you report
+Dialogue: 0,0:00:41.57,0:00:42.93,C,,0,0,0,,a huge profit.
+Dialogue: 0,0:00:43.08,0:00:44.01,C,,0,0,0,,Next year, you start
+Dialogue: 0,0:00:44.05,0:00:45.63,C,,0,0,0,,from zero, so you need
+Dialogue: 0,0:00:45.67,0:00:46.84,C,,0,0,0,,an even bigger deal
+Dialogue: 0,0:00:46.88,0:00:48.39,C,,0,0,0,,just to keep growing.
+Dialogue: 0,0:00:48.51,0:00:49.28,C,,0,0,0,,And if a deal goes
+Dialogue: 0,0:00:49.32,0:00:50.66,C,,0,0,0,,bad, the profit you
+Dialogue: 0,0:00:50.70,0:00:51.79,C,,0,0,0,,already announced has
+Dialogue: 0,0:00:51.83,0:00:52.91,C,,0,0,0,,to vanish.
+Dialogue: 0,0:00:53.06,0:00:54.04,C,,0,0,0,,So the estimates got
+Dialogue: 0,0:00:54.08,0:00:55.40,C,,0,0,0,,more optimistic.
+Dialogue: 0,0:00:55.44,0:00:56.23,C,,0,0,0,,Then the deals got
+Dialogue: 0,0:00:56.27,0:00:57.32,C,,0,0,0,,stranger.
+Dialogue: 0,0:00:57.41,0:00:58.39,C,,0,0,0,,Then the losses had to
+Dialogue: 0,0:00:58.43,0:00:59.72,C,,0,0,0,,be hidden somewhere.
+Dialogue: 0,0:01:00.12,0:01:01.05,C,,0,0,0,,Less than ten years
+Dialogue: 0,0:01:01.09,0:01:02.28,C,,0,0,0,,later, in December
+Dialogue: 0,0:01:02.32,0:01:04.46,C,,0,0,0,,2001, Enron filed for
+Dialogue: 0,0:01:04.50,0:01:05.02,C,,0,0,0,,what was then the
+Dialogue: 0,0:01:05.06,0:01:06.40,C,,0,0,0,,largest bankruptcy in
+Dialogue: 0,0:01:06.44,0:01:07.93,C,,0,0,0,,American history.
+Dialogue: 0,0:01:08.44,0:01:09.52,C,,0,0,0,,One accounting choice
+Dialogue: 0,0:01:09.56,0:01:10.40,C,,0,0,0,,turned a pipeline
+Dialogue: 0,0:01:10.44,0:01:11.63,C,,0,0,0,,company into a machine
+Dialogue: 0,0:01:11.67,0:01:12.21,C,,0,0,0,,that had to keep
+Dialogue: 0,0:01:12.25,0:01:13.35,C,,0,0,0,,inventing its own
+Dialogue: 0,0:01:13.39,0:01:14.44,C,,0,0,0,,future.
+Dialogue: 0,0:01:14.71,0:01:15.47,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:15.51,0:01:16.56,C,,0,0,0,,the channel.

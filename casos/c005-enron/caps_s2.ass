@@ -1,0 +1,78 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.80,C,,0,0,0,,The fall of Enron, by
+Dialogue: 0,0:00:01.84,0:00:02.89,C,,0,0,0,,the numbers.
+Dialogue: 0,0:00:03.41,0:00:04.68,C,,0,0,0,,Six. That's how many
+Dialogue: 0,0:00:04.72,0:00:05.84,C,,0,0,0,,years in a row Fortune
+Dialogue: 0,0:00:05.88,0:00:07.27,C,,0,0,0,,named Enron America's
+Dialogue: 0,0:00:07.31,0:00:08.14,C,,0,0,0,,most innovative
+Dialogue: 0,0:00:08.18,0:00:09.09,C,,0,0,0,,company.
+Dialogue: 0,0:00:09.13,0:00:10.43,C,,0,0,0,,The last time was
+Dialogue: 0,0:00:10.47,0:00:12.20,C,,0,0,0,,February 2001.
+Dialogue: 0,0:00:13.32,0:00:14.30,C,,0,0,0,,One hundred billion
+Dialogue: 0,0:00:14.34,0:00:15.09,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:15.13,0:00:15.84,C,,0,0,0,,That's roughly what
+Dialogue: 0,0:00:15.88,0:00:16.84,C,,0,0,0,,Enron reported in
+Dialogue: 0,0:00:16.88,0:00:17.63,C,,0,0,0,,revenue for the year
+Dialogue: 0,0:00:17.67,0:00:19.33,C,,0,0,0,,2000, making it the
+Dialogue: 0,0:00:19.37,0:00:20.08,C,,0,0,0,,seventh largest
+Dialogue: 0,0:00:20.12,0:00:21.48,C,,0,0,0,,company in America.
+Dialogue: 0,0:00:22.31,0:00:23.38,C,,0,0,0,,Ninety dollars and
+Dialogue: 0,0:00:23.42,0:00:24.44,C,,0,0,0,,seventy-five cents.
+Dialogue: 0,0:00:24.48,0:00:25.52,C,,0,0,0,,That was its share
+Dialogue: 0,0:00:25.56,0:00:26.88,C,,0,0,0,,price at the peak, in
+Dialogue: 0,0:00:26.92,0:00:28.33,C,,0,0,0,,August 2000.
+Dialogue: 0,0:00:29.16,0:00:30.37,C,,0,0,0,,Three percent.
+Dialogue: 0,0:00:30.41,0:00:30.92,C,,0,0,0,,That's how much
+Dialogue: 0,0:00:30.96,0:00:32.19,C,,0,0,0,,outside money a side
+Dialogue: 0,0:00:32.23,0:00:33.43,C,,0,0,0,,partnership needed for
+Dialogue: 0,0:00:33.47,0:00:34.54,C,,0,0,0,,Enron to keep its debt
+Dialogue: 0,0:00:34.58,0:00:35.66,C,,0,0,0,,off the books.
+Dialogue: 0,0:00:36.05,0:00:37.22,C,,0,0,0,,Enron's finance chief
+Dialogue: 0,0:00:37.26,0:00:38.18,C,,0,0,0,,ran several of those
+Dialogue: 0,0:00:38.22,0:00:39.65,C,,0,0,0,,partnerships himself,
+Dialogue: 0,0:00:39.75,0:00:40.37,C,,0,0,0,,and he made more than
+Dialogue: 0,0:00:40.41,0:00:41.45,C,,0,0,0,,thirty million dollars
+Dialogue: 0,0:00:41.49,0:00:42.54,C,,0,0,0,,from them.
+Dialogue: 0,0:00:43.12,0:00:43.78,C,,0,0,0,,Five hundred and
+Dialogue: 0,0:00:43.82,0:00:44.93,C,,0,0,0,,eighty-six million
+Dialogue: 0,0:00:44.97,0:00:45.77,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:45.81,0:00:46.88,C,,0,0,0,,That's how much Enron
+Dialogue: 0,0:00:46.92,0:00:47.74,C,,0,0,0,,admitted it had
+Dialogue: 0,0:00:47.78,0:00:49.25,C,,0,0,0,,overstated its profits
+Dialogue: 0,0:00:49.29,0:00:50.94,C,,0,0,0,,since 1997.
+Dialogue: 0,0:00:51.78,0:00:52.90,C,,0,0,0,,Sixty-one cents.
+Dialogue: 0,0:00:52.94,0:00:53.98,C,,0,0,0,,That's where the stock
+Dialogue: 0,0:00:54.02,0:00:54.98,C,,0,0,0,,closed on November
+Dialogue: 0,0:00:55.02,0:00:56.93,C,,0,0,0,,twenty-eighth, 2001.
+Dialogue: 0,0:00:57.42,0:00:58.85,C,,0,0,0,,And twenty-four days.
+Dialogue: 0,0:00:58.89,0:00:59.68,C,,0,0,0,,That's all the time
+Dialogue: 0,0:00:59.72,0:01:00.12,C,,0,0,0,,between the
+Dialogue: 0,0:01:00.16,0:01:01.38,C,,0,0,0,,restatement and the
+Dialogue: 0,0:01:01.42,0:01:02.55,C,,0,0,0,,bankruptcy filing on
+Dialogue: 0,0:01:02.59,0:01:03.85,C,,0,0,0,,December second, when
+Dialogue: 0,0:01:03.89,0:01:04.83,C,,0,0,0,,Enron listed more than
+Dialogue: 0,0:01:04.87,0:01:05.92,C,,0,0,0,,sixty-three billion
+Dialogue: 0,0:01:05.96,0:01:07.40,C,,0,0,0,,dollars in assets.
+Dialogue: 0,0:01:08.03,0:01:09.01,C,,0,0,0,,Thousands of employees
+Dialogue: 0,0:01:09.05,0:01:10.37,C,,0,0,0,,lost their jobs, and
+Dialogue: 0,0:01:10.41,0:01:11.13,C,,0,0,0,,many lost the
+Dialogue: 0,0:01:11.17,0:01:12.07,C,,0,0,0,,retirement savings
+Dialogue: 0,0:01:12.11,0:01:13.05,C,,0,0,0,,they had kept in Enron
+Dialogue: 0,0:01:13.09,0:01:14.94,C,,0,0,0,,stock. One last
+Dialogue: 0,0:01:14.98,0:01:15.72,C,,0,0,0,,number.
+Dialogue: 0,0:01:15.76,0:01:17.29,C,,0,0,0,,Twenty-four years.
+Dialogue: 0,0:01:17.34,0:01:17.98,C,,0,0,0,,That was the prison
+Dialogue: 0,0:01:18.02,0:01:18.83,C,,0,0,0,,sentence first given
+Dialogue: 0,0:01:18.87,0:01:20.01,C,,0,0,0,,to its former CEO,
+Dialogue: 0,0:01:20.05,0:01:20.85,C,,0,0,0,,Jeffrey Skilling.
+Dialogue: 0,0:01:20.89,0:01:22.11,C,,0,0,0,,It was later cut to
+Dialogue: 0,0:01:22.15,0:01:23.20,C,,0,0,0,,fourteen.
+Dialogue: 0,0:01:23.36,0:01:24.29,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:24.33,0:01:25.38,C,,0,0,0,,the channel.

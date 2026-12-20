@@ -7,7 +7,7 @@ MODELS = os.environ.get("MODELS", "gemini-3.8-flash-tts,gemini-3.1-flash-tts-pre
 H = {"Content-Type": "application/json"}
 if os.environ.get("GEMINI_KEY"): H["x-goog-api-key"] = os.environ["GEMINI_KEY"]
 def call(model, text):
-    body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "temperature": 0.6, "seed": 7,
+    body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "temperature": 0.6, "seed": int(os.environ.get("SEED", "7")),
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
     r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", data=json.dumps(body).encode(), headers=H)
     return json.load(urllib.request.urlopen(r, timeout=600))

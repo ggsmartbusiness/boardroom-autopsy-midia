@@ -1,0 +1,1428 @@
+1
+00:00:00,698 --> 00:00:04,006
+In February 2001, Fortune magazine named
+
+2
+00:00:04,046 --> 00:00:07,107
+Enron America's most innovative company.
+
+3
+00:00:07,169 --> 00:00:09,124
+It was the sixth year in a row.
+
+4
+00:00:09,312 --> 00:00:11,504
+The year before, Enron had reported more
+
+5
+00:00:11,544 --> 00:00:13,668
+than one hundred billion dollars in
+
+6
+00:00:13,708 --> 00:00:15,959
+revenue, which made it the seventh largest
+
+7
+00:00:15,999 --> 00:00:17,926
+company in the United States, ahead of
+
+8
+00:00:17,966 --> 00:00:21,010
+giants like IBM. Its stock had peaked at
+
+9
+00:00:21,050 --> 00:00:23,281
+ninety dollars and seventy-five cents a
+
+10
+00:00:23,321 --> 00:00:25,836
+share. Business schools taught it.
+
+11
+00:00:25,876 --> 00:00:27,804
+Politicians wanted to be photographed with
+
+12
+00:00:27,844 --> 00:00:30,124
+its chairman. Houston's new baseball
+
+13
+00:00:30,164 --> 00:00:31,923
+stadium carried its name.
+
+14
+00:00:32,454 --> 00:00:34,666
+Ten months after that award, on the second
+
+15
+00:00:34,706 --> 00:00:37,787
+of December, Enron filed for bankruptcy.
+
+16
+00:00:38,024 --> 00:00:39,923
+It was the largest corporate bankruptcy in
+
+17
+00:00:39,963 --> 00:00:41,898
+American history at the time.
+
+18
+00:00:42,146 --> 00:00:44,737
+Its shares were worth less than a dollar.
+
+19
+00:00:45,004 --> 00:00:47,314
+Thousands of employees lost their jobs,
+
+20
+00:00:47,354 --> 00:00:48,831
+and many of them lost their retirement
+
+21
+00:00:48,871 --> 00:00:50,601
+savings in the same week.
+
+22
+00:00:51,103 --> 00:00:52,884
+How does the most innovative company in
+
+23
+00:00:52,924 --> 00:00:55,799
+America disappear in less than a year?
+
+24
+00:00:56,272 --> 00:00:57,847
+The short answer is that a lot of the
+
+25
+00:00:57,887 --> 00:00:59,716
+innovation was happening in the accounting
+
+26
+00:00:59,756 --> 00:01:02,037
+department. The long answer is more
+
+27
+00:01:02,077 --> 00:01:04,317
+interesting, because Enron did not fall
+
+28
+00:01:04,357 --> 00:01:07,362
+for one reason. It ran a playbook, and the
+
+29
+00:01:07,402 --> 00:01:09,289
+playbook had four tricks.
+
+30
+00:01:09,585 --> 00:01:11,591
+Today, we open the file and go through
+
+31
+00:01:11,631 --> 00:01:12,898
+them one by one.
+
+32
+00:01:18,260 --> 00:01:20,180
+Enron started out as something very
+
+33
+00:01:20,220 --> 00:01:23,642
+ordinary. In 1985, two regional gas
+
+34
+00:01:23,682 --> 00:01:26,397
+pipeline companies, Houston Natural Gas
+
+35
+00:01:26,437 --> 00:01:29,693
+and InterNorth of Omaha, merged into one.
+
+36
+00:01:30,051 --> 00:01:31,677
+The man in charge of the combined company
+
+37
+00:01:31,717 --> 00:01:33,865
+was Kenneth Lay, an economist with a
+
+38
+00:01:33,905 --> 00:01:35,509
+doctorate who had once worked in
+
+39
+00:01:35,549 --> 00:01:37,033
+government and knew how to talk to
+
+40
+00:01:37,073 --> 00:01:39,625
+Washington. A few months later, the new
+
+41
+00:01:39,665 --> 00:01:41,105
+company picked a name:
+
+42
+00:01:41,145 --> 00:01:44,263
+Enron. Its business was steel pipe in the
+
+43
+00:01:44,303 --> 00:01:46,636
+ground, moving natural gas from the fields
+
+44
+00:01:46,676 --> 00:01:48,814
+where it was produced to the cities and
+
+45
+00:01:48,854 --> 00:01:50,619
+power plants that burned it.
+
+46
+00:01:50,759 --> 00:01:53,136
+It was steady, regulated and a little
+
+47
+00:01:53,176 --> 00:01:56,291
+boring. Lay wanted something bigger.
+
+48
+00:01:56,398 --> 00:01:58,841
+The energy business was being deregulated,
+
+49
+00:01:58,881 --> 00:02:00,474
+and prices that used to be set by the
+
+50
+00:02:00,514 --> 00:02:02,388
+government were starting to float.
+
+51
+00:02:02,670 --> 00:02:04,589
+To take advantage of that, Enron brought
+
+52
+00:02:04,629 --> 00:02:06,995
+in a young consultant from McKinsey named
+
+53
+00:02:07,035 --> 00:02:09,663
+Jeffrey Skilling. Skilling had a bold
+
+54
+00:02:09,703 --> 00:02:13,049
+idea. Instead of only moving gas, Enron
+
+55
+00:02:13,089 --> 00:02:14,832
+could act like a bank for it.
+
+56
+00:02:14,940 --> 00:02:16,609
+It could sign long contracts with
+
+57
+00:02:16,649 --> 00:02:18,971
+producers on one side and buyers on the
+
+58
+00:02:19,011 --> 00:02:21,835
+other, lock in prices for years and earn
+
+59
+00:02:21,875 --> 00:02:23,248
+money on the difference.
+
+60
+00:02:23,345 --> 00:02:25,132
+He called it the Gas Bank.
+
+61
+00:02:25,446 --> 00:02:27,823
+It worked, and over the next decade it
+
+62
+00:02:27,863 --> 00:02:30,042
+turned Enron into something new:
+
+63
+00:02:30,127 --> 00:02:32,178
+a trading company that bought and sold
+
+64
+00:02:32,218 --> 00:02:34,344
+energy the way Wall Street bought and sold
+
+65
+00:02:34,384 --> 00:02:36,816
+stocks. Enron would later trade
+
+66
+00:02:36,856 --> 00:02:39,962
+electricity, coal, paper, even weather
+
+67
+00:02:40,002 --> 00:02:42,826
+contracts. The pipelines were still there,
+
+68
+00:02:42,866 --> 00:02:44,753
+but the excitement, the bonuses and the
+
+69
+00:02:44,793 --> 00:02:47,562
+stock price now depended on the traders.
+
+70
+00:02:47,602 --> 00:02:50,458
+And the traders depended on one accounting
+
+71
+00:02:50,498 --> 00:02:51,398
+decision.
+
+72
+00:02:54,925 --> 00:02:57,209
+When a normal company signs a ten-year
+
+73
+00:02:57,249 --> 00:02:59,930
+contract, it books the profit a little at
+
+74
+00:02:59,970 --> 00:03:02,794
+a time, as the money actually comes in.
+
+75
+00:03:03,076 --> 00:03:05,525
+Skilling did not like that.
+
+76
+00:03:05,668 --> 00:03:07,931
+He wanted Enron to use a method called
+
+77
+00:03:07,971 --> 00:03:09,981
+mark-to-market accounting.
+
+78
+00:03:10,402 --> 00:03:12,826
+Under mark-to-market, when you sign a long
+
+79
+00:03:12,866 --> 00:03:15,375
+deal, you estimate how much profit it will
+
+80
+00:03:15,415 --> 00:03:18,074
+make over its whole life, and you put that
+
+81
+00:03:18,114 --> 00:03:20,784
+estimated profit on your books right away,
+
+82
+00:03:20,824 --> 00:03:22,331
+on the day you sign.
+
+83
+00:03:22,838 --> 00:03:24,983
+Banks already used this method for things
+
+84
+00:03:25,023 --> 00:03:27,061
+like stocks and bonds, where there is a
+
+85
+00:03:27,101 --> 00:03:29,353
+market price every day to check the number
+
+86
+00:03:29,393 --> 00:03:32,448
+against. Enron wanted to use it for long
+
+87
+00:03:32,488 --> 00:03:35,148
+energy contracts, where often there was no
+
+88
+00:03:35,188 --> 00:03:36,662
+market price at all.
+
+89
+00:03:37,051 --> 00:03:39,475
+Enron's own people would decide what the
+
+90
+00:03:39,515 --> 00:03:43,759
+future was worth. In January 1992, the
+
+91
+00:03:43,799 --> 00:03:45,323
+Securities and Exchange Commission
+
+92
+00:03:45,363 --> 00:03:47,369
+accepted the change, and Enron's
+
+93
+00:03:47,409 --> 00:03:49,414
+accountants at Arthur Andersen signed off
+
+94
+00:03:49,454 --> 00:03:51,368
+on it. It was legal.
+
+95
+00:03:51,693 --> 00:03:53,564
+It was also dangerous.
+
+96
+00:03:53,932 --> 00:03:56,081
+Think about what it does to a business.
+
+97
+00:03:56,374 --> 00:03:58,594
+If you record ten years of profit on the
+
+98
+00:03:58,634 --> 00:04:01,368
+first day, then next year you start from
+
+99
+00:04:01,408 --> 00:04:04,324
+zero again. To keep growing, you need an
+
+100
+00:04:04,364 --> 00:04:06,659
+even bigger deal, and then a bigger one
+
+101
+00:04:06,699 --> 00:04:09,230
+after that. And if your estimate turns out
+
+102
+00:04:09,270 --> 00:04:11,340
+to be wrong, and the real money never
+
+103
+00:04:11,380 --> 00:04:13,707
+shows up, you have to explain why the
+
+104
+00:04:13,747 --> 00:04:16,528
+profit you already reported has vanished.
+
+105
+00:04:16,949 --> 00:04:19,967
+At Enron, nobody wanted to explain that.
+
+106
+00:04:20,109 --> 00:04:22,511
+So the estimates got more optimistic, and
+
+107
+00:04:22,551 --> 00:04:24,326
+the deals got stranger.
+
+108
+00:04:24,854 --> 00:04:26,614
+One of the strangest involved a company
+
+109
+00:04:26,654 --> 00:04:28,874
+you may remember from case number two on
+
+110
+00:04:28,914 --> 00:04:29,814
+this channel.
+
+111
+00:04:33,394 --> 00:04:35,778
+In July 2000, Enron announced a
+
+112
+00:04:35,818 --> 00:04:38,004
+twenty-year partnership with Blockbuster
+
+113
+00:04:38,044 --> 00:04:41,754
+Video. The idea sounded like the future.
+
+114
+00:04:41,986 --> 00:04:43,600
+Enron had built a high-speed fiber
+
+115
+00:04:43,640 --> 00:04:45,764
+network, and it wanted to use that network
+
+116
+00:04:45,804 --> 00:04:47,720
+to stream movies directly into people's
+
+117
+00:04:47,760 --> 00:04:50,674
+homes, on demand. Blockbuster would supply
+
+118
+00:04:50,714 --> 00:04:53,363
+the movies. Enron would supply the pipes.
+
+119
+00:04:53,689 --> 00:04:55,288
+Wall Street loved it.
+
+120
+00:04:55,936 --> 00:04:57,909
+There was only one problem.
+
+121
+00:04:58,173 --> 00:05:00,437
+The service barely existed.
+
+122
+00:05:00,919 --> 00:05:02,897
+It ran as a small test in a handful of
+
+123
+00:05:02,937 --> 00:05:05,326
+cities, including Seattle and Portland,
+
+124
+00:05:05,455 --> 00:05:07,225
+and the studios never handed over enough
+
+125
+00:05:07,265 --> 00:05:09,248
+films to make it a real business.
+
+126
+00:05:09,876 --> 00:05:11,552
+Blockbuster walked away from the deal by
+
+127
+00:05:11,592 --> 00:05:14,423
+March 2001, less than a year after it was
+
+128
+00:05:14,463 --> 00:05:17,513
+announced. But by then, Enron had already
+
+129
+00:05:17,553 --> 00:05:20,425
+counted the money. Inside the company, the
+
+130
+00:05:20,465 --> 00:05:22,142
+venture had been set up in a side
+
+131
+00:05:22,182 --> 00:05:23,827
+partnership with a name that sounds like a
+
+132
+00:05:23,867 --> 00:05:26,724
+movie itself: Project Braveheart.
+
+133
+00:05:27,206 --> 00:05:30,454
+A Canadian bank, CIBC, invested in it in
+
+134
+00:05:30,494 --> 00:05:32,305
+exchange for a share of the expected
+
+135
+00:05:32,345 --> 00:05:34,354
+future earnings, and according to later
+
+136
+00:05:34,394 --> 00:05:36,622
+court reports, Enron quietly promised the
+
+137
+00:05:36,662 --> 00:05:38,817
+bank it would get its money back if things
+
+138
+00:05:38,857 --> 00:05:42,021
+went wrong. Using mark-to-market, Enron
+
+139
+00:05:42,061 --> 00:05:43,956
+recorded about one hundred and eleven
+
+140
+00:05:43,996 --> 00:05:45,912
+million dollars in profit from the venture
+
+141
+00:05:45,952 --> 00:05:48,777
+in late 2000 and early 2001.
+
+142
+00:05:49,301 --> 00:05:51,061
+Prosecutors later said the venture had
+
+143
+00:05:51,101 --> 00:05:53,511
+produced no real revenue at all.
+
+144
+00:05:54,097 --> 00:05:55,612
+Think about that for a second.
+
+145
+00:05:55,834 --> 00:05:57,729
+Blockbuster, a company that would one day
+
+146
+00:05:57,769 --> 00:06:00,434
+be killed by streaming, signed a streaming
+
+147
+00:06:00,474 --> 00:06:02,649
+deal with Enron, and the only part of it
+
+148
+00:06:02,689 --> 00:06:05,198
+that ever really worked was the profit on
+
+149
+00:06:05,238 --> 00:06:08,236
+Enron's books. That deal was not unusual.
+
+150
+00:06:08,276 --> 00:06:11,127
+It was the system. And the system needed
+
+151
+00:06:11,167 --> 00:06:13,187
+somewhere to hide the parts that did not
+
+152
+00:06:13,227 --> 00:06:14,127
+add up.
+
+153
+00:06:17,670 --> 00:06:20,045
+Here is the rule that Enron learned to
+
+154
+00:06:20,085 --> 00:06:22,683
+bend. Under the accounting standards of
+
+155
+00:06:22,723 --> 00:06:25,516
+the time, a company could move assets and
+
+156
+00:06:25,556 --> 00:06:27,828
+debt into a separate partnership, called a
+
+157
+00:06:27,868 --> 00:06:30,508
+special purpose entity, and keep them off
+
+158
+00:06:30,548 --> 00:06:32,790
+its own balance sheet, as long as at least
+
+159
+00:06:32,830 --> 00:06:35,235
+three percent of that partnership's money
+
+160
+00:06:35,275 --> 00:06:37,416
+came from a truly independent outside
+
+161
+00:06:37,456 --> 00:06:39,558
+investor. Three percent.
+
+162
+00:06:39,799 --> 00:06:41,919
+Find that outside investor, and the debt
+
+163
+00:06:41,959 --> 00:06:43,603
+disappears from your books.
+
+164
+00:06:44,170 --> 00:06:45,617
+The man in charge of finding them was
+
+165
+00:06:45,657 --> 00:06:47,797
+Enron's chief financial officer, Andrew
+
+166
+00:06:47,837 --> 00:06:50,884
+Fastow. Fastow built dozens of these
+
+167
+00:06:50,924 --> 00:06:52,790
+entities, and he gave several of them
+
+168
+00:06:52,830 --> 00:06:54,484
+names from Star Wars.
+
+169
+00:06:54,694 --> 00:06:56,735
+There was a joint venture called JEDI.
+
+170
+00:06:57,261 --> 00:06:59,840
+In 1997, when Enron needed to buy out
+
+171
+00:06:59,880 --> 00:07:01,918
+JEDI's outside partner, a California
+
+172
+00:07:01,958 --> 00:07:04,537
+pension fund, Fastow's team created a new
+
+173
+00:07:04,577 --> 00:07:06,972
+entity to do it and named it Chewco, after
+
+174
+00:07:07,012 --> 00:07:09,610
+Chewbacca. Chewco was supposed to be
+
+175
+00:07:09,650 --> 00:07:11,872
+independent. It was managed by one of
+
+176
+00:07:11,912 --> 00:07:14,338
+Fastow's own employees, and the money that
+
+177
+00:07:14,378 --> 00:07:16,600
+was supposed to make it independent was
+
+178
+00:07:16,640 --> 00:07:18,620
+not really independent at all.
+
+179
+00:07:19,044 --> 00:07:21,846
+Then came partnerships called LJM, named
+
+180
+00:07:21,886 --> 00:07:23,772
+after the initials of Fastow's wife and
+
+181
+00:07:23,812 --> 00:07:26,879
+two sons, and Fastow himself ran them,
+
+182
+00:07:26,919 --> 00:07:28,825
+while also being Enron's chief financial
+
+183
+00:07:28,865 --> 00:07:31,474
+officer. He was negotiating with himself,
+
+184
+00:07:31,514 --> 00:07:33,270
+on both sides of the table.
+
+185
+00:07:33,664 --> 00:07:36,018
+Enron's own later filings said Fastow
+
+186
+00:07:36,058 --> 00:07:38,137
+received more than thirty million dollars
+
+187
+00:07:38,177 --> 00:07:39,383
+from managing them.
+
+188
+00:07:39,920 --> 00:07:41,798
+Finally, there were the Raptors.
+
+189
+00:07:42,039 --> 00:07:43,863
+These were vehicles meant to protect Enron
+
+190
+00:07:43,903 --> 00:07:45,728
+against losses on its investments.
+
+191
+00:07:45,768 --> 00:07:48,142
+But they were funded largely with Enron's
+
+192
+00:07:48,182 --> 00:07:50,761
+own stock. Picture buying insurance on
+
+193
+00:07:50,801 --> 00:07:53,145
+your house from a company whose only money
+
+194
+00:07:53,185 --> 00:07:55,144
+is a stack of your own house keys.
+
+195
+00:07:55,548 --> 00:07:57,556
+As long as Enron's stock kept rising,
+
+196
+00:07:57,596 --> 00:07:58,924
+everything balanced.
+
+197
+00:07:59,124 --> 00:08:01,010
+If the stock fell, the insurance would
+
+198
+00:08:01,050 --> 00:08:03,710
+collapse at the exact moment Enron needed
+
+199
+00:08:03,750 --> 00:08:04,650
+it.
+
+200
+00:08:07,808 --> 00:08:09,836
+The fourth trick did not happen in an
+
+201
+00:08:09,876 --> 00:08:11,826
+accounting office. It happened on a
+
+202
+00:08:11,866 --> 00:08:15,496
+trading floor. In 2000 and 2001,
+
+203
+00:08:15,536 --> 00:08:18,391
+California suffered an electricity crisis.
+
+204
+00:08:18,585 --> 00:08:20,894
+The state had partly deregulated its power
+
+205
+00:08:20,934 --> 00:08:23,331
+market, supplies were tight, and prices
+
+206
+00:08:23,371 --> 00:08:25,923
+jumped to many times their normal level.
+
+207
+00:08:25,963 --> 00:08:27,770
+There were rolling blackouts.
+
+208
+00:08:27,837 --> 00:08:30,352
+Hospitals and traffic lights went dark.
+
+209
+00:08:30,740 --> 00:08:32,817
+Enron's traders saw the chaos as an
+
+210
+00:08:32,857 --> 00:08:35,652
+opportunity. Internal memos written by
+
+211
+00:08:35,692 --> 00:08:38,496
+Enron's own lawyers in December 2000 later
+
+212
+00:08:38,536 --> 00:08:40,729
+described the strategies, and the traders
+
+213
+00:08:40,769 --> 00:08:42,381
+had given them nicknames.
+
+214
+00:08:42,594 --> 00:08:44,624
+One was called Death Star.
+
+215
+00:08:44,798 --> 00:08:46,690
+It involved scheduling power transmission
+
+216
+00:08:46,730 --> 00:08:48,564
+that created the appearance of relieving
+
+217
+00:08:48,604 --> 00:08:50,875
+congestion, earning payments, without
+
+218
+00:08:50,915 --> 00:08:53,498
+really moving electricity anywhere useful.
+
+219
+00:08:53,944 --> 00:08:56,205
+Another was Get Shorty, which involved
+
+220
+00:08:56,245 --> 00:08:58,380
+selling backup power that Enron did not
+
+221
+00:08:58,420 --> 00:09:01,632
+actually have. Another, Ricochet, sent
+
+222
+00:09:01,672 --> 00:09:03,749
+power out of the state and back in again
+
+223
+00:09:03,789 --> 00:09:05,401
+to get around price limits.
+
+224
+00:09:05,828 --> 00:09:07,991
+Years later, recordings of Enron traders
+
+225
+00:09:08,031 --> 00:09:09,576
+were released to the public.
+
+226
+00:09:09,682 --> 00:09:11,428
+On one of them, traders joke about a
+
+227
+00:09:11,468 --> 00:09:13,690
+so-called Grandma Millie in California
+
+228
+00:09:13,730 --> 00:09:16,088
+being overcharged for power, and about how
+
+229
+00:09:16,128 --> 00:09:17,595
+much money they were making.
+
+230
+00:09:18,148 --> 00:09:20,079
+Enron's executives blamed California's
+
+231
+00:09:20,119 --> 00:09:22,292
+badly designed market, and the market
+
+232
+00:09:22,332 --> 00:09:24,176
+really was badly designed.
+
+233
+00:09:24,216 --> 00:09:26,205
+But the tapes changed how the public saw
+
+234
+00:09:26,245 --> 00:09:28,710
+the company. Enron was no longer a clever
+
+235
+00:09:28,750 --> 00:09:31,030
+innovator. It was a company that profited
+
+236
+00:09:31,070 --> 00:09:33,003
+while people sat in the dark.
+
+237
+00:09:33,313 --> 00:09:35,069
+And while the traders were celebrating,
+
+238
+00:09:35,109 --> 00:09:36,894
+the hidden pieces of the playbook were
+
+239
+00:09:36,934 --> 00:09:38,299
+starting to come apart.
+
+240
+00:09:42,091 --> 00:09:44,741
+In February 2001, Jeffrey Skilling finally
+
+241
+00:09:44,781 --> 00:09:46,994
+became Enron's chief executive.
+
+242
+00:09:47,312 --> 00:09:48,957
+He lasted about six months.
+
+243
+00:09:49,195 --> 00:09:51,237
+On August fourteenth, he resigned, citing
+
+244
+00:09:51,277 --> 00:09:54,477
+personal reasons. Wall Street was stunned.
+
+245
+00:09:54,705 --> 00:09:56,528
+Inside the company, one vice president,
+
+246
+00:09:56,568 --> 00:09:58,820
+Sherron Watkins, wrote an anonymous letter
+
+247
+00:09:58,860 --> 00:10:01,442
+to Ken Lay, who had returned as CEO.
+
+248
+00:10:01,839 --> 00:10:03,722
+She wrote that she was incredibly nervous
+
+249
+00:10:03,762 --> 00:10:05,755
+that the company would implode in a wave
+
+250
+00:10:05,795 --> 00:10:07,311
+of accounting scandals.
+
+251
+00:10:07,469 --> 00:10:08,985
+Lay ordered a review.
+
+252
+00:10:09,213 --> 00:10:10,777
+In late September, he told employees that
+
+253
+00:10:10,817 --> 00:10:13,419
+the stock was an incredible bargain.
+
+254
+00:10:13,856 --> 00:10:15,950
+Then the dominoes started to fall.
+
+255
+00:10:16,178 --> 00:10:17,981
+On October sixteenth, Enron reported a
+
+256
+00:10:18,021 --> 00:10:20,093
+quarterly loss of six hundred and eighteen
+
+257
+00:10:20,133 --> 00:10:22,375
+million dollars, driven by about a billion
+
+258
+00:10:22,415 --> 00:10:23,642
+dollars in charges.
+
+259
+00:10:23,890 --> 00:10:25,723
+In a call with analysts, it also revealed
+
+260
+00:10:25,763 --> 00:10:27,566
+a one point two billion dollar reduction
+
+261
+00:10:27,606 --> 00:10:29,499
+in shareholder equity, tied to the
+
+262
+00:10:29,539 --> 00:10:32,051
+partnerships run by its own CFO.
+
+263
+00:10:32,359 --> 00:10:35,041
+Days later, the SEC opened an inquiry.
+
+264
+00:10:35,129 --> 00:10:36,575
+Fastow was replaced.
+
+265
+00:10:37,032 --> 00:10:38,626
+Around the same time, Enron changed the
+
+266
+00:10:38,666 --> 00:10:40,440
+administrator of its employee retirement
+
+267
+00:10:40,480 --> 00:10:42,801
+plan, which froze employees' accounts for
+
+268
+00:10:42,841 --> 00:10:45,184
+weeks while the stock kept falling.
+
+269
+00:10:45,591 --> 00:10:47,275
+On November eighth, Enron admitted that it
+
+270
+00:10:47,315 --> 00:10:49,836
+had overstated its profits by about five
+
+271
+00:10:49,876 --> 00:10:51,310
+hundred and eighty-six million dollars
+
+272
+00:10:51,350 --> 00:10:54,449
+since 1997, and that its debt was billions
+
+273
+00:10:54,489 --> 00:10:55,925
+higher than reported.
+
+274
+00:10:56,243 --> 00:10:58,475
+A smaller rival, Dynegy, agreed to buy
+
+275
+00:10:58,515 --> 00:10:59,951
+Enron and rescue it.
+
+276
+00:11:00,258 --> 00:11:02,241
+On November twenty-eighth, Dynegy walked
+
+277
+00:11:02,281 --> 00:11:04,772
+away. That same day, the credit agencies
+
+278
+00:11:04,812 --> 00:11:06,844
+cut Enron's debt to junk, and the stock
+
+279
+00:11:06,884 --> 00:11:08,580
+fell to sixty-one cents.
+
+280
+00:11:09,027 --> 00:11:11,947
+Four days later, on December second, 2001,
+
+281
+00:11:12,006 --> 00:11:14,138
+Enron filed for bankruptcy, listing more
+
+282
+00:11:14,178 --> 00:11:15,782
+than sixty-three billion dollars in
+
+283
+00:11:15,822 --> 00:11:18,163
+assets. From the restatement to the
+
+284
+00:11:18,203 --> 00:11:20,435
+filing, the end took just twenty-four
+
+285
+00:11:20,475 --> 00:11:23,126
+days. Thousands of employees were let go
+
+286
+00:11:23,166 --> 00:11:25,547
+within days. More than half of the money
+
+287
+00:11:25,587 --> 00:11:27,171
+in the employee retirement plan had been
+
+288
+00:11:27,211 --> 00:11:29,085
+invested in Enron stock.
+
+289
+00:11:29,134 --> 00:11:31,018
+Most of it was simply gone.
+
+290
+00:11:34,640 --> 00:11:36,971
+The collapse did not stop with Enron.
+
+291
+00:11:37,057 --> 00:11:39,183
+Its auditor, Arthur Andersen, was one of
+
+292
+00:11:39,223 --> 00:11:41,328
+the five largest accounting firms in the
+
+293
+00:11:41,368 --> 00:11:44,105
+world. When investigators arrived,
+
+294
+00:11:44,145 --> 00:11:46,435
+Andersen staff had been shredding Enron
+
+295
+00:11:46,475 --> 00:11:50,299
+documents. In June 2002, a jury convicted
+
+296
+00:11:50,339 --> 00:11:52,621
+the firm of obstructing justice.
+
+297
+00:11:52,786 --> 00:11:55,280
+Three years later, in 2005, the Supreme
+
+298
+00:11:55,320 --> 00:11:57,221
+Court unanimously overturned that
+
+299
+00:11:57,261 --> 00:11:59,309
+conviction because of faulty instructions
+
+300
+00:11:59,349 --> 00:12:01,551
+to the jury. It made no difference.
+
+301
+00:12:01,591 --> 00:12:03,454
+By then, Andersen had already lost its
+
+302
+00:12:03,494 --> 00:12:05,784
+clients and most of its people, and a firm
+
+303
+00:12:05,824 --> 00:12:07,503
+that once employed about eighty-five
+
+304
+00:12:07,543 --> 00:12:09,920
+thousand people worldwide had effectively
+
+305
+00:12:09,960 --> 00:12:13,144
+ceased to exist. In Washington, Congress
+
+306
+00:12:13,184 --> 00:12:16,280
+passed the Sarbanes-Oxley Act in 2002.
+
+307
+00:12:16,320 --> 00:12:18,221
+Chief executives now had to personally
+
+308
+00:12:18,261 --> 00:12:19,852
+certify their company's financial
+
+309
+00:12:19,892 --> 00:12:21,969
+statements, and auditors faced much
+
+310
+00:12:22,009 --> 00:12:24,348
+tighter rules. A lot of the paperwork that
+
+311
+00:12:24,388 --> 00:12:25,843
+public companies still complain about
+
+312
+00:12:25,883 --> 00:12:28,252
+today exists because of Enron.
+
+313
+00:12:28,611 --> 00:12:29,980
+Then came the trials.
+
+314
+00:12:30,164 --> 00:12:32,804
+Andrew Fastow pleaded guilty in 2004 and
+
+315
+00:12:32,844 --> 00:12:34,951
+was sentenced to six years in prison.
+
+316
+00:12:35,271 --> 00:12:37,959
+In 2006, a jury convicted both Ken Lay and
+
+317
+00:12:37,999 --> 00:12:40,592
+Jeffrey Skilling of fraud and conspiracy.
+
+318
+00:12:40,737 --> 00:12:42,503
+Lay died of a heart attack that July,
+
+319
+00:12:42,543 --> 00:12:44,386
+before he could be sentenced, and under
+
+320
+00:12:44,426 --> 00:12:46,000
+the law his conviction was wiped away.
+
+321
+00:12:47,252 --> 00:12:48,775
+Skilling was sentenced to twenty-four
+
+322
+00:12:48,815 --> 00:12:51,212
+years. In 2013, after a deal with
+
+323
+00:12:51,252 --> 00:12:53,066
+prosecutors, the sentence was cut to
+
+324
+00:12:53,106 --> 00:12:55,454
+fourteen. He was released from federal
+
+325
+00:12:55,494 --> 00:12:58,328
+custody in February 2019, after about
+
+326
+00:12:58,368 --> 00:12:59,268
+twelve years.
+
+327
+00:13:02,897 --> 00:13:05,200
+So what killed Enron?
+
+328
+00:13:05,453 --> 00:13:07,813
+It was not a competitor, a new technology
+
+329
+00:13:07,853 --> 00:13:10,950
+or a bad product. Enron had real
+
+330
+00:13:10,990 --> 00:13:13,462
+pipelines, real customers and real
+
+331
+00:13:13,502 --> 00:13:16,532
+traders. What it did not have was honest
+
+332
+00:13:16,572 --> 00:13:19,223
+numbers. The first trick let it count
+
+333
+00:13:19,263 --> 00:13:21,389
+money that had not arrived yet.
+
+334
+00:13:21,429 --> 00:13:23,208
+The second turned a movie service that
+
+335
+00:13:23,248 --> 00:13:25,195
+barely worked into a hundred million
+
+336
+00:13:25,235 --> 00:13:28,031
+dollars of profit. The third hid the debt
+
+337
+00:13:28,071 --> 00:13:30,085
+in partnerships run by the person who was
+
+338
+00:13:30,125 --> 00:13:31,971
+supposed to watch the books.
+
+339
+00:13:32,213 --> 00:13:34,350
+And the fourth showed what kind of culture
+
+340
+00:13:34,390 --> 00:13:36,537
+all that pressure had created.
+
+341
+00:13:36,879 --> 00:13:38,983
+Every trick bought time.
+
+342
+00:13:39,023 --> 00:13:41,215
+None of them created value.
+
+343
+00:13:41,590 --> 00:13:43,526
+The lesson is simple to say and hard to
+
+344
+00:13:43,566 --> 00:13:46,384
+follow. When a company's results depend on
+
+345
+00:13:46,424 --> 00:13:48,584
+its own estimates, the most important
+
+346
+00:13:48,624 --> 00:13:51,084
+question is not how big the number is.
+
+347
+00:13:51,124 --> 00:13:53,831
+It is who decided that number, and what
+
+348
+00:13:53,871 --> 00:13:55,550
+happens to them if it turns out to be
+
+349
+00:13:55,590 --> 00:13:58,609
+wrong. At Enron, the people who made the
+
+350
+00:13:58,649 --> 00:14:00,830
+estimates were the people who got paid for
+
+351
+00:14:00,870 --> 00:14:04,302
+them. Next time on Boardroom Autopsy, we
+
+352
+00:14:04,342 --> 00:14:06,222
+open the file on a company that held the
+
+353
+00:14:06,262 --> 00:14:09,281
+DNA of millions of customers, was once
+
+354
+00:14:09,321 --> 00:14:12,597
+valued at about six billion dollars, and
+
+355
+00:14:12,637 --> 00:14:15,041
+still ended up in bankruptcy court.
+
+356
+00:14:15,294 --> 00:14:18,669
+It's 23andMe, and it's case number six.
+
+357
+00:14:19,000 --> 00:14:20,701
+Subscribe so you don't miss it.
+
