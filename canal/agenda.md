@@ -10,6 +10,7 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 | 2026-12-20 | #003 Nokia | L5tOSWl6sjc | OIKJhEtksWw | ocmYrNkCutY | BZfboRrfeU0 |
 | 2026-12-21 | #004 Red Lobster | zo9d9RXYB9A | q46kYeb7r-o (Who Killed It?) | nRV2n3WlxeE (What Would You Do?) | 9edQipMZ-oQ (Then vs Now) |
 | 2026-12-22 | #005 Enron | -RvtN-ydQQE | GX0rvPM17to (Fatal Decision) | iqB9-AV7iAM (By the Numbers) | 0U_IPoO8T50 (Myth vs Fact) |
+| 2026-12-23 | #006 23andMe | 19YD_PJ18pQ | BBbeEy4xzJI (Who Killed It?) | m5q7nbgpAiU (What Would You Do?) | ey54h2CbDyo (Then vs Now) |
 
 Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
 Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.

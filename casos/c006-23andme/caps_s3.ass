@@ -1,0 +1,65 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:03.09,C,,0,0,0,,23andMe, then and now.
+Dialogue: 0,0:00:03.33,0:00:05.15,C,,0,0,0,,Then: 2008.
+Dialogue: 0,0:00:05.21,0:00:06.36,C,,0,0,0,,Time magazine names
+Dialogue: 0,0:00:06.40,0:00:07.54,C,,0,0,0,,its saliva test the
+Dialogue: 0,0:00:07.58,0:00:09.17,C,,0,0,0,,invention of the year.
+Dialogue: 0,0:00:09.21,0:00:09.97,C,,0,0,0,,The company is backed
+Dialogue: 0,0:00:10.01,0:00:11.01,C,,0,0,0,,by Google, the kit
+Dialogue: 0,0:00:11.05,0:00:12.31,C,,0,0,0,,costs nine hundred and
+Dialogue: 0,0:00:12.35,0:00:13.47,C,,0,0,0,,ninety-nine dollars,
+Dialogue: 0,0:00:13.51,0:00:14.48,C,,0,0,0,,and people throw spit
+Dialogue: 0,0:00:14.52,0:00:15.85,C,,0,0,0,,parties to try it.
+Dialogue: 0,0:00:16.11,0:00:17.36,C,,0,0,0,,Now: the company went
+Dialogue: 0,0:00:17.40,0:00:18.32,C,,0,0,0,,through bankruptcy in
+Dialogue: 0,0:00:18.36,0:00:20.67,C,,0,0,0,,2025. Then:
+Dialogue: 0,0:00:20.71,0:00:22.95,C,,0,0,0,,2021. 23andMe goes
+Dialogue: 0,0:00:22.99,0:00:24.00,C,,0,0,0,,public through a SPAC,
+Dialogue: 0,0:00:24.04,0:00:25.26,C,,0,0,0,,and within days the
+Dialogue: 0,0:00:25.30,0:00:26.28,C,,0,0,0,,company is worth about
+Dialogue: 0,0:00:26.32,0:00:28.10,C,,0,0,0,,six billion dollars.
+Dialogue: 0,0:00:28.26,0:00:29.46,C,,0,0,0,,Now: it was sold in a
+Dialogue: 0,0:00:29.50,0:00:30.52,C,,0,0,0,,bankruptcy auction for
+Dialogue: 0,0:00:30.56,0:00:31.61,C,,0,0,0,,three hundred and five
+Dialogue: 0,0:00:31.65,0:00:32.95,C,,0,0,0,,million dollars, to a
+Dialogue: 0,0:00:32.99,0:00:34.16,C,,0,0,0,,nonprofit led by its
+Dialogue: 0,0:00:34.20,0:00:35.40,C,,0,0,0,,own founder.
+Dialogue: 0,0:00:35.65,0:00:37.14,C,,0,0,0,,Then: it held the DNA
+Dialogue: 0,0:00:37.18,0:00:38.18,C,,0,0,0,,of more than fifteen
+Dialogue: 0,0:00:38.22,0:00:39.38,C,,0,0,0,,million customers, and
+Dialogue: 0,0:00:39.42,0:00:40.21,C,,0,0,0,,promised to keep it
+Dialogue: 0,0:00:40.25,0:00:41.94,C,,0,0,0,,safe. Now:
+Dialogue: 0,0:00:41.98,0:00:43.50,C,,0,0,0,,after a 2023 breach
+Dialogue: 0,0:00:43.54,0:00:44.32,C,,0,0,0,,exposed data from
+Dialogue: 0,0:00:44.36,0:00:45.49,C,,0,0,0,,about six point nine
+Dialogue: 0,0:00:45.53,0:00:46.59,C,,0,0,0,,million people,
+Dialogue: 0,0:00:46.63,0:00:47.57,C,,0,0,0,,attorneys general told
+Dialogue: 0,0:00:47.61,0:00:48.46,C,,0,0,0,,customers to consider
+Dialogue: 0,0:00:48.50,0:00:49.63,C,,0,0,0,,deleting their DNA,
+Dialogue: 0,0:00:49.67,0:00:50.63,C,,0,0,0,,and close to two
+Dialogue: 0,0:00:50.67,0:00:51.56,C,,0,0,0,,million asked for
+Dialogue: 0,0:00:51.60,0:00:52.65,C,,0,0,0,,deletion.
+Dialogue: 0,0:00:52.74,0:00:53.92,C,,0,0,0,,Then: seven
+Dialogue: 0,0:00:53.96,0:00:54.85,C,,0,0,0,,independent directors
+Dialogue: 0,0:00:54.89,0:00:55.94,C,,0,0,0,,on the board.
+Dialogue: 0,0:00:56.00,0:00:57.05,C,,0,0,0,,Now: in September
+Dialogue: 0,0:00:57.09,0:00:59.07,C,,0,0,0,,2024, all seven quit
+Dialogue: 0,0:00:59.11,0:01:00.16,C,,0,0,0,,on the same day.
+Dialogue: 0,0:01:00.48,0:01:01.72,C,,0,0,0,,Then: the future of
+Dialogue: 0,0:01:01.76,0:01:02.79,C,,0,0,0,,medicine.
+Dialogue: 0,0:01:02.83,0:01:04.18,C,,0,0,0,,Now: a lesson in what
+Dialogue: 0,0:01:04.22,0:01:05.00,C,,0,0,0,,happens when you sell
+Dialogue: 0,0:01:05.04,0:01:05.95,C,,0,0,0,,a product customers
+Dialogue: 0,0:01:05.99,0:01:07.35,C,,0,0,0,,only need once.
+Dialogue: 0,0:01:07.56,0:01:08.56,C,,0,0,0,,Same name, same
+Dialogue: 0,0:01:08.60,0:01:09.72,C,,0,0,0,,website, a very
+Dialogue: 0,0:01:09.76,0:01:10.67,C,,0,0,0,,different company.
+Dialogue: 0,0:01:10.71,0:01:11.90,C,,0,0,0,,The full autopsy is on
+Dialogue: 0,0:01:11.94,0:01:12.99,C,,0,0,0,,the channel.
