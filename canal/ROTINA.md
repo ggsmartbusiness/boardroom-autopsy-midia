@@ -22,7 +22,7 @@ Tudo sobe **privado com publishAt**; a pessoa revisa de manhã. Datas e IDs fica
 ## Qual trabalho fazer hoje (atualizado em 22/12/2026: meta de folga para não haver atrasos)
 Meta: **sempre 3 dias de shorts prontos à frente** e **o longo do próximo sábado pronto até a terça anterior**.
 Cada rodada faz os trabalhos abaixo **em sequência**, até a meta estar cumprida ou acabar a cota de voz/upload:
-1. **Pendências primeiro:** qualquer data dos próximos 3 dias com "FALHOU" ou "pendente" na agenda, ou mp4 parado em /mnt/project-files/boardroom-autopsy/: terminar e subir.
+1. **Pendências primeiro:** qualquer data dos próximos 3 dias com "FALHOU" ou "pendente" na agenda, ou mp4 parado em /mnt/project-files/boardroom-autopsy/ de uma data que ainda não tem ID na agenda: terminar e subir. (Muitos mp4 ali são só cópias para revisão de vídeos já agendados: se a agenda já tem o ID, não subir de novo.)
 2. **Longo semanal:** se o próximo sábado (ou o seguinte, se o próximo já estiver feito) não tiver longo e faltarem 10 dias ou menos, produzir esse longo.
 3. **Shorts:** enquanto houver menos de 3 dias com shorts agendados à frente (contando a partir de amanhã), produzir os 3 shorts da próxima data sem shorts.
 4. Se nada faltar, não produzir nada e dizer isso no resumo.
