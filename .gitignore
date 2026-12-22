@@ -22,3 +22,10 @@ casos/**/*.mp4
 casos/**/tm_*.json
 casos/**/img/*.jpg
 casos/**/img/*.png
+videos/**/.ponte/
+videos/**/audios/*.wav
+videos/**/audios/raw/
+videos/**/imagens/*.jpg
+videos/**/imagens/*.png
+videos/**/videos/*
+videos/**/renders/*

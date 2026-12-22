@@ -1,0 +1,72 @@
+{
+ "titulo": "<título>",
+ "quadro": "Myth vs Fact",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "<o fato>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "<o mito>",
+    "destaque": "<trecho>",
+    "fonte": "<onde se repete>"
+   },
+   "transicao": "corte"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "<MYTH>"
+   },
+   "transicao": "corte",
+   "fundo": "<foto>"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "deslizar",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  },
+  {
+   "em": "<o fato>",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Myth",
+     "valor": "<x>",
+     "nota": "<nota>"
+    },
+    "b": {
+     "rotulo": "Fact",
+     "valor": "<y>",
+     "nota": "<nota>",
+     "em": "<frase>"
+    }
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte"
+  }
+ ]
+}

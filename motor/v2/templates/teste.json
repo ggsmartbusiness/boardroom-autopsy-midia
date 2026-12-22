@@ -1,0 +1,30 @@
+{
+ "titulo": "<título>",
+ "quadro": "Teste",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "<foto forte>",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "gancho": "<*palavra* do gancho>"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 100,
+    "rotulo": "<rótulo>"
+   },
+   "transicao": "zoom",
+   "fundo": "<foto>"
+  }
+ ]
+}
