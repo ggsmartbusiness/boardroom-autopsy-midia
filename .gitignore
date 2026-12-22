@@ -12,3 +12,6 @@ casos/*/teste/tm_*.json
 casos/*/teste/*/frames/
 casos/*/teste/*/audio/
 casos/*/teste/*/*.wav
+casos/*/img/*.jpg
+casos/*/img/*.png
+casos/*/img/*.tmp
