@@ -15,3 +15,10 @@ casos/*/teste/*/*.wav
 casos/*/img/*.jpg
 casos/*/img/*.png
 casos/*/img/*.tmp
+casos/**/audio/
+casos/**/frames_*/
+casos/**/*.wav
+casos/**/*.mp4
+casos/**/tm_*.json
+casos/**/img/*.jpg
+casos/**/img/*.png

@@ -1,0 +1,68 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.70,0:00:03.34,C,,0,0,0,,It's 1981, and you run
+Dialogue: 0,0:00:03.38,0:00:04.06,C,,0,0,0,,Kodak. You sell most
+Dialogue: 0,0:00:04.10,0:00:05.17,C,,0,0,0,,of the film in
+Dialogue: 0,0:00:05.21,0:00:07.05,C,,0,0,0,,America, and every
+Dialogue: 0,0:00:07.09,0:00:08.58,C,,0,0,0,,photo people take
+Dialogue: 0,0:00:08.62,0:00:09.28,C,,0,0,0,,makes you money twice:
+Dialogue: 0,0:00:09.32,0:00:11.06,C,,0,0,0,,once for the roll, and
+Dialogue: 0,0:00:11.10,0:00:12.02,C,,0,0,0,,again for the prints.
+Dialogue: 0,0:00:12.06,0:00:13.70,C,,0,0,0,,Then a report lands on
+Dialogue: 0,0:00:13.74,0:00:14.97,C,,0,0,0,,your desk.
+Dialogue: 0,0:00:15.07,0:00:15.64,C,,0,0,0,,Your own market
+Dialogue: 0,0:00:15.68,0:00:16.87,C,,0,0,0,,researcher, Vince
+Dialogue: 0,0:00:16.91,0:00:18.26,C,,0,0,0,,Barabba, has studied
+Dialogue: 0,0:00:18.30,0:00:19.70,C,,0,0,0,,digital photography.
+Dialogue: 0,0:00:19.80,0:00:20.84,C,,0,0,0,,His conclusion:
+Dialogue: 0,0:00:20.88,0:00:21.87,C,,0,0,0,,digital will replace
+Dialogue: 0,0:00:21.91,0:00:23.06,C,,0,0,0,,film one day, but you
+Dialogue: 0,0:00:23.10,0:00:24.03,C,,0,0,0,,have about ten years
+Dialogue: 0,0:00:24.07,0:00:24.99,C,,0,0,0,,to prepare.
+Dialogue: 0,0:00:25.03,0:00:25.99,C,,0,0,0,,Option one is to go
+Dialogue: 0,0:00:26.03,0:00:27.39,C,,0,0,0,,all in on digital now,
+Dialogue: 0,0:00:27.43,0:00:28.23,C,,0,0,0,,even if it eats into
+Dialogue: 0,0:00:28.27,0:00:29.31,C,,0,0,0,,your film business.
+Dialogue: 0,0:00:29.35,0:00:30.59,C,,0,0,0,,Option two is to keep
+Dialogue: 0,0:00:30.63,0:00:31.68,C,,0,0,0,,milking film, and use
+Dialogue: 0,0:00:31.72,0:00:32.73,C,,0,0,0,,digital only where it
+Dialogue: 0,0:00:32.77,0:00:33.32,C,,0,0,0,,helps sell more
+Dialogue: 0,0:00:33.36,0:00:34.15,C,,0,0,0,,prints.
+Dialogue: 0,0:00:34.19,0:00:35.11,C,,0,0,0,,Before you answer, one
+Dialogue: 0,0:00:35.15,0:00:35.94,C,,0,0,0,,more fact.
+Dialogue: 0,0:00:35.98,0:00:36.95,C,,0,0,0,,Your engineers built
+Dialogue: 0,0:00:36.99,0:00:37.70,C,,0,0,0,,the first digital
+Dialogue: 0,0:00:37.74,0:00:38.72,C,,0,0,0,,camera six years
+Dialogue: 0,0:00:38.76,0:00:39.55,C,,0,0,0,,earlier, so you
+Dialogue: 0,0:00:39.59,0:00:40.21,C,,0,0,0,,already own the
+Dialogue: 0,0:00:40.25,0:00:41.30,C,,0,0,0,,technology.
+Dialogue: 0,0:00:41.37,0:00:42.71,C,,0,0,0,,So, what would you do?
+Dialogue: 0,0:00:42.81,0:00:43.52,C,,0,0,0,,Here's what really
+Dialogue: 0,0:00:43.56,0:00:44.16,C,,0,0,0,,happened.
+Dialogue: 0,0:00:44.20,0:00:45.62,C,,0,0,0,,Kodak chose option
+Dialogue: 0,0:00:45.66,0:00:47.15,C,,0,0,0,,two. It spent heavily
+Dialogue: 0,0:00:47.19,0:00:48.55,C,,0,0,0,,on digital, but mostly
+Dialogue: 0,0:00:48.59,0:00:49.84,C,,0,0,0,,to protect film.
+Dialogue: 0,0:00:49.94,0:00:51.53,C,,0,0,0,,In 1996 it launched
+Dialogue: 0,0:00:51.57,0:00:52.84,C,,0,0,0,,Advantix, a film
+Dialogue: 0,0:00:52.88,0:00:53.79,C,,0,0,0,,system with digital
+Dialogue: 0,0:00:53.83,0:00:54.95,C,,0,0,0,,features, at a cost of
+Dialogue: 0,0:00:54.99,0:00:55.91,C,,0,0,0,,about five hundred
+Dialogue: 0,0:00:55.95,0:00:57.12,C,,0,0,0,,million dollars.
+Dialogue: 0,0:00:57.22,0:00:58.22,C,,0,0,0,,Digital cameras took
+Dialogue: 0,0:00:58.26,0:00:59.23,C,,0,0,0,,off anyway.
+Dialogue: 0,0:00:59.27,0:01:00.79,C,,0,0,0,,By 2005, Kodak was the
+Dialogue: 0,0:01:00.83,0:01:01.74,C,,0,0,0,,number one seller of
+Dialogue: 0,0:01:01.78,0:01:02.54,C,,0,0,0,,digital cameras in
+Dialogue: 0,0:01:02.58,0:01:03.54,C,,0,0,0,,America, but the
+Dialogue: 0,0:01:03.58,0:01:04.92,C,,0,0,0,,profits were thin.
+Dialogue: 0,0:01:05.02,0:01:06.35,C,,0,0,0,,In 2012, it filed for
+Dialogue: 0,0:01:06.39,0:01:07.30,C,,0,0,0,,bankruptcy.
+Dialogue: 0,0:01:07.34,0:01:08.16,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:08.20,0:01:09.25,C,,0,0,0,,the channel.

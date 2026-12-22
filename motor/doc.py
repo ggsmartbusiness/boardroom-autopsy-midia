@@ -25,6 +25,9 @@ import numpy as np
 FPS = 24
 MAXSHOT = 4.5  # nenhuma cena deve passar disso (o "check" avisa); a média deve ficar em 2-3 s
 
+_CUR = None
+def _work(rng): _CUR._work(rng)
+
 class Doc:
     def __init__(s, here, TL, name, vertical=False, desat=.5):
         s.here, s.TL, s.name, s.vert, s.desat = here, TL, name, vertical, desat
@@ -225,7 +228,8 @@ class Doc:
                 if x[1] == "clip": s.clip(i, x[2], x[3] or {}, e[i] - x[0], x[0], x[0])
             import multiprocessing as mp
             chunks = [range(a, min(a + 48, n)) for a in range(0, n, 48)]
-            with mp.get_context("fork").Pool(4) as pool: list(pool.imap_unordered(s._work, chunks))
+            global _CUR; _CUR = s  # o fork copia o objeto; só o intervalo de quadros passa pelo pickle
+            with mp.get_context("fork").Pool(4) as pool: list(pool.imap_unordered(_work, chunks))
             print("frames", n, "total", round(s.TOTAL, 2))
         elif cmd == "mix": s.mix(sys.argv[2:])
         elif cmd == "tm": s.tm()
@@ -255,6 +259,8 @@ def card_quote(text, source):
         for ln in lines:
             k = max(0, min(len(ln), n - shown)); shown += len(ln) + 1
             d.text(((W - maxw) // 2, y), "\u201c" * (ln is lines[0]) + ln[:k] + "\u201d" * (ln is lines[-1] and k == len(ln)), font=fn, fill=(28, 28, 32)); y += 84
-        d.text(((W - maxw) // 2, y + 30), "\u2014 " + source, font=font(PM, 32), fill=(140, 60, 40, int(255 * ease(p * 3 - 1.5))))
+        fs = 32
+        while fs > 20 and d.textlength("\u2014 " + source, font=font(PM, fs)) > maxw: fs -= 2
+        d.text(((W - maxw) // 2, y + 30), "\u2014 " + source, font=font(PM, fs), fill=(140, 60, 40, int(255 * ease(p * 3 - 1.5))))
         return im
     return f

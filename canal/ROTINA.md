@@ -19,12 +19,17 @@ Tudo sobe **privado com publishAt**; a pessoa revisa de manhã. Datas e IDs fica
   6. Then vs Now: a empresa no auge comparada com hoje.
   Dias pares do mês: quadros 1, 2, 3. Dias ímpares: 4, 5, 6. Horários: 15:00, 19:00 e 22:00 (Brasília), na ordem dos quadros.
 
-## Qual trabalho fazer hoje (uma rodada = um trabalho, nesta ordem de prioridade)
-1. **Fase diária** (datas até 24/12/2026): se a próxima data livre da agenda for até 24/12 e houver menos de 3 dias agendados à frente, produzir o caso inteiro dessa data (longo + 3 shorts).
-2. **Longo semanal:** se o próximo sábado (ou o seguinte, se o próximo já estiver feito) ainda não tiver longo e faltarem 7 dias ou menos, produzir esse longo (só o longo, sem shorts).
-3. **Shorts:** se houver menos de 3 dias com shorts agendados à frente, produzir os 3 shorts da próxima data sem shorts.
-4. Se nada disso faltar, não produzir nada e dizer isso no resumo.
-Se sobrar tempo e cota depois do trabalho, pode fazer o próximo da lista.
+## Qual trabalho fazer hoje (atualizado em 22/12/2026: meta de folga para não haver atrasos)
+Meta: **sempre 3 dias de shorts prontos à frente** e **o longo do próximo sábado pronto até a terça anterior**.
+Cada rodada faz os trabalhos abaixo **em sequência**, até a meta estar cumprida ou acabar a cota de voz/upload:
+1. **Pendências primeiro:** qualquer data dos próximos 3 dias com "FALHOU" ou "pendente" na agenda, ou mp4 parado em /mnt/project-files/boardroom-autopsy/: terminar e subir.
+2. **Longo semanal:** se o próximo sábado (ou o seguinte, se o próximo já estiver feito) não tiver longo e faltarem 10 dias ou menos, produzir esse longo.
+3. **Shorts:** enquanto houver menos de 3 dias com shorts agendados à frente (contando a partir de amanhã), produzir os 3 shorts da próxima data sem shorts.
+4. Se nada faltar, não produzir nada e dizer isso no resumo.
+Limites: o canal aceita ~10 uploads em 24 h; a voz do Gemini tem ~10-12 pedidos/dia no modelo principal (o script troca de modelo sozinho).
+Existe também a **rodada de reforço da tarde** (tarefa agendada "Boardroom Autopsy: reforço da tarde"): segue esta mesma seção e só trabalha se faltar algo.
+Modelo de código no estilo novo: `casos/c001-kodak/shorts-2512/shorts.py` (3 shorts verticais num arquivo) e `casos/c003-nokia/teste/v4/v4.py` (ritmo do longo).
+**Não usar mais `casos/c002-blockbuster` como modelo** (é do estilo antigo), mesmo que o pedido da tarefa agendada cite essa pasta.
 
 ## Regras do canal (não negociáveis)
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
@@ -63,6 +68,7 @@ Referência: `casos/c003-nokia/teste/v4/` (o "teste v4 do Nokia"). Motor: `motor
 4. Voz: `python3 ../../motor/tts.py tts_items.json audio/raw` (Iapetus, temp 0.6, seed 7; a chave vem do Network secret do ambiente).
    O gemini-3.8-flash-tts esgota após ~10-12 pedidos/dia; o script alterna para 3.1-flash-tts-preview e 3.8-flash-lite-tts (o 2.5-flash-preview-tts gerou gravações quebradas em 20/12: não usar).
 5. `python3 ../../motor/split.py` (gera `audio/<bloco>.wav` e os tempos por palavra). Se der "sub-word alignment", regravar só aquele capítulo. **Não rodar norm.py.**
+   Depois: `python3 ../../motor/tighten.py <blocos>` encurta pausas longas (máx. 0,30 s entre palavras e 0,45 s entre frases) sem acelerar a voz. Meta: ~170-180 palavras/min.
 6. Fotos: `python3 ../../motor/commons.py busca "<empresa>" "<fundador>" "<produto>" "<sede>" ...` (em inglês e na língua do país).
    Escolher as de licença [ok] e baixar: `python3 ../../motor/commons.py baixa chave="Título exato.jpg" ...` -> `img/<chave>.jpg` + `img/credits.json`.
    Meta para o longo semanal: 40+ fotos reais; para 3 shorts: 10-20. As fotos não vão para o git (só o `credits.json`). Se o Commons der 429, esperar e tentar de novo.
