@@ -1,0 +1,69 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.36,C,,0,0,0,,BlackBerry's fatal
+Dialogue: 0,0:00:01.40,0:00:02.64,C,,0,0,0,,decision was not
+Dialogue: 0,0:00:02.68,0:00:04.34,C,,0,0,0,,ignoring the iPhone.
+Dialogue: 0,0:00:04.39,0:00:05.39,C,,0,0,0,,It was saying no to
+Dialogue: 0,0:00:05.43,0:00:07.13,C,,0,0,0,,its own best idea.
+Dialogue: 0,0:00:07.41,0:00:08.61,C,,0,0,0,,In 2005, the company
+Dialogue: 0,0:00:08.65,0:00:09.56,C,,0,0,0,,launched BlackBerry
+Dialogue: 0,0:00:09.60,0:00:11.28,C,,0,0,0,,Messenger, or BBM.
+Dialogue: 0,0:00:11.32,0:00:12.26,C,,0,0,0,,It was free, it was
+Dialogue: 0,0:00:12.30,0:00:13.45,C,,0,0,0,,instant, and you could
+Dialogue: 0,0:00:13.49,0:00:14.28,C,,0,0,0,,see when your message
+Dialogue: 0,0:00:14.32,0:00:15.57,C,,0,0,0,,was delivered and when
+Dialogue: 0,0:00:15.61,0:00:16.66,C,,0,0,0,,it was read.
+Dialogue: 0,0:00:16.90,0:00:18.33,C,,0,0,0,,People loved it so
+Dialogue: 0,0:00:18.37,0:00:19.30,C,,0,0,0,,much that some of them
+Dialogue: 0,0:00:19.34,0:00:20.44,C,,0,0,0,,stayed with BlackBerry
+Dialogue: 0,0:00:20.48,0:00:21.75,C,,0,0,0,,just for that.
+Dialogue: 0,0:00:21.99,0:00:23.40,C,,0,0,0,,But by 2011, customers
+Dialogue: 0,0:00:23.44,0:00:24.30,C,,0,0,0,,in America were
+Dialogue: 0,0:00:24.34,0:00:25.72,C,,0,0,0,,leaving for the iPhone
+Dialogue: 0,0:00:25.76,0:00:26.88,C,,0,0,0,,and Android, and
+Dialogue: 0,0:00:26.92,0:00:28.51,C,,0,0,0,,co-CEO Jim Balsillie
+Dialogue: 0,0:00:28.55,0:00:29.60,C,,0,0,0,,had a plan.
+Dialogue: 0,0:00:29.67,0:00:30.86,C,,0,0,0,,He wanted to put BBM
+Dialogue: 0,0:00:30.90,0:00:31.97,C,,0,0,0,,on every phone in the
+Dialogue: 0,0:00:32.01,0:00:33.24,C,,0,0,0,,world, and turn it
+Dialogue: 0,0:00:33.28,0:00:34.30,C,,0,0,0,,into the replacement
+Dialogue: 0,0:00:34.34,0:00:35.65,C,,0,0,0,,for text messages.
+Dialogue: 0,0:00:36.02,0:00:36.61,C,,0,0,0,,Other people in the
+Dialogue: 0,0:00:36.65,0:00:38.08,C,,0,0,0,,company were afraid.
+Dialogue: 0,0:00:38.12,0:00:39.09,C,,0,0,0,,If BBM works on an
+Dialogue: 0,0:00:39.13,0:00:39.99,C,,0,0,0,,iPhone, they thought,
+Dialogue: 0,0:00:40.03,0:00:41.34,C,,0,0,0,,why would anyone buy a
+Dialogue: 0,0:00:41.38,0:00:42.43,C,,0,0,0,,BlackBerry?
+Dialogue: 0,0:00:42.73,0:00:44.25,C,,0,0,0,,In January 2012, a new
+Dialogue: 0,0:00:44.29,0:00:45.81,C,,0,0,0,,CEO took over, and he
+Dialogue: 0,0:00:45.85,0:00:46.76,C,,0,0,0,,canceled the plan to
+Dialogue: 0,0:00:46.80,0:00:48.57,C,,0,0,0,,focus on new phones.
+Dialogue: 0,0:00:49.11,0:00:49.85,C,,0,0,0,,Balsillie left the
+Dialogue: 0,0:00:49.89,0:00:50.92,C,,0,0,0,,board, and later said
+Dialogue: 0,0:00:50.96,0:00:51.99,C,,0,0,0,,this decision was the
+Dialogue: 0,0:00:52.03,0:00:53.00,C,,0,0,0,,reason.
+Dialogue: 0,0:00:53.04,0:00:53.81,C,,0,0,0,,The new phones arrived
+Dialogue: 0,0:00:53.85,0:00:55.37,C,,0,0,0,,in 2013, and they
+Dialogue: 0,0:00:55.41,0:00:56.42,C,,0,0,0,,failed.
+Dialogue: 0,0:00:56.46,0:00:57.84,C,,0,0,0,,BBM did finally come
+Dialogue: 0,0:00:57.88,0:00:58.63,C,,0,0,0,,to the iPhone and
+Dialogue: 0,0:00:58.67,0:01:00.16,C,,0,0,0,,Android that October,
+Dialogue: 0,0:01:00.20,0:01:01.25,C,,0,0,0,,but by then WhatsApp
+Dialogue: 0,0:01:01.29,0:01:02.44,C,,0,0,0,,already had hundreds
+Dialogue: 0,0:01:02.48,0:01:04.05,C,,0,0,0,,of millions of users.
+Dialogue: 0,0:01:04.19,0:01:05.21,C,,0,0,0,,Four months later,
+Dialogue: 0,0:01:05.25,0:01:06.19,C,,0,0,0,,Facebook agreed to buy
+Dialogue: 0,0:01:06.23,0:01:07.07,C,,0,0,0,,WhatsApp for about
+Dialogue: 0,0:01:07.11,0:01:08.47,C,,0,0,0,,nineteen billion
+Dialogue: 0,0:01:08.51,0:01:09.55,C,,0,0,0,,dollars.
+Dialogue: 0,0:01:09.59,0:01:10.46,C,,0,0,0,,BlackBerry protected
+Dialogue: 0,0:01:10.50,0:01:11.83,C,,0,0,0,,the phone, and lost
+Dialogue: 0,0:01:11.87,0:01:12.68,C,,0,0,0,,the message.
+Dialogue: 0,0:01:12.72,0:01:13.62,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:13.66,0:01:14.71,C,,0,0,0,,the channel.
