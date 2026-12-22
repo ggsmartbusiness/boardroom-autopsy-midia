@@ -68,7 +68,11 @@ Referência: `casos/c003-nokia/teste/v4/` (o "teste v4 do Nokia"). Motor: `motor
 4. Voz: `python3 ../../motor/tts.py tts_items.json audio/raw` (Iapetus, temp 0.6, seed 7; a chave vem do Network secret do ambiente).
    O gemini-3.8-flash-tts esgota após ~10-12 pedidos/dia; o script alterna para 3.1-flash-tts-preview e 3.8-flash-lite-tts (o 2.5-flash-preview-tts gerou gravações quebradas em 20/12: não usar).
 5. `python3 ../../motor/split.py` (gera `audio/<bloco>.wav` e os tempos por palavra). Se der "sub-word alignment", regravar só aquele capítulo. **Não rodar norm.py.**
-   Depois: `python3 ../../motor/tighten.py <blocos>` encurta pausas longas (máx. 0,30 s entre palavras e 0,45 s entre frases) sem acelerar a voz. Meta: ~170-180 palavras/min.
+   O `split.py` corta sozinho a instrução de narração quando o gemini-3.8-flash-tts a lê em voz alta (aconteceu nos 3 shorts de 25/12).
+   Depois: `python3 ../../motor/tighten.py <blocos>` encurta só silêncio real (máx. 0,30 s no meio da frase, 0,55 s no fim) e realinha.
+   **Obrigatório antes do render:** `python3 ../../motor/confere.py <blocos>` tem de dar OK em todos (compara a fala com o roteiro e a sincronia das legendas).
+   Se der PROBLEMA, regravar o bloco (apagar `audio/raw/<nome>.wav`, `audio/<bloco>.*`) e repetir. Se o áudio mudar depois do render, apagar `frames_<nome>/`.
+   Trocar vídeo já agendado: `python3 ../../motor/yt.py unschedule <id antigo>`, subir o novo e atualizar a agenda.
 6. Fotos: `python3 ../../motor/commons.py busca "<empresa>" "<fundador>" "<produto>" "<sede>" ...` (em inglês e na língua do país).
    Escolher as de licença [ok] e baixar: `python3 ../../motor/commons.py baixa chave="Título exato.jpg" ...` -> `img/<chave>.jpg` + `img/credits.json`.
    Meta para o longo semanal: 40+ fotos reais; para 3 shorts: 10-20. As fotos não vão para o git (só o `credits.json`). Se o Commons der 429, esperar e tentar de novo.

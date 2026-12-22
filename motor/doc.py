@@ -246,8 +246,8 @@ def card_number(big, sub="", color=None):
         return im
     return f
 
-def card_quote(text, source):
-    """citação ou trecho de documento real, em papel, com a fonte embaixo (nunca imitar logotipo de jornal)"""
+def card_quote(text, source, quotes=True):
+    """citação ou trecho de documento real, em papel, com a fonte embaixo; quotes=False quando for resumo e não a frase literal (nunca imitar logotipo de jornal)"""
     def f(p, t, W, H):
         im = Image.new("RGBA", (W, H), (233, 226, 210, 255)); d = ImageDraw.Draw(im)
         maxw = int(W * (.72 if W > H else .82)); fn = font(DM, 64 if W > H else 58); words = text.split(); lines, cur = [], ""
@@ -258,7 +258,7 @@ def card_quote(text, source):
         lines.append(cur); n = int(len(text) * min(1, p * 2.2)); shown = 0; y = H // 2 - len(lines) * 42
         for ln in lines:
             k = max(0, min(len(ln), n - shown)); shown += len(ln) + 1
-            d.text(((W - maxw) // 2, y), "\u201c" * (ln is lines[0]) + ln[:k] + "\u201d" * (ln is lines[-1] and k == len(ln)), font=fn, fill=(28, 28, 32)); y += 84
+            d.text(((W - maxw) // 2, y), "\u201c" * (quotes and ln is lines[0]) + ln[:k] + "\u201d" * (quotes and ln is lines[-1] and k == len(ln)), font=fn, fill=(28, 28, 32)); y += 84
         fs = 32
         while fs > 20 and d.textlength("\u2014 " + source, font=font(PM, fs)) > maxw: fs -= 2
         d.text(((W - maxw) // 2, y + 30), "\u2014 " + source, font=font(PM, fs), fill=(140, 60, 40, int(255 * ease(p * 3 - 1.5))))

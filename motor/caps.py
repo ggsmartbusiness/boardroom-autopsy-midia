@@ -26,20 +26,30 @@ def word_times(b):
     return [[w, st + T0[i], st + T1[i]] for i, w in enumerate(tw)]
 maxc = 42 if MODE == "srt" else 22
 cues = []
-for b in TM["ORDER"]:
-    cur = []
-    for w in word_times(b):
-        txt = " ".join(x[0] for x in cur + [w])
-        if cur and len(txt) > maxc: cues.append(cur); cur = [w]
-        else: cur.append(w)
-        if re.search(r"[.?!:]$", w[0]) and len(" ".join(x[0] for x in cur)) > (18 if MODE == "srt" else 6): cues.append(cur); cur = []
-    if cur: cues.append(cur)
+# quebra por sentido: nunca atravessa ponto/vírgula à toa nem termina em palavra solta ("the", "of", "and"...)
+FRACAS = set("a an the of to in on at by for from with and or but so as is was are were it its his her their your that this about one two twenty five eight hundred".split())
+def grupos(ws):
+    n = len(ws); best = [(0, 0)] + [(1e9, 0)] * n
+    for j in range(1, n + 1):
+        for i in range(j - 1, -1, -1):
+            t = " ".join(x[0] for x in ws[i:j])
+            if len(t) > maxc and j - i > 1: break
+            c = best[i][0] + 1 + (max(0, maxc * .55 - len(t)) / maxc) ** 2 * 6
+            fim = ws[j - 1][0]
+            if j < n and not re.search(r"[.,;:?!]$", fim) and norm(fim) in FRACAS: c += 1.2
+            c += sum(1.5 for x in ws[i:j - 1] if re.search(r"[,;]$", x[0])) + sum(8 for x in ws[i:j - 1] if re.search(r"[.?!:]$", x[0]))
+            c += 4 * max((ws[k + 1][1] - ws[k][2] > .25) for k in range(i, j - 1)) if j - i > 1 else 0   # pausa na voz = troca de legenda
+            if c < best[j][0]: best[j] = (c, i)
+    out = []; j = n
+    while j: i = best[j][1]; out.append(ws[i:j]); j = i
+    return out[::-1]
+for b in TM["ORDER"]: cues += grupos(word_times(b))
 cues = [(c[0][1], c[-1][2], " ".join(x[0] for x in c)) for c in cues]
 # fecha buracos curtos entre legendas e garante duração mínima
 fixed = []
 for i, (a, e, t) in enumerate(cues):
     nxt = cues[i + 1][0] if i + 1 < len(cues) else e + 1
-    e = max(e, a + .7); e = min(e + .35, nxt - .04) if nxt - e < 1.2 else e + .2
+    e = min(max(e + .15, a + .5), nxt)   # some junto com a fala; nunca invade a próxima
     fixed.append((a, e, t))
 def ts(x, sep=","):
     h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60

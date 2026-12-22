@@ -6,63 +6,72 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.70,0:00:01.53,C,,0,0,0,,This is Kodak, then
-Dialogue: 0,0:00:01.57,0:00:02.69,C,,0,0,0,,and now.
-Dialogue: 0,0:00:02.73,0:00:04.33,C,,0,0,0,,Then, in 1988, Kodak
-Dialogue: 0,0:00:04.37,0:00:05.47,C,,0,0,0,,employs about one
-Dialogue: 0,0:00:05.51,0:00:06.91,C,,0,0,0,,hundred and forty-five
-Dialogue: 0,0:00:06.95,0:00:07.34,C,,0,0,0,,thousand people.
-Dialogue: 0,0:00:07.38,0:00:08.28,C,,0,0,0,,In the mid-seventies
-Dialogue: 0,0:00:08.32,0:00:10.50,C,,0,0,0,,it sold about ninety
-Dialogue: 0,0:00:10.54,0:00:12.11,C,,0,0,0,,percent of the film
-Dialogue: 0,0:00:12.15,0:00:13.39,C,,0,0,0,,and eighty-five
-Dialogue: 0,0:00:13.43,0:00:15.18,C,,0,0,0,,percent of the cameras
-Dialogue: 0,0:00:15.22,0:00:15.83,C,,0,0,0,,in America.
-Dialogue: 0,0:00:15.87,0:00:18.45,C,,0,0,0,,In 1997, the company
-Dialogue: 0,0:00:18.49,0:00:19.24,C,,0,0,0,,was worth around
-Dialogue: 0,0:00:19.28,0:00:20.22,C,,0,0,0,,thirty billion
-Dialogue: 0,0:00:20.26,0:00:20.50,C,,0,0,0,,dollars.
-Dialogue: 0,0:00:20.54,0:00:21.76,C,,0,0,0,,Its yellow boxes are
-Dialogue: 0,0:00:21.80,0:00:22.62,C,,0,0,0,,everywhere, and a
-Dialogue: 0,0:00:22.66,0:00:23.58,C,,0,0,0,,Kodak moment is
-Dialogue: 0,0:00:23.62,0:00:24.48,C,,0,0,0,,something people say
-Dialogue: 0,0:00:24.52,0:00:25.50,C,,0,0,0,,out loud.
-Dialogue: 0,0:00:25.54,0:00:26.60,C,,0,0,0,,Now, the story looks
-Dialogue: 0,0:00:26.64,0:00:27.75,C,,0,0,0,,very different.
-Dialogue: 0,0:00:27.85,0:00:29.33,C,,0,0,0,,In January 2012, Kodak
-Dialogue: 0,0:00:29.37,0:00:30.64,C,,0,0,0,,filed for bankruptcy.
-Dialogue: 0,0:00:30.68,0:00:31.41,C,,0,0,0,,It sold about eleven
-Dialogue: 0,0:00:31.45,0:00:32.44,C,,0,0,0,,hundred patents for
-Dialogue: 0,0:00:32.48,0:00:33.17,C,,0,0,0,,around five hundred
-Dialogue: 0,0:00:33.21,0:00:33.72,C,,0,0,0,,and twenty-five
-Dialogue: 0,0:00:33.76,0:00:34.95,C,,0,0,0,,million dollars, and
-Dialogue: 0,0:00:34.99,0:00:35.83,C,,0,0,0,,came out of bankruptcy
-Dialogue: 0,0:00:35.87,0:00:37.25,C,,0,0,0,,in 2013 as a much
-Dialogue: 0,0:00:37.29,0:00:38.05,C,,0,0,0,,smaller company
-Dialogue: 0,0:00:38.09,0:00:38.98,C,,0,0,0,,focused on printing
-Dialogue: 0,0:00:39.02,0:00:40.07,C,,0,0,0,,and chemicals.
-Dialogue: 0,0:00:40.12,0:00:41.41,C,,0,0,0,,In 2020, a government
-Dialogue: 0,0:00:41.45,0:00:42.40,C,,0,0,0,,loan of seven hundred
-Dialogue: 0,0:00:42.44,0:00:43.43,C,,0,0,0,,and sixty-five million
-Dialogue: 0,0:00:43.47,0:00:44.41,C,,0,0,0,,dollars made the stock
-Dialogue: 0,0:00:44.45,0:00:45.70,C,,0,0,0,,explode, until the
-Dialogue: 0,0:00:45.74,0:00:47.08,C,,0,0,0,,loan was put on hold.
-Dialogue: 0,0:00:47.18,0:00:48.78,C,,0,0,0,,In 2025, Kodak warned
-Dialogue: 0,0:00:48.82,0:00:49.60,C,,0,0,0,,investors there was
-Dialogue: 0,0:00:49.64,0:00:50.72,C,,0,0,0,,substantial doubt it
-Dialogue: 0,0:00:50.76,0:00:51.92,C,,0,0,0,,could survive, with
-Dialogue: 0,0:00:51.96,0:00:52.69,C,,0,0,0,,about five hundred
-Dialogue: 0,0:00:52.73,0:00:53.36,C,,0,0,0,,million dollars in
-Dialogue: 0,0:00:53.40,0:00:54.70,C,,0,0,0,,debt coming due.
-Dialogue: 0,0:00:54.80,0:00:55.44,C,,0,0,0,,Then it pulled more
-Dialogue: 0,0:00:55.48,0:00:56.49,C,,0,0,0,,than a billion dollars
-Dialogue: 0,0:00:56.53,0:00:57.44,C,,0,0,0,,out of an overfunded
-Dialogue: 0,0:00:57.48,0:00:58.71,C,,0,0,0,,pension plan and cut
-Dialogue: 0,0:00:58.75,0:00:59.46,C,,0,0,0,,its loan to two
-Dialogue: 0,0:00:59.50,0:01:00.56,C,,0,0,0,,hundred million.
-Dialogue: 0,0:01:00.66,0:01:01.85,C,,0,0,0,,Kodak is still alive.
-Dialogue: 0,0:01:01.89,0:01:03.14,C,,0,0,0,,It still makes film.
-Dialogue: 0,0:01:03.22,0:01:04.07,C,,0,0,0,,It just doesn't own
-Dialogue: 0,0:01:04.11,0:01:05.66,C,,0,0,0,,the moment anymore.
-Dialogue: 0,0:01:05.76,0:01:06.57,C,,0,0,0,,The full case is on
-Dialogue: 0,0:01:06.61,0:01:07.66,C,,0,0,0,,the channel.
+Dialogue: 0,0:00:00.71,0:00:01.75,C,,0,0,0,,This is Kodak,
+Dialogue: 0,0:00:01.81,0:00:02.75,C,,0,0,0,,then and now.
+Dialogue: 0,0:00:03.29,0:00:03.79,C,,0,0,0,,Then,
+Dialogue: 0,0:00:03.83,0:00:04.67,C,,0,0,0,,in 1988,
+Dialogue: 0,0:00:04.67,0:00:05.40,C,,0,0,0,,Kodak employs
+Dialogue: 0,0:00:05.40,0:00:06.08,C,,0,0,0,,about one hundred
+Dialogue: 0,0:00:06.08,0:00:06.68,C,,0,0,0,,and forty-five
+Dialogue: 0,0:00:06.68,0:00:07.55,C,,0,0,0,,thousand people.
+Dialogue: 0,0:00:07.67,0:00:08.57,C,,0,0,0,,In the mid-seventies
+Dialogue: 0,0:00:08.61,0:00:09.42,C,,0,0,0,,it sold about ninety
+Dialogue: 0,0:00:09.42,0:00:10.29,C,,0,0,0,,percent of the film
+Dialogue: 0,0:00:10.29,0:00:11.04,C,,0,0,0,,and eighty-five
+Dialogue: 0,0:00:11.04,0:00:11.90,C,,0,0,0,,percent of the cameras
+Dialogue: 0,0:00:11.90,0:00:12.57,C,,0,0,0,,in America.
+Dialogue: 0,0:00:13.03,0:00:14.07,C,,0,0,0,,In 1997,
+Dialogue: 0,0:00:14.09,0:00:14.92,C,,0,0,0,,the company was worth
+Dialogue: 0,0:00:14.92,0:00:15.55,C,,0,0,0,,around thirty
+Dialogue: 0,0:00:15.55,0:00:16.49,C,,0,0,0,,billion dollars.
+Dialogue: 0,0:00:16.65,0:00:17.42,C,,0,0,0,,Its yellow boxes
+Dialogue: 0,0:00:17.42,0:00:18.19,C,,0,0,0,,are everywhere,
+Dialogue: 0,0:00:18.19,0:00:19.29,C,,0,0,0,,and a Kodak moment
+Dialogue: 0,0:00:19.29,0:00:20.05,C,,0,0,0,,is something people
+Dialogue: 0,0:00:20.05,0:00:20.95,C,,0,0,0,,say out loud.
+Dialogue: 0,0:00:21.89,0:00:22.95,C,,0,0,0,,Now, the story looks
+Dialogue: 0,0:00:22.95,0:00:23.77,C,,0,0,0,,very different.
+Dialogue: 0,0:00:24.21,0:00:25.39,C,,0,0,0,,In January 2012,
+Dialogue: 0,0:00:25.39,0:00:26.00,C,,0,0,0,,Kodak filed
+Dialogue: 0,0:00:26.00,0:00:26.77,C,,0,0,0,,for bankruptcy.
+Dialogue: 0,0:00:27.01,0:00:27.84,C,,0,0,0,,It sold about eleven
+Dialogue: 0,0:00:27.84,0:00:28.60,C,,0,0,0,,hundred patents
+Dialogue: 0,0:00:28.60,0:00:29.11,C,,0,0,0,,for around
+Dialogue: 0,0:00:29.11,0:00:29.54,C,,0,0,0,,five hundred
+Dialogue: 0,0:00:29.54,0:00:30.15,C,,0,0,0,,and twenty-five
+Dialogue: 0,0:00:30.15,0:00:31.05,C,,0,0,0,,million dollars,
+Dialogue: 0,0:00:31.21,0:00:31.68,C,,0,0,0,,and came out
+Dialogue: 0,0:00:31.68,0:00:33.21,C,,0,0,0,,of bankruptcy in 2013
+Dialogue: 0,0:00:33.33,0:00:34.12,C,,0,0,0,,as a much smaller
+Dialogue: 0,0:00:34.12,0:00:34.84,C,,0,0,0,,company focused
+Dialogue: 0,0:00:34.84,0:00:35.37,C,,0,0,0,,on printing
+Dialogue: 0,0:00:35.37,0:00:36.13,C,,0,0,0,,and chemicals.
+Dialogue: 0,0:00:37.05,0:00:37.87,C,,0,0,0,,In 2020,
+Dialogue: 0,0:00:37.99,0:00:38.42,C,,0,0,0,,a government
+Dialogue: 0,0:00:38.42,0:00:39.16,C,,0,0,0,,loan of seven
+Dialogue: 0,0:00:39.16,0:00:40.10,C,,0,0,0,,hundred and sixty-five
+Dialogue: 0,0:00:40.10,0:00:40.92,C,,0,0,0,,million dollars made
+Dialogue: 0,0:00:40.92,0:00:42.17,C,,0,0,0,,the stock explode,
+Dialogue: 0,0:00:42.43,0:00:42.98,C,,0,0,0,,until the loan
+Dialogue: 0,0:00:42.98,0:00:43.87,C,,0,0,0,,was put on hold.
+Dialogue: 0,0:00:44.23,0:00:45.27,C,,0,0,0,,In 2025,
+Dialogue: 0,0:00:45.35,0:00:45.88,C,,0,0,0,,Kodak warned
+Dialogue: 0,0:00:45.88,0:00:46.48,C,,0,0,0,,investors there
+Dialogue: 0,0:00:46.48,0:00:47.71,C,,0,0,0,,was substantial doubt
+Dialogue: 0,0:00:47.71,0:00:48.75,C,,0,0,0,,it could survive,
+Dialogue: 0,0:00:48.97,0:00:49.62,C,,0,0,0,,with about five
+Dialogue: 0,0:00:49.62,0:00:50.12,C,,0,0,0,,hundred million
+Dialogue: 0,0:00:50.12,0:00:50.82,C,,0,0,0,,dollars in debt
+Dialogue: 0,0:00:50.82,0:00:51.55,C,,0,0,0,,coming due.
+Dialogue: 0,0:00:51.99,0:00:52.68,C,,0,0,0,,Then it pulled more
+Dialogue: 0,0:00:52.68,0:00:53.75,C,,0,0,0,,than a billion dollars
+Dialogue: 0,0:00:53.75,0:00:54.73,C,,0,0,0,,out of an overfunded
+Dialogue: 0,0:00:54.73,0:00:55.53,C,,0,0,0,,pension plan
+Dialogue: 0,0:00:55.65,0:00:56.50,C,,0,0,0,,and cut its loan to
+Dialogue: 0,0:00:56.50,0:00:57.53,C,,0,0,0,,two hundred million.
+Dialogue: 0,0:00:58.17,0:00:59.31,C,,0,0,0,,Kodak is still alive.
+Dialogue: 0,0:00:59.39,0:01:00.39,C,,0,0,0,,It still makes film.
+Dialogue: 0,0:01:00.73,0:01:01.65,C,,0,0,0,,It just doesn't own
+Dialogue: 0,0:01:01.65,0:01:02.89,C,,0,0,0,,the moment anymore.
+Dialogue: 0,0:01:03.33,0:01:03.99,C,,0,0,0,,The full case
+Dialogue: 0,0:01:03.99,0:01:04.83,C,,0,0,0,,is on the channel.

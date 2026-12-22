@@ -6,61 +6,69 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.70,0:00:01.77,C,,0,0,0,,Kodak filed for
-Dialogue: 0,0:00:01.81,0:00:02.97,C,,0,0,0,,bankruptcy in January
-Dialogue: 0,0:00:03.01,0:00:04.05,C,,0,0,0,,2012. So who killed
-Dialogue: 0,0:00:04.09,0:00:06.45,C,,0,0,0,,it? Let's line up the
-Dialogue: 0,0:00:06.49,0:00:07.03,C,,0,0,0,,suspects.
-Dialogue: 0,0:00:07.07,0:00:08.50,C,,0,0,0,,Suspect number one is
-Dialogue: 0,0:00:08.54,0:00:09.38,C,,0,0,0,,the digital camera.
-Dialogue: 0,0:00:09.42,0:00:10.34,C,,0,0,0,,But here is the twist.
-Dialogue: 0,0:00:10.38,0:00:11.85,C,,0,0,0,,Kodak invented it.
-Dialogue: 0,0:00:11.89,0:00:16.67,C,,0,0,0,,In 1975, a young Kodak
-Dialogue: 0,0:00:16.71,0:00:18.23,C,,0,0,0,,engineer named Steve
-Dialogue: 0,0:00:18.27,0:00:19.13,C,,0,0,0,,Sasson built the first
-Dialogue: 0,0:00:19.17,0:00:20.26,C,,0,0,0,,one. It weighed about
-Dialogue: 0,0:00:20.30,0:00:21.89,C,,0,0,0,,eight pounds, took
-Dialogue: 0,0:00:21.93,0:00:23.98,C,,0,0,0,,twenty-three seconds
-Dialogue: 0,0:00:24.02,0:00:25.18,C,,0,0,0,,to save a single
-Dialogue: 0,0:00:25.22,0:00:27.51,C,,0,0,0,,photo, and recorded it
-Dialogue: 0,0:00:27.55,0:00:29.15,C,,0,0,0,,onto a cassette tape.
-Dialogue: 0,0:00:29.25,0:00:30.48,C,,0,0,0,,Suspect number two is
-Dialogue: 0,0:00:30.52,0:00:31.77,C,,0,0,0,,the smartphone.
-Dialogue: 0,0:00:31.87,0:00:32.99,C,,0,0,0,,By the late 2000s,
-Dialogue: 0,0:00:33.03,0:00:33.84,C,,0,0,0,,everyone carried a
-Dialogue: 0,0:00:33.88,0:00:34.43,C,,0,0,0,,camera in their
-Dialogue: 0,0:00:34.47,0:00:35.49,C,,0,0,0,,pocket, and nobody
-Dialogue: 0,0:00:35.53,0:00:36.47,C,,0,0,0,,needed to print
-Dialogue: 0,0:00:36.51,0:00:37.31,C,,0,0,0,,anything.
-Dialogue: 0,0:00:37.35,0:00:38.16,C,,0,0,0,,Guilty?
-Dialogue: 0,0:00:38.20,0:00:39.04,C,,0,0,0,,It finished the job,
-Dialogue: 0,0:00:39.08,0:00:40.40,C,,0,0,0,,but Kodak was already
-Dialogue: 0,0:00:40.44,0:00:41.85,C,,0,0,0,,bleeding by then.
-Dialogue: 0,0:00:41.95,0:00:42.97,C,,0,0,0,,Suspect number three
-Dialogue: 0,0:00:43.01,0:00:44.02,C,,0,0,0,,is Kodak's own
-Dialogue: 0,0:00:44.06,0:00:45.08,C,,0,0,0,,success.
-Dialogue: 0,0:00:45.12,0:00:45.92,C,,0,0,0,,In the mid-seventies,
-Dialogue: 0,0:00:45.96,0:00:46.93,C,,0,0,0,,Kodak sold about
-Dialogue: 0,0:00:46.97,0:00:47.95,C,,0,0,0,,ninety percent of the
-Dialogue: 0,0:00:47.99,0:00:49.27,C,,0,0,0,,film in America.
-Dialogue: 0,0:00:49.37,0:00:50.17,C,,0,0,0,,Every roll meant
-Dialogue: 0,0:00:50.21,0:00:51.31,C,,0,0,0,,chemicals, paper and
-Dialogue: 0,0:00:51.35,0:00:52.16,C,,0,0,0,,printing, and the
-Dialogue: 0,0:00:52.20,0:00:54.12,C,,0,0,0,,margins were enormous.
-Dialogue: 0,0:00:54.22,0:00:55.83,C,,0,0,0,,In 1981, an internal
-Dialogue: 0,0:00:55.87,0:00:56.86,C,,0,0,0,,report warned that
-Dialogue: 0,0:00:56.90,0:00:57.92,C,,0,0,0,,digital would replace
-Dialogue: 0,0:00:57.96,0:00:59.43,C,,0,0,0,,film, and that Kodak
-Dialogue: 0,0:00:59.47,0:01:00.63,C,,0,0,0,,had about ten years to
-Dialogue: 0,0:01:00.67,0:01:01.61,C,,0,0,0,,get ready.
-Dialogue: 0,0:01:01.65,0:01:02.64,C,,0,0,0,,The company used those
-Dialogue: 0,0:01:02.68,0:01:04.69,C,,0,0,0,,years to protect film.
-Dialogue: 0,0:01:04.79,0:01:05.68,C,,0,0,0,,The verdict?
-Dialogue: 0,0:01:05.72,0:01:06.54,C,,0,0,0,,The phone pulled the
-Dialogue: 0,0:01:06.58,0:01:07.35,C,,0,0,0,,trigger.
-Dialogue: 0,0:01:07.39,0:01:08.49,C,,0,0,0,,But the weapon was a
-Dialogue: 0,0:01:08.53,0:01:09.94,C,,0,0,0,,business so profitable
-Dialogue: 0,0:01:09.98,0:01:11.03,C,,0,0,0,,that nobody inside
-Dialogue: 0,0:01:11.07,0:01:11.87,C,,0,0,0,,wanted to kill it
-Dialogue: 0,0:01:11.91,0:01:13.59,C,,0,0,0,,first. The full case
-Dialogue: 0,0:01:13.63,0:01:14.68,C,,0,0,0,,is on the channel.
+Dialogue: 0,0:00:00.69,0:00:01.34,C,,0,0,0,,Kodak filed
+Dialogue: 0,0:00:01.34,0:00:02.02,C,,0,0,0,,for bankruptcy
+Dialogue: 0,0:00:02.02,0:00:03.65,C,,0,0,0,,in January 2012.
+Dialogue: 0,0:00:03.69,0:00:04.73,C,,0,0,0,,So who killed it?
+Dialogue: 0,0:00:04.93,0:00:05.50,C,,0,0,0,,Let's line up
+Dialogue: 0,0:00:05.50,0:00:06.29,C,,0,0,0,,the suspects.
+Dialogue: 0,0:00:06.83,0:00:08.02,C,,0,0,0,,Suspect number one is
+Dialogue: 0,0:00:08.02,0:00:09.19,C,,0,0,0,,the digital camera.
+Dialogue: 0,0:00:09.25,0:00:10.43,C,,0,0,0,,But here is the twist.
+Dialogue: 0,0:00:10.69,0:00:12.05,C,,0,0,0,,Kodak invented it.
+Dialogue: 0,0:00:12.49,0:00:13.67,C,,0,0,0,,In 1975,
+Dialogue: 0,0:00:13.67,0:00:14.89,C,,0,0,0,,a young Kodak engineer
+Dialogue: 0,0:00:14.89,0:00:16.09,C,,0,0,0,,named Steve Sasson
+Dialogue: 0,0:00:16.09,0:00:17.29,C,,0,0,0,,built the first one.
+Dialogue: 0,0:00:17.57,0:00:17.88,C,,0,0,0,,It weighed
+Dialogue: 0,0:00:17.88,0:00:18.99,C,,0,0,0,,about eight pounds,
+Dialogue: 0,0:00:18.99,0:00:19.82,C,,0,0,0,,took twenty-three
+Dialogue: 0,0:00:19.82,0:00:20.54,C,,0,0,0,,seconds to save
+Dialogue: 0,0:00:20.54,0:00:21.53,C,,0,0,0,,a single photo,
+Dialogue: 0,0:00:21.71,0:00:22.74,C,,0,0,0,,and recorded it onto
+Dialogue: 0,0:00:22.74,0:00:23.81,C,,0,0,0,,a cassette tape.
+Dialogue: 0,0:00:24.31,0:00:25.03,C,,0,0,0,,Suspect number
+Dialogue: 0,0:00:25.03,0:00:26.59,C,,0,0,0,,two is the smartphone.
+Dialogue: 0,0:00:26.87,0:00:28.07,C,,0,0,0,,By the late 2000s,
+Dialogue: 0,0:00:28.15,0:00:28.90,C,,0,0,0,,everyone carried
+Dialogue: 0,0:00:28.90,0:00:29.30,C,,0,0,0,,a camera
+Dialogue: 0,0:00:29.30,0:00:30.01,C,,0,0,0,,in their pocket,
+Dialogue: 0,0:00:30.01,0:00:30.90,C,,0,0,0,,and nobody needed
+Dialogue: 0,0:00:30.90,0:00:32.21,C,,0,0,0,,to print anything.
+Dialogue: 0,0:00:32.41,0:00:32.93,C,,0,0,0,,Guilty?
+Dialogue: 0,0:00:33.25,0:00:34.12,C,,0,0,0,,It finished the job,
+Dialogue: 0,0:00:34.12,0:00:35.57,C,,0,0,0,,but Kodak was already
+Dialogue: 0,0:00:35.57,0:00:36.61,C,,0,0,0,,bleeding by then.
+Dialogue: 0,0:00:37.07,0:00:37.76,C,,0,0,0,,Suspect number
+Dialogue: 0,0:00:37.76,0:00:38.93,C,,0,0,0,,three is Kodak's
+Dialogue: 0,0:00:38.95,0:00:39.89,C,,0,0,0,,own success.
+Dialogue: 0,0:00:40.37,0:00:41.37,C,,0,0,0,,In the mid-seventies,
+Dialogue: 0,0:00:41.39,0:00:42.04,C,,0,0,0,,Kodak sold
+Dialogue: 0,0:00:42.04,0:00:42.80,C,,0,0,0,,about ninety
+Dialogue: 0,0:00:42.80,0:00:43.59,C,,0,0,0,,percent of the film
+Dialogue: 0,0:00:43.59,0:00:44.31,C,,0,0,0,,in America.
+Dialogue: 0,0:00:44.69,0:00:45.54,C,,0,0,0,,Every roll meant
+Dialogue: 0,0:00:45.54,0:00:46.13,C,,0,0,0,,chemicals,
+Dialogue: 0,0:00:46.13,0:00:47.25,C,,0,0,0,,paper and printing,
+Dialogue: 0,0:00:47.33,0:00:48.12,C,,0,0,0,,and the margins
+Dialogue: 0,0:00:48.12,0:00:49.21,C,,0,0,0,,were enormous.
+Dialogue: 0,0:00:49.69,0:00:50.67,C,,0,0,0,,In 1981,
+Dialogue: 0,0:00:50.67,0:00:51.77,C,,0,0,0,,an internal report
+Dialogue: 0,0:00:51.77,0:00:52.78,C,,0,0,0,,warned that digital
+Dialogue: 0,0:00:52.78,0:00:53.91,C,,0,0,0,,would replace film,
+Dialogue: 0,0:00:54.09,0:00:55.12,C,,0,0,0,,and that Kodak had
+Dialogue: 0,0:00:55.12,0:00:56.06,C,,0,0,0,,about ten years
+Dialogue: 0,0:00:56.06,0:00:56.77,C,,0,0,0,,to get ready.
+Dialogue: 0,0:00:57.13,0:00:58.18,C,,0,0,0,,The company used those
+Dialogue: 0,0:00:58.18,0:00:59.89,C,,0,0,0,,years to protect film.
+Dialogue: 0,0:01:00.33,0:01:00.97,C,,0,0,0,,The verdict?
+Dialogue: 0,0:01:01.29,0:01:02.08,C,,0,0,0,,The phone pulled
+Dialogue: 0,0:01:02.08,0:01:02.69,C,,0,0,0,,the trigger.
+Dialogue: 0,0:01:02.95,0:01:03.71,C,,0,0,0,,But the weapon
+Dialogue: 0,0:01:03.89,0:01:04.62,C,,0,0,0,,was a business
+Dialogue: 0,0:01:04.62,0:01:05.54,C,,0,0,0,,so profitable
+Dialogue: 0,0:01:05.54,0:01:06.24,C,,0,0,0,,that nobody
+Dialogue: 0,0:01:06.24,0:01:07.08,C,,0,0,0,,inside wanted
+Dialogue: 0,0:01:07.08,0:01:08.05,C,,0,0,0,,to kill it first.
+Dialogue: 0,0:01:08.47,0:01:09.23,C,,0,0,0,,The full case
+Dialogue: 0,0:01:09.25,0:01:10.05,C,,0,0,0,,is on the channel.

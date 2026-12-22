@@ -4,6 +4,7 @@
 #   python3 yt.py auth-url                     -> link para autorizar (abrir logado na conta do canal)
 #   python3 yt.py auth-code "<url ou código>"  -> troca o código pelo refresh token e grava em ~/.yt_refresh (nunca imprime o token)
 #   python3 yt.py upload video.mp4 meta.json [capa.jpg] [legendas.srt]
+#   python3 yt.py unschedule <id> ...         -> tira o agendamento (fica privado); usar antes de subir a versão corrigida
 #      meta.json: {"title","description","tags":[],"privacy":"private|public|unlisted","publishAt":"2026-12-18T14:00:00Z","shorts":false}
 import os, sys, json, urllib.request, urllib.parse
 SC = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
@@ -38,6 +39,14 @@ def upload(video, meta, thumb=None, srt=None):
         r = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet", data=data, headers={"Authorization": "Bearer " + tok, "Content-Type": f"multipart/related; boundary={bd}"})
         urllib.request.urlopen(r); print("legenda ok")
     return vid
+def unschedule(vid):
+    """tira o agendamento: o vídeo fica privado e não publica sozinho (dá para reagendar depois; nada é apagado)"""
+    H = {"Authorization": "Bearer " + access_token(), "Content-Type": "application/json"}; u = "https://www.googleapis.com/youtube/v3/videos?part=status"
+    get = lambda: json.load(urllib.request.urlopen(urllib.request.Request(u + "&id=" + vid, headers=H)))["items"][0]["status"]
+    if get()["privacyStatus"] != "private": raise SystemExit(f"{vid} já não é privado: não mexi")
+    b = {"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True, "publicStatsViewable": True}}
+    urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), headers=H, method="PUT"))
+    st = get(); print(vid, st["privacyStatus"], "publishAt:", st.get("publishAt"))
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "auth-url":
@@ -48,3 +57,5 @@ if __name__ == "__main__":
         p = os.path.expanduser("~/.yt_refresh"); open(p, "w").write(d["refresh_token"]); os.chmod(p, 0o600); print("refresh token salvo em", p, "(não impresso)")
     elif c == "upload":
         upload(*sys.argv[2:6])
+    elif c == "unschedule":
+        for v in sys.argv[2:]: unschedule(v)
