@@ -31,10 +31,13 @@ Existe também a **rodada de reforço da tarde** (tarefa agendada "Boardroom Aut
 Modelo de código no estilo novo: `casos/c001-kodak/shorts-2512/shorts.py` (3 shorts verticais num arquivo) e `casos/c003-nokia/teste/v4/v4.py` (ritmo do longo).
 **Não usar mais `casos/c002-blockbuster` como modelo** (é do estilo antigo), mesmo que o pedido da tarefa agendada cite essa pasta.
 
-## Motor v2 (pronto em 22/12/2026; SÓ passa a valer quando a linha abaixo disser "ligado")
-**Situação: desligado, esperando a pessoa aprovar o vídeo de teste.** Enquanto estiver desligado, seguir o passo a passo atual deste arquivo.
-Quando ligado: produzir com `python3 motor/v2/motor.py`, seguindo `motor/v2/MOTOR.md`. Upload, metas, capa e agenda continuam como nos passos 12 a 15.
-O longo semanal para duas vezes (roteiro e storyboard) até a pessoa aprovar; os shorts seguem sem parar. Enquanto o longo espera, adiantar os shorts.
+## Motor v2 (LIGADO pela pessoa em 22/12/2026)
+Produzir tudo que é novo com `python3 motor/v2/motor.py`, seguindo `motor/v2/MOTOR.md`; ele substitui os passos 1 a 11 abaixo. Upload, metas, capa e agenda continuam como nos passos 12 a 15.
+Vídeos já agendados não são refeitos.
+- **Longo semanal:** para duas vezes, no roteiro e no storyboard, até a pessoa aprovar com as próprias palavras. Ao parar, mandar o roteiro (ou as folhas do storyboard) na resposta, dizer até quando precisa do ok para não atrasar o sábado às 13:00 e, enquanto espera, adiantar os shorts. Não refazer do zero numa rodada seguinte um roteiro que já está esperando aprovação: ver `videos/*/aprovacoes.json` e `roteiro.md`, lembrar a pessoa e seguir com os shorts. Gravar e enviar ao repositório tudo o que estiver esperando.
+- **Shorts:** seguem sem parar (regra da pessoa).
+- **Se o motor v2 falhar** num short e não der para corrigir na rodada, produzir aquele vídeo pelo passo a passo antigo (abaixo) e contar isso no resumo. A agenda não pode atrasar.
+- Render do longo passa de 10 min: rodar em segundo plano e acompanhar. O que já foi filmado é reaproveitado se precisar repetir.
 
 ## Regras do canal (não negociáveis)
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.

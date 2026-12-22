@@ -1,0 +1,274 @@
+{
+ "titulo": "Who killed Kodak?",
+ "tipo": "short",
+ "quadro": "Who Killed It?",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "The verdict?"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "towernight",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "gancho": "Who killed *Kodak?*"
+  },
+  {
+   "em": "So who killed it?",
+   "tipo": "foto",
+   "imagem": "tower25",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "zoom",
+   "legenda": [
+    "Rochester, New York",
+    "Kodak's headquarters"
+   ]
+  },
+  {
+   "em": "Suspect number one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect #1",
+    "titulo": "The digital camera"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "But here is the twist",
+   "tipo": "foto",
+   "imagem": "sasson",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar"
+  },
+  {
+   "em": "In 1975",
+   "tipo": "foto",
+   "imagem": "sasson",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "legenda": [
+    "1975",
+    "First digital camera (drawing)"
+   ]
+  },
+  {
+   "em": "Steve Sasson",
+   "tipo": "foto",
+   "imagem": "sasson",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte"
+  },
+  {
+   "em": "It weighed",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Weight",
+     "valor": "8 lb",
+     "nota": "the 1975 prototype"
+    },
+    "b": {
+     "rotulo": "Speed",
+     "valor": "23 s",
+     "nota": "to save one photo",
+     "em": "took twenty-three"
+    }
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "recorded it onto",
+   "tipo": "foto",
+   "imagem": "sasson",
+   "quadro": "detalhe",
+   "camera": "direita",
+   "transicao": "corte",
+   "foco": [
+    0.6,
+    0.6
+   ]
+  },
+  {
+   "em": "Suspect number two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect #2",
+    "titulo": "The smartphone"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "By the late 2000s",
+   "tipo": "foto",
+   "imagem": "iphone07",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "legenda": [
+    "2007",
+    "The first iPhone goes on show"
+   ]
+  },
+  {
+   "em": "nobody needed to print",
+   "tipo": "foto",
+   "imagem": "iphones",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte"
+  },
+  {
+   "em": "Guilty?",
+   "tipo": "foto",
+   "imagem": "iphones",
+   "quadro": "close",
+   "camera": "soco",
+   "transicao": "corte",
+   "foco": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "em": "but Kodak was already",
+   "tipo": "foto",
+   "imagem": "tower",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "em": "Suspect number three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect #3",
+    "titulo": "Kodak's own success"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "In the mid-seventies",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 90,
+    "sufixo": "%",
+    "rotulo": "of US film sales, mid-1970s"
+   },
+   "transicao": "cortina",
+   "fundo": "films"
+  },
+  {
+   "em": "Every roll meant",
+   "tipo": "foto",
+   "imagem": "films",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "and the margins",
+   "tipo": "foto",
+   "imagem": "portra",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "In 1981",
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Digital will replace film. Kodak has about ten years to prepare.",
+    "destaque": "ten years",
+    "fonte": "Kodak internal report, 1981 (summary)"
+   },
+   "transicao": "deslizar"
+  },
+  {
+   "em": "and that Kodak had",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 10,
+    "sufixo": " years",
+    "rotulo": "to get ready",
+    "em": "about ten"
+   },
+   "transicao": "corte",
+   "fundo": "tower"
+  },
+  {
+   "em": "The company used",
+   "tipo": "foto",
+   "imagem": "tower",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "dissolver"
+  },
+  {
+   "em": "The verdict?",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The *verdict*"
+   },
+   "transicao": "zoom",
+   "fundo": "towertop"
+  },
+  {
+   "em": "But the weapon",
+   "tipo": "foto",
+   "imagem": "films",
+   "quadro": "detalhe",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "nobody inside",
+   "tipo": "foto",
+   "imagem": "portra",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "towernight",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}

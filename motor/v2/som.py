@@ -71,7 +71,7 @@ def mixa(C):
           f"[2]volume=0.42[f];[v][md][f]amix=inputs=3:normalize=0:duration=first[a]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", P + "/n.wav", "-i", P + "/m.wav", "-i", P + "/f.wav", "-filter_complex", fc, "-map", "[a]", "-ac", "2", "-c:a", "pcm_f32le", P + "/pre.wav"], check=True)
     I = volume(P + "/pre.wav")[0]; out = f"{C.pasta}/audios/mix_{C.fmt}.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", P + "/pre.wav", "-af", f"volume={-14 - I:.2f}dB,alimiter=limit=0.84:level=false", "-t", f"{C.TOTAL:.3f}", out], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", P + "/pre.wav", "-af", f"volume={-14 - I:.2f}dB,aresample=192000,alimiter=limit=0.8:level=false:attack=3:release=80,aresample={SR}", "-t", f"{C.TOTAL:.3f}", out], check=True)
     return out
 def volume(p):
     import re

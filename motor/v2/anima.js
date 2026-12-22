@@ -17,6 +17,6 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
       fs.writeFileSync(c.out + '/caixas.json', JSON.stringify(await p.evaluate(() => caixas())))
     }
   }
-  await Promise.all(Array.from({ length: Math.min(3, fila.length) }, obreiro))
+  await Promise.all(Array.from({ length: Math.min(4, fila.length) }, obreiro))
   await b.close()
 })().catch(e => { console.error('ERRO na animação:', e.message); process.exit(1) })
