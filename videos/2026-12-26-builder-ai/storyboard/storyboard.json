@@ -1,93 +1,6246 @@
 {
- "titulo": "<título>",
+ "titulo": "What Really Killed Builder.ai?",
+ "tipo": "longo",
  "quadro": "Longo semanal",
  "trilha": [
-  "covert-affair",
   "investigations",
+  "covert-affair",
+  "immersed",
   "rising-tide-faster"
  ],
  "viradas": [
   {
-   "bloco": "c1",
-   "em": "<pergunta central>"
+   "bloco": "c3",
+   "em": "Duggal rejected"
+  },
+  {
+   "bloco": "c6",
+   "em": "VerSe denies it"
+  },
+  {
+   "bloco": "c7",
+   "em": "And then the numbers"
+  },
+  {
+   "bloco": "c8",
+   "em": "On May twentieth"
+  },
+  {
+   "bloco": "end",
+   "em": "That's why our"
   }
  ],
+ "pausas": {
+  "c1": 0.35,
+  "c2": 0.35,
+  "c3": 0.35,
+  "c4": 0.35,
+  "c5": 0.35,
+  "c6": 0.35,
+  "c7": 0.35,
+  "c8": 0.35,
+  "c9": 0.35,
+  "c10": 0.35,
+  "end": 0.35
+ },
  "fecho": 1.2,
  "cenas": [
   {
-   "em": "inicio",
    "tipo": "foto",
-   "imagem": "<foto forte>",
-   "quadro": "medio",
-   "camera": "soco",
+   "imagem": "dev",
+   "bloco": "h0",
+   "em": "inicio",
+   "quadro": "geral",
+   "camera": "aproxima",
    "transicao": "corte",
-   "gancho": "<*palavra* do gancho>",
-   "bloco": "c1"
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "gancho": "700 engineers *pretending* to be AI?"
   },
   {
-   "em": "<auge>",
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "h0",
+   "em": "That was the joke",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "legenda": [
+    "Builder.ai",
+    "Web Summit, Lisbon, 2022"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Not *true*?",
+    "rotulo": "according to former engineers"
+   },
+   "transicao": "zoom",
+   "em": "But according to people",
+   "bloco": "h0"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "h0",
+   "em": "So what really killed",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pad",
+   "bloco": "h0",
+   "em": "This was a London",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "legenda": [
+    "London",
+    "Builder.ai's home city"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 450,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "raised from investors",
+    "em": "four hundred"
+   },
+   "fundo": "bo9",
+   "transicao": "deslizar",
+   "em": "It had raised",
+   "bloco": "h0"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo2",
+   "bloco": "h0",
+   "em": "and it had a digital",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo8",
+   "bloco": "h0",
+   "em": "who was supposed",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "May 2025: *insolvent*"
+   },
+   "fundo": "bo12",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "Then, in May 2025",
+   "bloco": "h0"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "h0",
+   "em": "and a story spread",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "h0",
+   "em": "Natasha, people said",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blr",
+   "bloco": "h0",
+   "em": "was really hundreds",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "h0",
+   "em": "News sites in many",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo10",
+   "bloco": "h0",
+   "em": "But former engineers",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo5",
+   "bloco": "h0",
+   "em": "to a software",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Code that *wrote code*",
+    "rotulo": "The Pragmatic Engineer, 2025"
+   },
+   "fundo": "code",
+   "transicao": "corte",
+   "em": "There was code that",
+   "bloco": "h0"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo13",
+   "bloco": "h0",
+   "em": "and there was a small",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "h0",
+   "em": "So if that story",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
    "tipo": "anima",
    "modelo": "numero",
    "dados": {
     "valor": 1,
-    "rotulo": "<rótulo>"
+    "prefixo": "$",
+    "sufixo": "B+",
+    "rotulo": "press reports of its value"
    },
+   "fundo": "doh1",
+   "transicao": "flash",
+   "em": "a company that had been",
+   "bloco": "h0"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "h0",
+   "em": "The reporting points",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "h0",
+   "em": "A sales forecast",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "On the record",
+    "itens": [
+     {
+      "texto": "$220M forecast"
+     },
+     {
+      "texto": "$50M loan",
+      "em": "A loan of fifty"
+     },
+     {
+      "texto": "$37M taken",
+      "em": "about thirty-seven"
+     }
+    ]
+   },
+   "fundo": "sig",
    "transicao": "zoom",
-   "fundo": "<foto>"
+   "em": "and twenty million",
+   "bloco": "h0"
   },
   {
-   "em": "<queda>",
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "h0",
+   "em": "that the lenders took",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "h0",
+   "em": "So we're going to",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
    "tipo": "anima",
-   "modelo": "linha",
+   "modelo": "lista",
    "dados": {
-    "titulo": "<título>",
-    "pontos": [
-     [
-      2000,
-      10
-     ],
-     [
-      2010,
-      2
-     ]
-    ],
-    "fonte": "Source: <fonte>"
+    "titulo": "Three things",
+    "itens": [
+     {
+      "texto": "Documented",
+      "em": "What has been documented"
+     },
+     {
+      "texto": "Alleged",
+      "em": "what has been alleged"
+     },
+     {
+      "texto": "Wrong",
+      "em": "what turned out"
+     }
+    ]
    },
-   "transicao": "cortina"
+   "transicao": "deslizar",
+   "em": "things. What has",
+   "bloco": "h0"
   },
   {
-   "em": "<pergunta central>",
-   "tipo": "anima",
-   "modelo": "impacto",
-   "dados": {
-    "texto": "<a *pergunta*?>"
-   },
-   "transicao": "flash"
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "h0",
+   "em": "When something comes",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
   },
   {
-   "em": "<frase>",
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "h0",
+   "em": "we'll tell you which",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "h0",
+   "em": "When somebody denies",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
    "tipo": "anima",
    "modelo": "titulo",
    "dados": {
     "olho": "Chapter 1",
-    "titulo": "<título>"
+    "titulo": "The promise"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c1"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c1",
+   "em": "If you've ever",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c1",
+   "em": "for an app,",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c1",
+   "em": "Unless you can",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c1",
+   "em": "you have to",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c1",
+   "em": "Builder.ai said it",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo8",
+   "bloco": "c1",
+   "em": "One former employee",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c1",
+   "em": "of World that",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "piz",
+   "bloco": "c1",
+   "em": "as easy as ordering",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Rest of World, 2025",
+    "\"As easy as ordering a pizza\""
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo15",
+   "bloco": "c1",
+   "em": "You described what",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c1",
+   "em": "Natasha, the assistant",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c1",
+   "em": "The idea underneath",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Shared pieces",
+    "itens": [
+     {
+      "texto": "Login",
+      "em": "like a login"
+     },
+     {
+      "texto": "Payments",
+      "em": "a payment page"
+     },
+     {
+      "texto": "Chat",
+      "em": "a chat window"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "Many apps share",
+   "bloco": "c1"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c1",
+   "em": "So instead of writing",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "c1",
+   "em": "zero each time,",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "logo19",
+   "bloco": "c1",
+   "em": "Back in 2018",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c1",
+   "em": "its product in",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c1",
+   "em": "It broke a project",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c1",
+   "em": "and then programmers",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c1",
+   "em": "According to former",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Natasha",
+     "valor": "80%",
+     "nota": "first part of a project",
+     "em": "first eighty"
+    },
+    "b": {
+     "rotulo": "Engineers",
+     "valor": "20%",
+     "nota": "finish it",
+     "em": "and human engineers"
+    }
+   },
+   "transicao": "flash",
+   "em": "the first eighty",
+   "bloco": "c1"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo5",
+   "bloco": "c1",
+   "em": "Look carefully",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo10",
+   "bloco": "c1",
+   "em": "It doesn't say",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo13",
+   "bloco": "c1",
+   "em": "The humans are",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c1",
+   "em": "But the name on",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c1",
+   "em": "and the face of",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c1",
+   "em": "For a customer",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo3",
+   "bloco": "c1",
+   "em": "If the app",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pad",
+   "bloco": "c1",
+   "em": "For the business",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv2",
+   "bloco": "c1",
+   "em": "Software can be",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c1",
+   "em": "An hour of",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Mostly machines",
+     "valor": "Low cost",
+     "nota": "per extra customer"
+    },
+    "b": {
+     "rotulo": "Mostly people",
+     "valor": "High cost",
+     "nota": "per extra customer",
+     "em": "and a company where people"
+    }
    },
    "transicao": "zoom",
+   "em": "So a company where",
+   "bloco": "c1"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c1",
+   "em": "people do most",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo9",
+   "bloco": "c1",
+   "em": "have very different",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo11",
+   "bloco": "c1",
+   "em": "even when they",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c1",
+   "em": "That is the first",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "How much was a *machine?*"
+   },
+   "transicao": "deslizar",
+   "em": "How much of",
+   "bloco": "c1"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c1",
+   "em": "People started asking",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c1",
+   "em": "The second question",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c1",
+   "em": "only reached the",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 2",
+    "titulo": "The chief wizard"
+   },
    "som": "impacto",
+   "transicao": "cortina",
    "bloco": "c2"
   },
   {
-   "em": "<frase>",
    "tipo": "foto",
-   "imagem": "<foto>",
+   "imagem": "sd1",
+   "bloco": "c2",
+   "em": "Sachin Dev Duggal",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ],
+   "legenda": [
+    "Sachin Dev Duggal",
+    "Web Summit, Lisbon, 2021"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Chief *Wizard*",
+    "rotulo": "title used in press releases"
+   },
+   "fundo": "sd1",
+   "transicao": "corte",
+   "em": "and he called himself",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd2",
+   "bloco": "c2",
+   "em": "That's the title",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd11",
+   "bloco": "c2",
+   "em": "Most of what's",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.4
+   ],
+   "legenda": [
+    "2011",
+    "As CEO of Nivio"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c2",
+   "em": "official biographies, so",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "sd10",
+   "bloco": "c2",
+   "em": "They say he was",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "db",
+   "bloco": "c2",
+   "em": "They say that at",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Frankfurt",
+    "Deutsche Bank headquarters"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "db",
+   "bloco": "c2",
+   "em": "an automated currency",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "imp",
+   "bloco": "c2",
+   "em": "And they say he",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "legenda": [
+    "London",
+    "Imperial College"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "imp",
+   "bloco": "c2",
+   "em": "he was a student",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv1",
+   "bloco": "c2",
+   "em": "Nivio's idea",
    "quadro": "geral",
    "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv2",
+   "bloco": "c2",
+   "em": "so you could",
+   "quadro": "medio",
+   "camera": "direita",
    "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dav",
+   "bloco": "c2",
+   "em": "The World Economic",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
    "legenda": [
-    "<ano>",
-    "<lugar>"
+    "Davos",
+    "World Economic Forum"
    ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dav",
+   "bloco": "c2",
+   "em": "and it dates",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "2004",
+      "texto": "Nivio"
+     },
+     {
+      "ano": "Later",
+      "texto": "Shoto, photo sharing",
+      "em": "called Shoto"
+     },
+     {
+      "ano": "2018",
+      "texto": "Engineer.ai",
+      "em": "And then came"
+     }
+    ]
+   },
+   "transicao": "flash",
+   "em": "After that came",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c2",
+   "em": "business in this",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd11",
+   "bloco": "c2",
+   "em": "He built it with",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.4
+   ]
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "logo19",
+   "bloco": "c2",
+   "em": "and in June 2018",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 29.5,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "November 2018",
+    "casas": 1,
+    "em": "twenty-nine and"
+   },
+   "fundo": "sd2",
+   "transicao": "zoom",
+   "em": "That November",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "son",
+   "bloco": "c2",
+   "em": "One of the investors",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "legenda": [
+    "Masayoshi Son",
+    "Founder of SoftBank"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "son",
+   "bloco": "c2",
+   "em": "an artificial intelligence",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "son",
+   "bloco": "c2",
+   "em": "the Japanese technology",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c2",
+   "em": "Business Insider reported",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "logo19",
+   "bloco": "c2",
+   "em": "the fund's first",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c2",
+   "em": "Coverage of the round",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Customers named in 2018",
+    "itens": [
+     {
+      "texto": "BBC",
+      "em": "the BBC"
+     },
+     {
+      "texto": "Virgin",
+      "em": "Virgin and"
+     },
+     {
+      "texto": "SF Giants",
+      "em": "the San Francisco"
+     }
+    ]
+   },
+   "transicao": "deslizar",
+   "em": "round said the",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo9",
+   "bloco": "c2",
+   "em": "The company also",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 24,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "gross revenue claimed, 2018",
+    "em": "twenty-four"
+   },
+   "fundo": "bo9",
+   "transicao": "corte",
+   "em": "said it had",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Revenue*",
+    "rotulo": "what a company says it sold"
+   },
+   "transicao": "corte",
+   "em": "Keep that word",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c2",
+   "em": "It's the total",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Revenue is not",
+    "itens": [
+     {
+      "texto": "Profit"
+     },
+     {
+      "texto": "Cash in the bank",
+      "em": "it isn't cash"
+     }
+    ]
+   },
+   "transicao": "flash",
+   "em": "It isn't profit",
+   "bloco": "c2"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c2",
+   "em": "It's a number",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c2",
+   "em": "and that somebody",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c2",
+   "em": "In 2018, though",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c2",
+   "em": "They were about",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 3",
+    "titulo": "The first warning"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "logo19",
+   "bloco": "c3",
+   "em": "Robert Holdheim had",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "February 2019: *a lawsuit*",
+    "rotulo": "Los Angeles"
+   },
+   "fundo": "sig",
+   "transicao": "deslizar",
+   "em": "In February 2019",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c3",
+   "em": "He said he'd been",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c3",
+   "em": "He claimed that Duggal",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 80,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "finished, he says investors were told",
+    "em": "eighty percent"
+   },
+   "fundo": "code",
+   "transicao": "corte",
+   "em": "a product was eighty",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c3",
+   "em": "when the work had",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Smoke and mirrors",
+    "fonte": "Robert Holdheim's lawsuit, 2019",
+    "destaque": "mirrors",
+    "literal": true
+   },
+   "transicao": "corte",
+   "em": "And he described",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The company *denied it*"
+   },
+   "fundo": "bo12",
+   "transicao": "flash",
+   "em": "The company denied",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c3",
+   "em": "It said that it",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c3",
+   "em": "investor that eighty",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c3",
+   "em": "The case was later",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c3",
+   "em": "so a court",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c3",
+   "em": "The second warning",
+   "transicao": "dissolver",
+   "legenda": [
+    "August 2019",
+    "The Wall Street Journal"
+   ]
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c3",
+   "em": "In August 2019",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c3",
+   "em": "a story about",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "logo19",
+   "bloco": "c3",
+   "em": "Engineer.ai was one",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c3",
+   "em": "The Journal said",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c3",
+   "em": "spoken to people",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c3",
+   "em": "including current",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Human engineers did most of the coding work, not AI.",
+    "fonte": "Wall Street Journal, 2019 (summary)",
+    "destaque": "Human engineers"
+   },
+   "fundo": "code",
+   "transicao": "zoom",
+   "em": "It reported that",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blr",
+   "bloco": "c3",
+   "em": "and that human engineers",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "legenda": [
+    "Bangalore",
+    "Indian tech hub (illustration)"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c3",
+   "em": "and elsewhere did",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c3",
+   "em": "Duggal rejected",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd2",
+   "bloco": "c3",
+   "em": "He said that the company",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c3",
+   "em": "never claimed to",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Human-assisted AI",
+    "fonte": "The company's own term, 2019",
+    "destaque": "Human-assisted",
+    "literal": true
+   },
+   "transicao": "deslizar",
+   "em": "The term they had",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c3",
+   "em": "And the company said",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c3",
+   "em": "employee who'd been",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c3",
+   "em": "So by the summer",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "Feb 2019",
+      "texto": "A lawsuit",
+      "em": "A former executive"
+     },
+     {
+      "ano": "Aug 2019",
+      "texto": "A newspaper report",
+      "em": "And one of"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "were on the",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c3",
+   "em": "in the United States",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c3",
+   "em": "much of the",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "Before",
+      "texto": "Engineer.ai"
+     },
+     {
+      "ano": "After",
+      "texto": "Builder.ai",
+      "em": "to Builder.ai"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "Then the company",
+   "bloco": "c3"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c3",
+   "em": "and it kept",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "city",
+   "bloco": "c3",
+   "em": "We don't know",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "doh1",
+   "bloco": "c3",
+   "em": "or what answers",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c3",
+   "em": "What we do know",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c3",
+   "em": "because those numbers",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "doh1",
+   "bloco": "c3",
+   "em": "And they kept",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 4",
+    "titulo": "The money"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 100,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "March 2022",
+    "em": "one hundred"
+   },
+   "fundo": "bo6",
+   "transicao": "zoom",
+   "em": "Builder.ai announced a round",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo9",
+   "bloco": "c4",
+   "em": "It was led by",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c4",
+   "em": "a New York",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wb",
+   "bloco": "c4",
+   "em": "The International Finance",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Washington, DC",
+    "World Bank Group"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wb2",
+   "bloco": "c4",
+   "em": "which is part",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "katz",
+   "bloco": "c4",
+   "em": "So did WndrCo",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.4
+   ],
+   "legenda": [
+    "Jeffrey Katzenberg",
+    "Collision conference, 2022"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "katz",
+   "bloco": "c4",
+   "em": "one of the",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 195,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "raised so far",
+    "em": "one hundred and ninety"
+   },
+   "fundo": "wb",
+   "transicao": "deslizar",
+   "em": "That brought the total",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gpt",
+   "bloco": "c4",
+   "em": "Eight months later",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "November 2022",
+    "ChatGPT is released"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gptart",
+   "bloco": "c4",
+   "em": "and suddenly",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.4
+   ],
+   "legenda": [
+    "Tel Aviv, 2023",
+    "ChatGPT street art"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms1",
+   "bloco": "c4",
+   "em": "In May 2023",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.3,
+    0.75
+   ],
+   "legenda": [
+    "May 2023",
+    "Microsoft, Redmond"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms3",
+   "bloco": "c4",
+   "em": "and it bought",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Amount: *not disclosed*"
+   },
+   "fundo": "ms2",
+   "transicao": "corte",
+   "em": "The amount was",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms2",
+   "bloco": "c4",
+   "em": "The plan was",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c4",
+   "em": "so that customers",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo2",
+   "bloco": "c4",
+   "em": "the same program",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms3",
+   "bloco": "c4",
+   "em": "In the announcement",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "An entirely new category that empowers everyone to be a developer.",
+    "fonte": "Microsoft announcement, May 2023 (summary)",
+    "destaque": "everyone"
+   },
+   "fundo": "ms3",
+   "transicao": "corte",
+   "em": "a Microsoft executive",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms3",
+   "bloco": "c4",
+   "em": "one that empowers",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "doh1",
+   "bloco": "c4",
+   "em": "Thirteen days later",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Doha, Qatar",
+    "Home of the sovereign fund"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 250,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "May 2023",
+    "em": "two hundred"
+   },
+   "fundo": "doh1",
+   "transicao": "flash",
+   "em": "It was more than",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "doh2",
+   "bloco": "c4",
+   "em": "and it was led",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "doh2",
+   "bloco": "c4",
+   "em": "the country's sovereign",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Total raised",
+    "itens": [
+     {
+      "rotulo": "2018",
+      "valor": 29.5,
+      "cor": "green"
+     },
+     {
+      "rotulo": "2022",
+      "valor": 195,
+      "cor": "gold"
+     },
+     {
+      "rotulo": "2023",
+      "valor": 450,
+      "cor": "red",
+      "em": "four hundred and fifty"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Company announcements"
+   },
+   "fundo": "doh2",
+   "transicao": "zoom",
+   "em": "The total was now",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c4",
+   "em": "The company didn't",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c4",
+   "em": "Press reports have",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Low estimate",
+     "valor": "$1B",
+     "nota": "press reports",
+     "em": "between one"
+    },
+    "b": {
+     "rotulo": "High estimate",
+     "valor": "$1.5B",
+     "nota": "press reports",
+     "em": "one and a half"
+    }
+   },
+   "transicao": "deslizar",
+   "em": "put it at",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ey",
+   "bloco": "c4",
+   "em": "In November 2023",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "November 2023",
+    "EY UK award"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ey",
+   "bloco": "c4",
+   "em": "the Entrepreneur of",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dav",
+   "bloco": "c4",
+   "em": "In January 2024",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "January 2024",
+    "Davos (file photo, 2007)"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dav",
+   "bloco": "c4",
+   "em": "in the same",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The names",
+    "itens": [
+     {
+      "texto": "Microsoft",
+      "em": "Microsoft, Qatar"
+     },
+     {
+      "texto": "Qatar"
+     },
+     {
+      "texto": "World Bank Group",
+      "em": "the World Bank"
+     },
+     {
+      "texto": "SoftBank",
+      "em": "SoftBank and"
+     },
+     {
+      "texto": "EY"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "So look at that",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c4",
+   "em": "If you were a",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c4",
+   "em": "those were the",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c4",
+   "em": "And according to later",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 180,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "reported 2023 sales",
+    "em": "one hundred and eighty"
+   },
+   "fundo": "inv",
+   "transicao": "corte",
+   "em": "the company's own figure",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Claimed sales",
+    "itens": [
+     {
+      "rotulo": "2018",
+      "valor": 24,
+      "cor": "green"
+     },
+     {
+      "rotulo": "2023",
+      "valor": 180,
+      "cor": "gold"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Company claims, press reports"
+   },
+   "fundo": "inv",
+   "transicao": "flash",
+   "em": "Compare that with",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c4",
+   "em": "On paper",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "$180 million *would not hold*"
+   },
+   "fundo": "sig",
+   "som": "impacto",
+   "transicao": "zoom",
+   "em": "That figure of",
+   "bloco": "c4"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 5",
+    "titulo": "Inside Natasha"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c5",
+   "em": "What did Natasha",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Account 1",
+     "valor": "Staff",
+     "nota": "Rest of World, 2025"
+    },
+    "b": {
+     "rotulo": "Account 2",
+     "valor": "Engineers",
+     "nota": "The Pragmatic Engineer, 2025"
+    }
+   },
+   "transicao": "corte",
+   "em": "There are two",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c5",
+   "em": "The first comes",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo13",
+   "bloco": "c5",
+   "em": "former employees and",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "AI was used for relatively basic tasks.",
+    "fonte": "Former employees, Rest of World (summary)",
+    "destaque": "basic tasks"
+   },
+   "transicao": "corte",
+   "em": "They said that",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c5",
+   "em": "The vast majority",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blr",
+   "bloco": "c5",
+   "em": "they said, was",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c5",
+   "em": "in countries including",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c5",
+   "em": "They also described",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What customers met",
+    "itens": [
+     {
+      "texto": "Long projects"
+     },
+     {
+      "texto": "Clients left",
+      "em": "Some potential customers"
+     }
+    ]
+   },
+   "transicao": "flash",
+   "em": "Projects took longer",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c5",
+   "em": "when they heard",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What customers did",
+    "itens": [
+     {
+      "texto": "Canceled"
+     },
+     {
+      "texto": "Refused to pay",
+      "em": "or refused"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "Others canceled",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c5",
+   "em": "because of delays",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c5",
+   "em": "And a former finance",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c5",
+   "em": "the outsourcing caused",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c5",
+   "em": "Here is why",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A *made-up* example",
+    "rotulo": "our own numbers"
+   },
+   "transicao": "deslizar",
+   "em": "Let's use a",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 20,
+    "prefixo": "$",
+    "sufixo": ",000",
+    "rotulo": "price of our example app",
+    "em": "twenty thousand"
+   },
+   "transicao": "corte",
+   "em": "Say an app",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c5",
+   "em": "If software does",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "For people",
+     "valor": "$5,000",
+     "nota": "our example",
+     "em": "maybe five"
+    },
+    "b": {
+     "rotulo": "Left over",
+     "valor": "$15,000",
+     "nota": "our example",
+     "em": "and fifteen"
+    }
+   },
+   "transicao": "corte",
+   "em": "most of the building, maybe",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv2",
+   "bloco": "c5",
+   "em": "is left for everything",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c5",
+   "em": "Now say that",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "c5",
+   "em": "and the project",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "For people",
+     "valor": "$20,000",
+     "nota": "our example"
+    },
+    "b": {
+     "rotulo": "Left over",
+     "valor": "$0",
+     "nota": "our example",
+     "em": "could be gone"
+    }
+   },
+   "transicao": "flash",
+   "em": "Those same twenty",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Not* Builder.ai's numbers"
+   },
+   "transicao": "zoom",
+   "em": "Again, those are",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c5",
+   "em": "They only show",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c5",
+   "em": "does the work",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c5",
+   "em": "The second account",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo5",
+   "bloco": "c5",
+   "em": "and we'll get",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "c5",
+   "em": "because it changes",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo15",
+   "bloco": "c5",
+   "em": "For now, notice",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Both accounts agree",
+    "itens": [
+     {
+      "texto": "There was technology"
+     },
+     {
+      "texto": "It didn't do it all",
+      "em": "And neither one"
+     }
+    ]
+   },
+   "transicao": "deslizar",
+   "em": "Neither one says",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c5",
+   "em": "that the technology",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c5",
+   "em": "The company was also",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "legenda": [
+    "Lisbon, November 2022",
+    "Web Summit"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c5",
+   "em": "At the Web",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo11",
+   "bloco": "c5",
+   "em": "one of the biggest",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo4",
+   "bloco": "c5",
+   "em": "it had its",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo9",
+   "bloco": "c5",
+   "em": "Many of the photos",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo7",
+   "bloco": "c5",
+   "em": "by the event's",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo8",
+   "bloco": "c5",
+   "em": "On one wall",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c5",
+   "em": "On another wall",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c5",
+   "em": "Behind that booth",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c5",
+   "em": "with normal bills.",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Normal bills",
+    "itens": [
+     {
+      "texto": "Salaries"
+     },
+     {
+      "texto": "Contractors",
+      "em": "contractors and"
+     },
+     {
+      "texto": "Cloud computing",
+      "em": "cloud computing"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "There were salaries",
+   "bloco": "c5"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv1",
+   "bloco": "c5",
+   "em": "And a business like",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c5",
+   "em": "Customers who pay",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c5",
+   "em": "lenders who cover",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 6",
+    "titulo": "The mirror"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c6",
+   "em": "In May 2025, Bloomberg",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "legenda": [
+    "New York",
+    "Bloomberg headquarters"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c6",
+   "em": "Builder.ai and an",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c6",
+   "em": "VerSe owns",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c6",
+   "em": "Citing documents",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c6",
+   "em": "Bloomberg said that",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Routinely billed one another for roughly the same amounts.",
+    "fonte": "Bloomberg, May 2025 (summary)",
+    "destaque": "the same amounts"
+   },
+   "transicao": "flash",
+   "em": "the two companies routinely",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c6",
+   "em": "In some cases, according",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c6",
+   "em": "the products or",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c6",
+   "em": "Other outlets that",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 60,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "billed, according to reports",
+    "em": "sixty million"
+   },
+   "fundo": "inv",
+   "transicao": "zoom",
+   "em": "covered the story",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c6",
+   "em": "There's a name",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Round-tripping*",
+    "rotulo": "when it's done on purpose"
+   },
+   "transicao": "deslizar",
+   "em": "for that kind",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lem",
+   "bloco": "c6",
+   "em": "Imagine that you",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "An example",
+    "Two lemonade stands"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 100,
+    "prefixo": "$",
+    "sufixo": "",
+    "rotulo": "you to your neighbor",
+    "em": "hundred"
+   },
+   "fundo": "lem",
+   "transicao": "corte",
+   "em": "You buy a hundred",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 100,
+    "prefixo": "$",
+    "sufixo": "",
+    "rotulo": "your neighbor to you",
+    "em": "hundred"
+   },
+   "fundo": "lem",
+   "transicao": "corte",
+   "em": "Your neighbor buys",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lem",
+   "bloco": "c6",
+   "em": "At the end of the day",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lem",
+   "bloco": "c6",
+   "em": "you have the",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "In your pocket",
+     "valor": "$0",
+     "nota": "nothing new"
+    },
+    "b": {
+     "rotulo": "On paper",
+     "valor": "$100",
+     "nota": "in sales, each",
+     "em": "has sold"
+    }
+   },
+   "fundo": "lem",
+   "transicao": "flash",
+   "em": "But on paper",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c6",
+   "em": "That's the accusation",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "VerSe *denies it*"
+   },
+   "fundo": "code",
+   "som": "impacto",
+   "transicao": "zoom",
+   "em": "VerSe denies it",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Absolutely baseless and false.",
+    "fonte": "Umang Bedi, co-founder of VerSe",
+    "destaque": "baseless",
+    "literal": true
+   },
+   "transicao": "deslizar",
+   "em": "Its co-founder",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 80,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "VerSe says it bought in services",
+    "em": "eighty million"
+   },
+   "fundo": "mesa",
+   "transicao": "corte",
+   "em": "He said that VerSe",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "VerSe paid",
+     "valor": "$80M",
+     "nota": "for services, it says"
+    },
+    "b": {
+     "rotulo": "Builder.ai paid",
+     "valor": "$53M",
+     "nota": "for advertising, it says",
+     "em": "fifty-three"
+    }
+   },
+   "transicao": "corte",
+   "em": "and that Builder.ai",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c6",
+   "em": "dollars for advertising",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c6",
+   "em": "He said that he",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c6",
+   "em": "invoices and planning",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c6",
+   "em": "We haven't found",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Where it stands",
+    "itens": [
+     {
+      "texto": "A report"
+     },
+     {
+      "texto": "A denial",
+      "em": "and there's a clear"
+     }
+    ]
+   },
+   "transicao": "flash",
+   "em": "there's a serious report",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c6",
+   "em": "But VerSe was not",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c6",
+   "em": "The company's sales were",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c6",
+   "em": "and according to",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c6",
+   "em": "the review also",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dub",
+   "bloco": "c6",
+   "em": "particularly in the Middle",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Dubai",
+    "Illustration: Middle East"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What press reports described",
+    "itens": [
+     {
+      "texto": "Sales never collected"
+     },
+     {
+      "texto": "Unknown end customers",
+      "em": "In some cases, the reports"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "Some of the reported",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dub",
+   "bloco": "c6",
+   "em": "it was impossible",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c6",
+   "em": "That's the difference",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c6",
+   "em": "and the question",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gptart",
+   "bloco": "c6",
+   "em": "You can argue",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c6",
+   "em": "time about what",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c6",
+   "em": "A sale is easier",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Testing a sale",
+    "itens": [
+     {
+      "texto": "A customer"
+     },
+     {
+      "texto": "A product",
+      "em": "there should be a product"
+     },
+     {
+      "texto": "A payment",
+      "em": "and at some point"
+     }
+    ]
+   },
+   "transicao": "deslizar",
+   "em": "There should be a customer",
+   "bloco": "c6"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c6",
+   "em": "there should be a payment.",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 7",
+    "titulo": "The loan"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c7",
+   "em": "It's a lender",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c7",
+   "em": "An investor buys",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Investor",
+     "valor": "Owner",
+     "nota": "can lose it all"
+    },
+    "b": {
+     "rotulo": "Secured lender",
+     "valor": "Contract",
+     "nota": "can take money back",
+     "em": "A secured lender"
+    }
+   },
+   "transicao": "corte",
+   "em": "If the company",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c7",
+   "em": "It lends money",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c7",
+   "em": "borrower breaks the",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c7",
+   "em": "lender the right",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 50,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "loan, October 2024",
+    "em": "fifty million"
+   },
+   "fundo": "sig",
+   "transicao": "flash",
+   "em": "In October 2024",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tlv",
+   "bloco": "c7",
+   "em": "The group was led",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "legenda": [
+    "Israel",
+    "Home of Viola Credit"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c7",
+   "em": "According to Bloomberg, the lenders",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 220,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "sales forecast for 2024",
+    "em": "two hundred"
+   },
+   "fundo": "inv",
+   "som": "impacto",
+   "transicao": "zoom",
+   "em": "It said that sales",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c7",
+   "em": "Think about the calendar",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 75,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "of 2024 was already over",
+    "em": "three quarters"
+   },
+   "transicao": "deslizar",
+   "em": "In October, three",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c7",
+   "em": "Then came the changes",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c7",
+   "em": "On February twenty-seventh",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ],
+   "legenda": [
+    "February 27, 2025",
+    "Duggal resigns as CEO"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd1",
+   "bloco": "c7",
+   "em": "Duggal resigned as",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What he kept",
+    "itens": [
+     {
+      "texto": "Board seat"
+     },
+     {
+      "texto": "\"Chief wizard\"",
+      "em": "and he kept the title"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "He kept his seat",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "jv",
+   "bloco": "c7",
+   "em": "The new chief",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "jv",
+   "bloco": "c7",
+   "em": "a managing partner",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sin",
+   "bloco": "c7",
+   "em": "a firm from Singapore",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Singapore",
+    "Home of Jungle Ventures"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sin",
+   "bloco": "c7",
+   "em": "invested in the",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 270,
+    "prefixo": "~",
+    "sufixo": "",
+    "rotulo": "people let go by March 2025",
+    "em": "two hundred"
+   },
+   "fundo": "bo9",
+   "transicao": "corte",
+   "em": "By March",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo9",
+   "bloco": "c7",
+   "em": "roughly a third",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c7",
+   "em": "On the last day",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "March 31, 2025",
+    "Bloomberg reports an audit"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c7",
+   "em": "Bloomberg reported that",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c7",
+   "em": "to examine whether",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The numbers *changed*"
+   },
+   "transicao": "flash",
+   "em": "And then the numbers",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c7",
+   "em": "According to Bloomberg, actual",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "2024 sales",
+    "itens": [
+     {
+      "rotulo": "Forecast",
+      "valor": 220,
+      "cor": "green"
+     },
+     {
+      "rotulo": "Actual",
+      "valor": 50,
+      "cor": "red",
+      "em": "about fifty"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Bloomberg, May 2025"
+   },
+   "fundo": "inv",
+   "som": "impacto",
+   "transicao": "zoom",
+   "em": "actual revenue for",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c7",
+   "em": "The Financial Times reported a",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "London",
+    "Financial Times headquarters"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c7",
+   "em": "about fifty-five million.",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "About *a quarter* of the forecast"
+   },
+   "fundo": "inv",
+   "transicao": "deslizar",
+   "em": "Either way",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c7",
+   "em": "The Financial Times also",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c7",
+   "em": "the figure for",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "2023 sales",
+    "itens": [
+     {
+      "rotulo": "Before",
+      "valor": 180,
+      "cor": "green"
+     },
+     {
+      "rotulo": "After",
+      "valor": 45,
+      "cor": "red",
+      "em": "forty-five"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Financial Times report"
+   },
+   "fundo": "inv",
+   "transicao": "corte",
+   "em": "It went from",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 75,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "of 2023 sales gone from the books",
+    "cor": "red"
+   },
+   "fundo": "inv",
+   "transicao": "corte",
+   "em": "That's three out",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c7",
+   "em": "It's important to",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c7",
+   "em": "It shows that",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c7",
+   "em": "were very different",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Not proof that *anybody lied*"
+   },
+   "transicao": "flash",
+   "em": "It doesn't show",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c7",
+   "em": "Forecasts can be",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c7",
+   "em": "Duggal's lawyers",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Neither he nor Builder.ai misrepresented its financial data.",
+    "fonte": "Duggal's lawyers (summary)",
+    "destaque": "Neither"
+   },
+   "fundo": "rcj",
+   "transicao": "zoom",
+   "em": "They say that neither",
+   "bloco": "c7"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c7",
+   "em": "But the loan",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c7",
+   "em": "argument in public.",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 8",
+    "titulo": "Five million dollars"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Loan in *default*"
+   },
+   "fundo": "sig",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "they declared that",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c8",
+   "em": "And then they",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 37,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "taken from the accounts",
+    "cor": "red",
+    "em": "thirty-seven"
+   },
+   "fundo": "sig",
+   "transicao": "corte",
+   "em": "According to Bloomberg, about",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c8",
+   "em": "out of Builder.ai's",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blo",
+   "bloco": "c8",
+   "em": "Ratia talked about",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "The cash",
+    "itens": [
+     {
+      "rotulo": "Taken",
+      "valor": 37,
+      "cor": "red"
+     },
+     {
+      "rotulo": "Left",
+      "valor": 5,
+      "cor": "gold",
+      "em": "about five"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Ratia, to Bloomberg"
+   },
+   "fundo": "bo12",
+   "transicao": "flash",
+   "em": "He said that the company",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c8",
+   "em": "and that even",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c8",
+   "em": "A memo to investors",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Unexpected and irreversible action",
+    "fonte": "Memo to investors, via Sifted, May 2025",
+    "destaque": "irreversible",
+    "literal": true
+   },
+   "transicao": "zoom",
+   "em": "news site Sifted,",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c8",
+   "em": "From the lenders' side",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c8",
+   "em": "From the company's side",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "May 20, *2025*",
+    "rotulo": "The money had run out"
+   },
+   "fundo": "bo14",
+   "som": "impacto",
+   "transicao": "deslizar",
+   "em": "On May twentieth",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c8",
+   "em": "The same day",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c8",
+   "em": "it would enter",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c8",
+   "em": "It had been working",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Where it worked",
+    "itens": [
+     {
+      "texto": "United Kingdom"
+     },
+     {
+      "texto": "United States",
+      "em": "the United States"
+     },
+     {
+      "texto": "India",
+      "em": "India, Singapore"
+     },
+     {
+      "texto": "Singapore"
+     },
+     {
+      "texto": "UAE",
+      "em": "the United Arab"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "in the United",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c8",
+   "em": "Ratia said that he",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c8",
+   "em": "because the company",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1000,
+    "prefixo": "~",
+    "sufixo": "",
+    "rotulo": "jobs, according to reports",
+    "em": "close to"
+   },
+   "fundo": "bo9",
+   "transicao": "corte",
+   "em": "Reports put the",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c8",
+   "em": "In Britain",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "London",
+    "Royal Courts of Justice"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 200,
+    "prefixo": "~",
+    "sufixo": "",
+    "rotulo": "UK staff without redundancy pay"
+   },
+   "fundo": "pad",
+   "transicao": "flash",
+   "em": "about two hundred former",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pad",
+   "bloco": "c8",
+   "em": "who still couldn't",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c8",
+   "em": "That's the money",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c8",
+   "em": "The reason was",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c8",
+   "em": "The company had filed",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c8",
+   "em": "but the British",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c8",
+   "em": "and without a case",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "c8",
+   "em": "the government fund",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "c8",
+   "em": "Then there were",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aws",
+   "bloco": "c8",
+   "em": "Several outlets",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "Oregon",
+    "Amazon data centers"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aws",
+   "bloco": "c8",
+   "em": "tens of millions",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Reported cloud bills",
+    "itens": [
+     {
+      "texto": "Amazon"
+     },
+     {
+      "texto": "Microsoft",
+      "em": "and to Microsoft"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "for cloud computing, to",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms3",
+   "bloco": "c8",
+   "em": "So Microsoft, which",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms1",
+   "bloco": "c8",
+   "em": "the company two",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.3,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ms3",
+   "bloco": "c8",
+   "em": "the list of",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c8",
+   "em": "In June, the American",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Wilmington, Delaware",
+    "Where US filings are made"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c8",
+   "em": "filed for Chapter",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Chapter 11",
+     "valor": "Survive",
+     "nota": "reorganize the company"
+    },
+    "b": {
+     "rotulo": "Chapter 7",
+     "valor": "Sell it all",
+     "nota": "pay the creditors",
+     "em": "Under Chapter 7"
+    }
+   },
+   "transicao": "deslizar",
+   "em": "Under Chapter 11",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c8",
+   "em": "sells what's left",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Assets",
+     "valor": "$10M",
+     "nota": "at most, per the filing"
+    },
+    "b": {
+     "rotulo": "Debts",
+     "valor": "$100M",
+     "nota": "at most, per the filing",
+     "em": "and up to"
+    }
+   },
+   "fundo": "wil",
+   "transicao": "corte",
+   "em": "The filing listed",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c8",
+   "em": "hundred million in",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 450,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "raised from investors",
+    "em": "four hundred"
+   },
+   "fundo": "bo6",
+   "transicao": "corte",
+   "em": "This was a company",
+   "bloco": "c8"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 9",
+    "titulo": "The seven hundred"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c9",
+   "em": "At the end of May",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "posts and articles",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "seven hundred engineers in",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The joke was",
+    "itens": [
+     {
+      "texto": "Short"
+     },
+     {
+      "texto": "Funny",
+      "em": "it was funny"
+     },
+     {
+      "texto": "Easy to share",
+      "em": "and it was easy"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "It was short",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "News sites around",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "c9",
+   "em": "But Gergely Orosz",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c9",
+   "em": "a newsletter that's",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c9",
+   "em": "He had repeated",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo10",
+   "bloco": "c9",
+   "em": "Then he spoke",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "and he published",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Builder.ai did not fake AI with 700 engineers",
+    "fonte": "The Pragmatic Engineer, June 2025",
+    "destaque": "did not",
+    "literal": true
+   },
+   "transicao": "deslizar",
+   "em": "The title was",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A real *code generator*"
+   },
+   "fundo": "code",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "According to those",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "srv2",
+   "bloco": "c9",
+   "em": "It worked on top",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gpt",
+   "bloco": "c9",
+   "em": "the kind of",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 15,
+    "prefixo": "~",
+    "sufixo": "",
+    "rotulo": "people on the team, most in the UK",
+    "em": "about fifteen"
+   },
+   "fundo": "code",
+   "transicao": "corte",
+   "em": "The team that built",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pad",
+   "bloco": "c9",
+   "em": "and most of them",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "London",
+    "Illustration"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 700,
+    "prefixo": "",
+    "sufixo": "",
+    "rotulo": "where did it come from?"
+   },
+   "fundo": "dev",
+   "transicao": "flash",
+   "em": "So where does",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo15",
+   "bloco": "c9",
+   "em": "He didn't find",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blr",
+   "bloco": "c9",
+   "em": "What he described",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Bangalore",
+    "Indian tech hub (illustration)"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c9",
+   "em": "development firms that",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "At times",
+     "valor": "500",
+     "nota": "outside engineers"
+    },
+    "b": {
+     "rotulo": "At times",
+     "valor": "1,000",
+     "nota": "outside engineers",
+     "em": "a thousand"
+    }
+   },
+   "transicao": "zoom",
+   "em": "Depending on the",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "blr",
+   "bloco": "c9",
+   "em": "That may be",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "They weren't pretending",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "c9",
+   "em": "They were doing",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c9",
+   "em": "Now, there are",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c9",
+   "em": "their artificial intelligence",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dt",
+   "bloco": "c9",
+   "em": "In January 2025",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "January 2025",
+    "The Presto case (illustration)"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dt",
+   "bloco": "c9",
+   "em": "Commission settled with",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dt",
+   "bloco": "c9",
+   "em": "which sold a voice",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "The vast majority of orders required human help.",
+    "fonte": "SEC order, January 2025 (summary)",
+    "destaque": "human help"
+   },
+   "fundo": "dt",
+   "transicao": "deslizar",
+   "em": "The agency said",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dt",
+   "bloco": "c9",
+   "em": "taken with Presto's",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*No* admission, no denial"
+   },
+   "fundo": "dt",
+   "transicao": "corte",
+   "em": "Presto didn't",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c9",
+   "em": "And in April 2025",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ],
+   "legenda": [
+    "New York",
+    "Federal courthouse"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c9",
+   "em": "charged the founder",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 0,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "real automation, prosecutors claim",
+    "de": 100,
+    "em": "effectively zero"
+   },
+   "fundo": "fone",
+   "transicao": "corte",
+   "em": "They claim that",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "fone",
+   "bloco": "c9",
+   "em": "and that contract",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "code",
+   "bloco": "c9",
+   "em": "Philippines completed the",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Presumed *innocent*",
+    "rotulo": "Trial pending when we checked"
+   },
+   "fundo": "court",
+   "transicao": "flash",
+   "em": "When we checked",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "leg",
+   "bloco": "c9",
+   "em": "So the idea",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "c9",
+   "em": "It just isn't",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "A mixture",
+    "itens": [
+     {
+      "texto": "Some technology",
+      "em": "Some real"
+     },
+     {
+      "texto": "Many people",
+      "em": "many real"
+     },
+     {
+      "texto": "\"AI\" in the name",
+      "em": "and a name"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "They describe a",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "c9",
+   "em": "the letters A",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "c9",
+   "em": "That criticism had",
+   "transicao": "corte"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6,
+    "prefixo": "~",
+    "sufixo": "",
+    "rotulo": "years, almost, after the first report",
+    "em": "almost six"
+   },
+   "transicao": "deslizar",
+   "em": "and the company kept",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "c9",
+   "em": "What came right",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A change in *the numbers*"
+   },
+   "fundo": "inv",
+   "transicao": "corte",
+   "em": "It was a change",
+   "bloco": "c9"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 10",
+    "titulo": "Who is still asking"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c10",
+   "em": "Before the company",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ],
+   "legenda": [
+    "Manhattan",
+    "Federal prosecutors ask for records"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c10",
+   "em": "Manhattan had already",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What they asked for",
+    "itens": [
+     {
+      "texto": "Accounting policies",
+      "em": "its accounting"
+     },
+     {
+      "texto": "Customer list",
+      "em": "a list of"
+     }
+    ]
+   },
+   "transicao": "flash",
+   "em": "According to Bloomberg",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "c10",
+   "em": "The company's general",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mao",
+   "bloco": "c10",
+   "em": "employees to preserve",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "brk",
+   "bloco": "c10",
+   "em": "In October 2025",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c10",
+   "em": "reported that a",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c10",
+   "em": "had been called",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The subpoena",
+    "itens": [
+     {
+      "texto": "Wire fraud",
+      "em": "wire fraud"
+     },
+     {
+      "texto": "Securities fraud",
+      "em": "securities fraud"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "em": "The subpoena mentioned",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "c10",
+   "em": "and it asked",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Not* a suspect or target",
+    "rotulo": "a source told Bloomberg"
+   },
+   "fundo": "blo",
+   "transicao": "deslizar",
+   "em": "A person familiar",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Subpoena",
+     "valor": "Asks",
+     "nota": "for information"
+    },
+    "b": {
+     "rotulo": "Charge",
+     "valor": "Accuses",
+     "nota": "of a crime",
+     "em": "It isn't a charge"
+    }
+   },
+   "transicao": "corte",
+   "em": "A subpoena is",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c10",
+   "em": "We looked for",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "c10",
+   "em": "United States over",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "US charges: *none found*",
+    "rotulo": "as of December 2026"
+   },
+   "fundo": "court",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "and as of December",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wil",
+   "bloco": "c10",
+   "em": "We also haven't",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cofre",
+   "bloco": "c10",
+   "em": "announcement that the",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vid",
+   "bloco": "c10",
+   "em": "There's a separate",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "India",
+    "A Videocon radio"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vid",
+   "bloco": "c10",
+   "em": "the Enforcement Directorate",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "casa",
+   "bloco": "c10",
+   "em": "announced a complaint",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vid",
+   "bloco": "c10",
+   "em": "It's part of",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vid",
+   "bloco": "c10",
+   "em": "The agency alleges",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "A key beneficiary",
+    "fonte": "Enforcement Directorate, April 2026: an allegation",
+    "destaque": "beneficiary"
+   },
+   "fundo": "vid",
+   "transicao": "flash",
+   "em": "that he was",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sd11",
+   "bloco": "c10",
+   "em": "and the case involves",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.4
+   ],
+   "legenda": [
+    "Nivio",
+    "The earlier startup"
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "An accusation, *not proven*"
+   },
+   "fundo": "sig",
+   "transicao": "zoom",
+   "em": "That is an accusation",
+   "bloco": "c10"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c10",
+   "em": "and it isn't about",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c10",
+   "em": "In Britain, the local",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "September 2025",
+    "UK company put into liquidation"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c10",
+   "em": "into compulsory liquidation",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rcj",
+   "bloco": "c10",
+   "em": "So the legal part",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "c10",
+   "em": "and what we've told",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "c10",
+   "em": "is what was public",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "The verdict",
+    "titulo": "What really killed Builder.ai?"
+   },
+   "som": "impacto",
+   "transicao": "cortina",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "end",
+   "em": "Let's go through",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "end",
+   "em": "using only what's",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Suspect 1: *the robot*"
+   },
+   "fundo": "bo14",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "The robot. The",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dev",
+   "bloco": "end",
+   "em": "and former employees",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "legenda": [
+    "Illustration",
+    "A software studio in India"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo10",
+   "bloco": "end",
+   "em": "Both of those",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "wsj",
+   "bloco": "end",
+   "em": "The company lived",
+   "transicao": "dissolver"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Suspect 2: *the 700*"
+   },
+   "fundo": "dev",
+   "som": "impacto",
+   "transicao": "corte",
+   "em": "The seven hundred engineers",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tecl",
+   "bloco": "end",
+   "em": "who checked that",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo5",
+   "bloco": "end",
+   "em": "from the company",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Suspect 3: *the lenders*"
+   },
+   "fundo": "sig",
+   "som": "impacto",
+   "transicao": "flash",
+   "em": "The lenders. They",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo12",
+   "bloco": "end",
+   "em": "and the company announced",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sig",
+   "bloco": "end",
+   "em": "But they acted",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "end",
+   "em": "And the loan was",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Our verdict: *the gap*"
+   },
+   "fundo": "inv",
+   "som": "impacto",
+   "transicao": "zoom",
+   "em": "That's why our",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mesa",
+   "bloco": "end",
+   "em": "It's the distance",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "2024 sales",
+    "itens": [
+     {
+      "rotulo": "Forecast",
+      "valor": 220,
+      "cor": "green"
+     },
+     {
+      "rotulo": "Actual",
+      "valor": 50,
+      "cor": "red",
+      "em": "about fifty"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Bloomberg, May 2025"
+   },
+   "fundo": "inv",
+   "transicao": "deslizar",
+   "em": "of two hundred",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "end",
+   "em": "Why that gap",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "court",
+   "bloco": "end",
+   "em": "and it's the part",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "end",
+   "em": "But the order",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "moeda",
+   "bloco": "end",
+   "em": "First the numbers",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "1",
+      "texto": "Numbers change"
+     },
+     {
+      "ano": "2",
+      "texto": "Default",
+      "em": "then came"
+     },
+     {
+      "ano": "3",
+      "texto": "Money leaves",
+      "em": "then the money"
+     },
+     {
+      "ano": "4",
+      "texto": "Company closes",
+      "em": "and then the"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "em": "changed, then came",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo6",
+   "bloco": "end",
+   "em": "For years, the public",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gptart",
+   "bloco": "end",
+   "em": "this company was",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Is it *real?*"
+   },
+   "transicao": "corte",
+   "em": "Is it real",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bo14",
+   "bloco": "end",
+   "em": "In the end",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "inv",
+   "bloco": "end",
+   "em": "mattered most was",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "How much did you *really sell?*"
+   },
+   "fundo": "inv",
+   "som": "impacto",
+   "transicao": "flash",
+   "em": "How much did",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "calc",
+   "bloco": "end",
+   "em": "And you don't need",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy",
+   "bloco": "end",
+   "em": "Next Saturday",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "legenda": [
+    "Next Saturday",
+    "Case #009"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy2",
+   "bloco": "end",
+   "em": "When Toys R Us",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy",
+   "bloco": "end",
+   "em": "plenty of people",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 5,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "of debt, around the 2017 filing",
+    "em": "five billion"
+   },
+   "fundo": "toy2",
+   "transicao": "zoom",
+   "em": "But the company was also",
+   "bloco": "end"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy2",
+   "bloco": "end",
+   "em": "and a big part",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy",
+   "bloco": "end",
+   "em": "That's case number",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "tipo": "foto",
+   "imagem": "toy2",
+   "bloco": "end",
+   "em": "Subscribe",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
   }
- ],
- "tipo": "longo"
+ ]
 }
