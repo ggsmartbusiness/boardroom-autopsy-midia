@@ -1,0 +1,393 @@
+{
+ "titulo": "The collapse in numbers",
+ "tipo": "short",
+ "quadro": "By the Numbers",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "Then came twenty"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "shr2",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "*$11 million* lost in one quarter",
+   "foco": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "em": "in one shrimp-filled",
+   "tipo": "foto",
+   "imagem": "shr1",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "But that is",
+   "tipo": "foto",
+   "imagem": "rl7",
+   "quadro": "close",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ]
+  },
+  {
+   "em": "Start with",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "2014",
+    "valor": 706,
+    "rotulo": "restaurants in the US and Canada",
+    "em": "seven hundred"
+   },
+   "transicao": "deslizar",
+   "fundo": "combo"
+  },
+  {
+   "em": "That's how many",
+   "tipo": "foto",
+   "imagem": "combo",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "across the United",
+   "tipo": "foto",
+   "imagem": "din9",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Two point one",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 2.1,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "price of the whole chain"
+   },
+   "transicao": "zoom",
+   "fundo": "darden"
+  },
+  {
+   "em": "a private equity",
+   "tipo": "foto",
+   "imagem": "darden",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "2014",
+    "Darden sells the chain"
+   ],
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "One point five",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.5,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "for about 500 properties"
+   },
+   "transicao": "cortina",
+   "fundo": "rl4",
+   "som": "impacto"
+  },
+  {
+   "em": "five hundred of its",
+   "tipo": "foto",
+   "imagem": "rl4",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Red Lobster went",
+   "tipo": "foto",
+   "imagem": "rl1",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "em": "Two percent",
+   "tipo": "anima",
+   "modelo": "linha",
+   "dados": {
+    "titulo": "Rent index, +2% a year",
+    "pontos": [
+     [
+      2014,
+      100
+     ],
+     [
+      2016,
+      104
+     ],
+     [
+      2018,
+      108.2
+     ],
+     [
+      2020,
+      112.6
+     ],
+     [
+      2022,
+      117.2
+     ],
+     [
+      2024,
+      121.9
+     ]
+    ],
+    "fonte": "2014 = 100, from lease terms"
+   },
+   "transicao": "deslizar"
+  },
+  {
+   "em": "More than one",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Yearly rent, reported",
+    "valor": 190,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "before the bankruptcy",
+    "em": "one hundred and ninety",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "din6"
+  },
+  {
+   "em": "what rent was",
+   "tipo": "foto",
+   "imagem": "din6",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "em": "each year before",
+   "tipo": "foto",
+   "imagem": "din3",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Then came twenty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 20,
+    "prefixo": "$",
+    "rotulo": "all the shrimp you could eat",
+    "em": "twenty dollars"
+   },
+   "transicao": "flash",
+   "fundo": "shr5"
+  },
+  {
+   "em": "the price of",
+   "tipo": "foto",
+   "imagem": "shr4",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "any day of",
+   "tipo": "foto",
+   "imagem": "shr1",
+   "quadro": "detalhe",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.72,
+    0.5
+   ]
+  },
+  {
+   "em": "Five hundred and thirty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 530,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "written off by Thai Union"
+   },
+   "transicao": "cortina",
+   "fundo": "seap"
+  },
+  {
+   "em": "is the charge",
+   "tipo": "foto",
+   "imagem": "seap",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "took when it",
+   "tipo": "foto",
+   "imagem": "tank",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "em": "Close to one hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 100,
+    "prefixo": "~",
+    "rotulo": "restaurants closed, May 2024",
+    "em": "one hundred"
+   },
+   "transicao": "deslizar",
+   "fundo": "closed",
+   "som": "impacto"
+  },
+  {
+   "em": "shut almost overnight",
+   "tipo": "foto",
+   "imagem": "closed",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "And two hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 294,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "debt listed in bankruptcy",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "host"
+  },
+  {
+   "em": "it listed in",
+   "tipo": "foto",
+   "imagem": "host",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "By the summer",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Restaurants left",
+    "itens": [
+     {
+      "rotulo": "2014",
+      "valor": 706
+     },
+     {
+      "rotulo": "2026",
+      "valor": 540,
+      "em": "five hundred and forty"
+     }
+    ],
+    "fonte": "2026: approximate"
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "So which number",
+   "tipo": "foto",
+   "imagem": "times",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "rl10",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  }
+ ]
+}

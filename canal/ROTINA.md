@@ -38,6 +38,9 @@ Vídeos já agendados não são refeitos.
 - **Shorts:** seguem sem parar (regra da pessoa).
 - **Se o motor v2 falhar** num short e não der para corrigir na rodada, produzir aquele vídeo pelo passo a passo antigo (abaixo) e contar isso no resumo. A agenda não pode atrasar.
 - Render do longo passa de 10 min: rodar em segundo plano e acompanhar. O que já foi filmado é reaproveitado se precisar repetir.
+- **Aprendido em 23/12:** (1) se o verificador reclamar só do pico do som (o AAC a 192k passa de -0,5 dB), não refazer o vídeo: trocar só o áudio, com
+  `ffmpeg -i VIDEO.mp4 -i audios/mix_9x16.wav -map 0:v -map 1:a -c:v copy -af "aresample=192000,alimiter=limit=0.7:level=false:attack=3:release=80,aresample=48000" -c:a aac -b:a 320k -shortest -movflags +faststart NOVO.mp4`, e rodar `qa.depois` de novo.
+  (2) A 1ª cena do short deve ser `foto` com `gancho`: uma `anima` abre com o texto ainda invisível no 1º quadro.
 
 ## Regras do canal (não negociáveis)
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.

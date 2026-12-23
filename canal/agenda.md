@@ -13,6 +13,7 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 | 2026-12-23 | #006 23andMe | 19YD_PJ18pQ | BBbeEy4xzJI (Who Killed It?) | m5q7nbgpAiU (What Would You Do?) | ey54h2CbDyo (Then vs Now) |
 | 2026-12-24 | #007 BlackBerry | DDCdQatGoJU | dbwozb1RuTA (Fatal Decision) | fblscqdX3GA (By the Numbers) | DLfqskpdMko (Myth vs Fact) |
 | 2026-12-25 | shorts do #001 Kodak | — | G527OIhpyZg (Who Killed It?) | QMR0lV8LSpw (What Would You Do?) | Qa7IB3WaoCM (Then vs Now) |
+| 2026-12-26 | #008 Builder.ai (longo) + shorts do #004 Red Lobster | aguardando ok do roteiro (videos/2026-12-26-builder-ai) | kTpRcYtJ6xw (Fatal Decision) | 6W_qg1Riqbs (By the Numbers) | N60fN1hBIY8 (Myth vs Fact) |
 
 Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
 Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.

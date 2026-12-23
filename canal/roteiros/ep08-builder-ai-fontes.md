@@ -1,0 +1,29 @@
+# Case #008 Builder.ai: checagem de números (23/12/2026, produção noturna)
+Leitura feita por busca na web (os sites não abrem direto deste ambiente). Onde as fontes divergem, o roteiro usa "reported", "about" ou a faixa.
+
+| Afirmação | Fonte |
+|---|---|
+| "700 engenheiros" viralizou no fim de maio de 2025; ex-engenheiros negam; gerador de código real sobre LLMs, equipe de ~15 (maioria no Reino Unido); rede terceirizada de 500 a 1.000; o próprio autor corrigiu o que tinha publicado | Pragmatic Engineer, "Builder.ai did not fake AI with 700 engineers" (blog.pragmaticengineer.com/builder-ai-did-not-fake-ai) |
+| "Como pedir pizza"; Natasha faria 80% e humanos o resto; atrasos, cancelamentos e recusa de pagar; maioria do trabalho feita por pessoas (Índia, Ucrânia) | Rest of World, 2025 (restofworld.org/2025/builderai-ai-apps-downfall e /builderai-ai-explainer-bankrupt) |
+| Biografia de Duggal (PCs aos 14, sistema de câmbio no Deutsche Bank aos 17, Nivio, Shoto): dados dele mesmo | Milken Institute, EY e WEF (perfis) |
+| Série A de US$ 29,5 mi, nov/2018, com DeepCore (SoftBank); clientes BBC, Virgin, SF Giants; US$ 24 mi de receita bruta declarada; nome Engineer.ai desde jun/2018; sócio Saurabh Dhoot | Inc42, Business Insider, FT (via busca) |
+| Processo de Robert Holdheim, fev/2019, "smoke and mirrors", 80% pronto; encerrado por acordo | Wikipedia "Builder.ai"; Entrackr; Rest of World |
+| Reportagem do Wall Street Journal, ago/2019; resposta "human-assisted AI" | Inc42; Entrackr; AI Business |
+| Série C de US$ 100 mi, mar/2022, Insight Partners, IFC, WndrCo (Katzenberg); total US$ 195 mi | Insight Partners; TechCrunch |
+| Microsoft: parceria e participação, 10/05/2023, valor não divulgado, Natasha no Teams, fala de Jon Tinter (parafraseada) | CNBC; TechCrunch; comunicado |
+| Série D acima de US$ 250 mi, 23/05/2023, QIA; total ~US$ 450 mi; valor entre US$ 1 bi e US$ 1,5 bi conforme a fonte | Bloomberg; SiliconANGLE; Inc42 |
+| EY Entrepreneur of the Year UK, nov/2023; Davos jan/2024 | EY; Bloomberg Law |
+| Estande no Web Summit 2022 em Lisboa | fotos oficiais do Web Summit no Commons |
+| VerSe: faturas parecidas 2021-2024, ~US$ 60 mi; VerSe nega (US$ 80 mi comprados, US$ 53 mi recebidos) | Bloomberg via YourStory, Sifted, exchange4media |
+| Revendedores do Oriente Médio, vendas não recebidas | FT/Bloomberg via Cryptopolitan, Silicon UK |
+| Empréstimo de US$ 50 mi (out/2024, Viola Credit); previsão de US$ 220 mi; real ~US$ 50-55 mi; 2023 de US$ 180 mi para ~US$ 45 mi | Bloomberg 22/05/2025; FT via Sifted e Silicon UK |
+| Duggal deixa o cargo em 27/02/2025, fica no conselho e como "chief wizard"; entra Manpreet Ratia (Jungle Ventures); advogados dele contestam | Sifted; Wikipedia; Dealroom |
+| US$ 37 mi retirados, ~US$ 5 mi restritos; anúncio em 20/05/2025; ~1.000 demitidos | Bloomberg Law; TechSpot; Inc42 |
+| ~200 ex-funcionários no Reino Unido sem indenização | BusinessCloud; IBTimes UK |
+| Dívidas: Amazon ~US$ 85 mi, Microsoft ~US$ 30 mi | TechSpot e outros |
+| Chapter 7 em Delaware, jun/2025; ativos < US$ 10 mi, dívidas até US$ 100 mi | Electronics Weekly; HNGN |
+| Procuradoria de Nova York; ex-CFO chamado ao grand jury, não era alvo; sem acusação criminal nos EUA encontrada até 23/12/2026 | Tech Monitor; Mitrade; Magnate Fall |
+| Índia, abr/2026: queixa da ED no caso Videocon/Nivio | Comunicado da ED 22/04/2026; Sifted 23/04/2026 |
+| Nate: Albert Saniger acusado em 09/04/2025, automação "effectively 0%" (alegação) | TechCrunch; CBS News |
+| Conta do app de US$ 20 mil | exemplo nosso, dito como exemplo na narração |
+| Toys R Us: compra alavancada em 2005 | amplamente documentado; reconferir no Case #009 |

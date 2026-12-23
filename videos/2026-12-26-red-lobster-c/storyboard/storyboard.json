@@ -1,0 +1,362 @@
+{
+ "titulo": "Did shrimp kill Red Lobster?",
+ "tipo": "short",
+ "quadro": "Myth vs Fact",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "And the last myth"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "shr2",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "Did *shrimp* kill Red Lobster?",
+   "foco": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "em": "bankrupt Red Lobster",
+   "tipo": "foto",
+   "imagem": "rl7",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "Did *shrimp* kill Red Lobster?",
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "That's the story",
+   "tipo": "foto",
+   "imagem": "times",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ],
+   "legenda": [
+    "Times Square",
+    "New York, 2023"
+   ]
+  },
+  {
+   "em": "Twenty dollars",
+   "tipo": "foto",
+   "imagem": "shr4",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "and hungry customers",
+   "tipo": "foto",
+   "imagem": "din9",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Myth number one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #1",
+    "titulo": "The shrimp did it alone"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "Fact: the chain",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Shrimp vs rent",
+    "itens": [
+     {
+      "rotulo": "Worst quarter",
+      "valor": 11,
+      "cor": "gold",
+      "em": "eleven million"
+     },
+     {
+      "rotulo": "Rent a year",
+      "valor": 190,
+      "cor": "red",
+      "em": "Its rent was"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Reported figures"
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "more than one hundred",
+   "tipo": "foto",
+   "imagem": "din6",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "much of it",
+   "tipo": "foto",
+   "imagem": "rl4",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Myth number two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #2",
+    "titulo": "Nobody saw it coming"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "Fact: in 2003",
+   "tipo": "foto",
+   "imagem": "combo",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "em": "tried all-you-can-eat",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Endless *crab*",
+    "rotulo": "Red Lobster, 2003"
+   },
+   "transicao": "corte",
+   "fundo": "host"
+  },
+  {
+   "em": "It lost about",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 3.3,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "gone in seven weeks",
+    "cor": "red",
+    "em": "three million"
+   },
+   "transicao": "zoom",
+   "fundo": "seap"
+  },
+  {
+   "em": "and the deal",
+   "tipo": "foto",
+   "imagem": "host",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "em": "Myth number three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #3",
+    "titulo": "Only customers won"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "Fact: much of",
+   "tipo": "foto",
+   "imagem": "shr5",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true
+  },
+  {
+   "em": "Thai Union",
+   "tipo": "foto",
+   "imagem": "shr1",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.55
+   ]
+  },
+  {
+   "em": "that also controlled",
+   "tipo": "foto",
+   "imagem": "tank",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "In 2026",
+   "tipo": "foto",
+   "imagem": "rl4",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "2026",
+    "Unpaid creditors sue"
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "claiming the deal",
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Creditors claim the deal was used to sell more of Thai Union's shrimp.",
+    "destaque": "sell more",
+    "fonte": "Creditor trust lawsuit, 2026 (summary)",
+    "em": "used to sell"
+   },
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Thai Union denies",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Thai Union *denies it*",
+    "rotulo": "The case is a civil lawsuit"
+   },
+   "transicao": "zoom",
+   "fundo": "cock"
+  },
+  {
+   "em": "and says the",
+   "tipo": "foto",
+   "imagem": "cock",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "And the last",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Last myth",
+    "titulo": "Red Lobster is gone"
+   },
+   "transicao": "flash",
+   "som": "impacto"
+  },
+  {
+   "em": "Fact: it came",
+   "tipo": "foto",
+   "imagem": "rl10",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "em": "it is still open",
+   "tipo": "foto",
+   "imagem": "rl1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "em": "in April 2026",
+   "tipo": "foto",
+   "imagem": "shr4",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true,
+   "legenda": [
+    "April 2026",
+    "Endless Shrimp returns"
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "em": "But only for",
+   "tipo": "foto",
+   "imagem": "bisc",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "rl7",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}

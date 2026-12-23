@@ -24,3 +24,10 @@
 | 2026: revisão de contratos e fechamentos; ~550 unidades; vendas e visitas melhorando segundo a empresa; Bloomberg (mar/2026) questiona a virada e diz que a rede queima caixa | Fortune 10/02/2026; FinanceBuzz mar/2026; Bloomberg 24/03/2026; Entrepreneur |
 | Mistura do Cheddar Bay Biscuit vendida no varejo | Fox5 Atlanta / Entrepreneur 2026 (vendas de mistura no varejo) |
 | Enron: "America's Most Innovative Company" pela Fortune por 6 anos seguidos | amplamente documentado |
+
+## Shorts de 26/12/2026 (conferido em 23/12/2026)
+| Afirmação | Fonte |
+|---|---|
+| Processo do fundo de credores (Red Lobster GUC Trust) contra a Thai Union, mai/2026; Thai Union nega e diz que a promoção não foi ideia dela | CNBC 26/06/2026; Restaurant Dive; NRN; Fortune 01/10/2026 |
+| Endless Shrimp voltou por tempo limitado em 20/04/2026 | KTLA; Spokesman-Review; TheStreet |
+| ~540 restaurantes no verão de 2026 | Yahoo/AOL (lista de redes em risco) |
