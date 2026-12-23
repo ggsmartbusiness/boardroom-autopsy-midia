@@ -40,7 +40,7 @@ Vídeos já agendados não são refeitos.
 - Render do longo passa de 10 min: rodar em segundo plano e acompanhar. O que já foi filmado é reaproveitado se precisar repetir.
 - **Aprendido em 23/12:** (1) se o verificador reclamar só do pico do som (o AAC a 192k passa de -0,5 dB), não refazer o vídeo: trocar só o áudio, com
   `ffmpeg -i VIDEO.mp4 -i audios/mix_9x16.wav -map 0:v -map 1:a -c:v copy -af "aresample=192000,alimiter=limit=0.7:level=false:attack=3:release=80,aresample=48000" -c:a aac -b:a 320k -shortest -movflags +faststart NOVO.mp4`, e rodar `qa.depois` de novo.
-  Desde 23/12 à noite o motor v2 já limita em 0.7 e grava a 320k (testado nos 3 áudios do Red Lobster: pico de -2,6 dB ou menos); a receita acima fica só para emergência.
+  Desde 23/12 à noite o motor v2 já limita em 0.7 e grava a 320k (testado nos 3 áudios do Red Lobster: pico de -2,6 dB ou menos); a receita acima fica só para emergência. No longo o AAC ainda estalou em 5 pontos (+0,6 dB com o mix limpo): resolvido com `-aac_pns 0 -aac_tns 0`, já no motor; na emergência, usar também essas duas opções. O longo de 21 min levou ~45 min da voz pronta até o MP4.
   (2) A 1ª cena do short deve ser `foto` com `gancho`: uma `anima` abre com o texto ainda invisível no 1º quadro.
 
 ## Regras do canal (não negociáveis)

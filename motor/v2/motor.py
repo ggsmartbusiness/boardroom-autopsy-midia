@@ -91,7 +91,7 @@ def main():
         import legendas, som; ass = legendas.gera(C); n = C.render(); mix = som.mixa(C); os.makedirs(p + "/renders", exist_ok=True)
         o = f"{p}/renders/{os.path.basename(p)}_{f}.mp4"; vf = "hqdn3d=2:2:3:3" + (f",ass={ass}:fontsdir={RAIZ}/canal/fonts" if ass else ""); br = "5M" if C.vert else "4M"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "24", "-i", f"{C.tmp}/quadros/f%05d.jpg", "-i", mix, "-vf", vf, "-c:v", "libx264", "-preset", "fast", "-b:v", br, "-maxrate", "8M", "-bufsize", "12M",
-                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-t", f"{n / 24:.3f}", "-movflags", "+faststart", o], check=True)
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-aac_pns", "0", "-aac_tns", "0", "-t", f"{n / 24:.3f}", "-movflags", "+faststart", o], check=True)
         shutil.rmtree(f"{C.tmp}/quadros"); P = qa.depois(C, o); [print("  PROBLEMA:", x) for x in P]; print(o, "OK" if not P else "COM PROBLEMAS"); ruim |= bool(P)
     sys.exit(ruim)
 if __name__ == "__main__": main()

@@ -332,7 +332,7 @@ But the name on the door
 
 84
 00:02:13,362 --> 00:02:14,882
-was Builder dot A I,
+was Builder.ai,
 
 85
 00:02:15,102 --> 00:02:16,282
@@ -820,7 +820,7 @@ The term they had always used,
 
 206
 00:05:31,745 --> 00:05:33,915
-he said, was human-assisted A I.
+he said, was human-assisted AI.
 
 207
 00:05:34,295 --> 00:05:35,525
@@ -2464,7 +2464,7 @@ The title was clear.
 
 617
 00:16:21,310 --> 00:16:23,510
-Builder.ai did not fake A I
+Builder.ai did not fake AI
 
 618
 00:16:23,510 --> 00:16:24,950
@@ -2680,7 +2680,7 @@ many real people,
 
 671
 00:17:47,850 --> 00:17:49,870
-and a name with the letters A I in it.
+and a name with the letters AI in it.
 
 672
 00:17:50,330 --> 00:17:52,990
