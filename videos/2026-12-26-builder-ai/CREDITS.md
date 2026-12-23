@@ -1,0 +1,81 @@
+# Credits: What Really Killed Builder.ai?
+
+Photos are shown cropped, color-graded and with motion.
+
+Photos (Wikimedia Commons, free licenses):
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52492989556).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52492989556).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52492991176).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52492991176).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493047787).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493047787).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493048092).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493048092).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493048392).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493048392).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493048687).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493048687).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493450990).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493450990).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493455155).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493455155).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493455465).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493455465).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493532426).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493532426).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493999505).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493999505).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52493999770).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52493999770).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52494085093).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52494085093).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52494086048).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52494086048).jpg
+- 2022 - Partner photography PAV 1 WebSummit Lisbon 2022 (52497156622).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52497156622).jpg
+- Builder ai Logo.jpg by Builder.ai (Public domain) https://commons.wikimedia.org/wiki/File:Builder_ai_Logo.jpg
+- Engineer.ai Logo.jpg by Surendradhote44 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Engineer.ai_Logo.jpg
+- 2021 - PITCH SAM 1971 (51648900097).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2021_-_PITCH_SAM_1971_(51648900097).jpg
+- 2021 - PITCH SAM 1871 (51650586250).jpg by Web Summit (CC BY 2.0) https://commons.wikimedia.org/wiki/File:2021_-_PITCH_SAM_1871_(51650586250).jpg
+- Sachin Dev Duggal (Horasis Global India Business Meeting 2010).jpg by Richter Frank-Jurgen (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sachin_Dev_Duggal_(Horasis_Global_India_Business_Meeting_2010).jpg
+- Sachin Dev Duggal, Chief Executive Officer, Nivio, Switzerland - one of the meeting co-chairs - Flickr - Horasis.jpg by Richter Frank-Jurgen (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Sachin_Dev_Duggal,_Chief_Executive_Officer,_Nivio,_Switzerland_-_one_of_the_meeting_co-chairs_-_Flickr_-_Horasis.jpg
+- Building92microsoft.jpg by Coolcaesar (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg
+- Aerial Microsoft West Campus August 2009.jpg by Jelson25 (Public domain) https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg
+- Microsoft sign closeup.jpg by unknown (Public domain) https://commons.wikimedia.org/wiki/File:Microsoft_sign_closeup.jpg
+- Main entrance of Imperial College London in South Kensington.jpg by sagesolar (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Main_entrance_of_Imperial_College_London_in_South_Kensington.jpg
+- Deutsche Bank tower Frankfurt am Main 2019-09-15 01.jpg by Leonhard Lenz (CC0) https://commons.wikimedia.org/wiki/File:Deutsche_Bank_tower_Frankfurt_am_Main_2019-09-15_01.jpg
+- Flickr - World Economic Forum - Congress Centre - World Economic Forum Annual Meeting Davos 2007 (1).jpg by World Economic Forum from Cologny, Switzerland (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Flickr_-_World_Economic_Forum_-_Congress_Centre_-_World_Economic_Forum_Annual_Meeting_Davos_2007_(1).jpg
+- Jeffrey Katzenberg (52166167548).jpg by Collision Conf (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg_(52166167548).jpg
+- Wall Street Journal building.jpg by PumpkinSky (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Wall_Street_Journal_building.jpg
+- Amazon AWS us-west-2 beach AZ.jpg by Tedder (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_beach_AZ.jpg
+- NOIRLab HQ Server Racks (6V6A0375-CC).jpg by NOIRLab/NSF/AURA/T. Slovinský (CC BY 4.0) https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0375-CC).jpg
+- NOIRLab HQ Server Racks (6V6A0402-CC).jpg by NOIRLab/NSF/AURA/T. Slovinský (CC BY 4.0) https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg
+- Doha West Bay Skyline Qatar Jan 2020.jpg by Thameur Belghith (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Doha_West_Bay_Skyline_Qatar_Jan_2020.jpg
+- Doha - West Bay Skyline 02.jpg by P. Hughes (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Doha_-_West_Bay_Skyline_02.jpg
+- Tel Aviv Skyline (17136457915).jpg by Simon Williams-Im from Seoul, United Kingdom (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_(17136457915).jpg
+- Thurgood Marshall Courthouse, 10.14.17.jpg by TJ Bickerton (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Courthouse,_10.14.17.jpg
+- Masayoshi Son.jpg by nobihaya (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Masayoshi_Son.jpg
+- Whole cheese pizza sliced into eight pieces inside a cardboard delivery box.jpg by Oleg Yunakov (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Whole_cheese_pizza_sliced_into_eight_pieces_inside_a_cardboard_delivery_box.jpg
+- Bagmane Tech Park, Bangalore (2024) 07.jpg by Gpkp (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Bagmane_Tech_Park,_Bangalore_(2024)_07.jpg
+- A typical game development company in India.jpg by Red Apple Learning (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:A_typical_game_development_company_in_India.jpg
+- Lego Color Bricks.jpg by Alan Chia (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg
+- Lemonade Stand - panoramio (2).jpg by Corey Coyle (CC BY 3.0) https://commons.wikimedia.org/wiki/File:Lemonade_Stand_-_panoramio_(2).jpg
+- Abandoned Toys ‘R’ Us in Monroe LA 02.jpg by Timothy Holdiness (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Abandoned_Toys_‘R’_Us_in_Monroe_LA_02.jpg
+- Toys "R" Us, Auburn, MA 11.jpg by JJBers (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us,_Auburn,_MA_11.jpg
+- Paddington Arm - North Wharf Road Offices across canal - geograph.org.uk - 2736663.jpg by David Hawgood (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Paddington_Arm_-_North_Wharf_Road_Offices_across_canal_-_geograph.org.uk_-_2736663.jpg
+- ChatGPT.png by Lugab89 (CC BY 3.0) https://commons.wikimedia.org/wiki/File:ChatGPT.png
+- Dubai Skyline 2016.jpg by Tonenight (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Dubai_Skyline_2016.jpg
+- Legal Contract & Signature - Warm Tones.jpg by Blogtrepreneur (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_&_Signature_-_Warm_Tones.jpg
+- Invoice.jpg by frkstyle (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Invoice.jpg
+- Bloomberg Tower.jpg by Kidfly182 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Bloomberg_Tower.jpg
+- The World Bank Group.jpg by Victorgrigas (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:The_World_Bank_Group.jpg
+- The World Bank Group - Entrance (53844804873).jpg by ajay_suresh (CC BY 2.0) https://commons.wikimedia.org/wiki/File:The_World_Bank_Group_-_Entrance_(53844804873).jpg
+- Singapore Skyline from Esplanade.jpg by Jukkabrother (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Singapore_Skyline_from_Esplanade.jpg
+- ChatGPT street art in Tel Aviv.jpg by Artem.G (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:ChatGPT_street_art_in_Tel_Aviv.jpg
+- Logo Jungle Ventures.jpg by Jungle Ventures (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Logo_Jungle_Ventures.jpg
+- Bracken House, London - geograph.org.uk - 8242481.jpg by Thomas Nugent (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Bracken_House,_London_-_geograph.org.uk_-_8242481.jpg
+- Ernst & Young Building, Atlanta, GA (32532263357).jpg by Warren LeMay from Cincinnati, OH, United States (CC0) https://commons.wikimedia.org/wiki/File:Ernst_&_Young_Building,_Atlanta,_GA_(32532263357).jpg
+- 2026.11.18 Videocon RT-SX48 Stereo Radio Cassette Recorder.jpg by Agbarto (CC0) https://commons.wikimedia.org/wiki/File:2026.11.18_Videocon_RT-SX48_Stereo_Radio_Cassette_Recorder.jpg
+- 1264258 I Royal Courts of Justice, The Strand WC2A 2LL London 20250615 0001.jpg by Tilman2007 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:1264258_I_Royal_Courts_of_Justice,_The_Strand_WC2A_2LL_London_20250615_0001.jpg
+- CSS code on a screen (Unsplash).jpg by Sai Kiran Anagani _imkiran (CC0) https://commons.wikimedia.org/wiki/File:CSS_code_on_a_screen_(Unsplash).jpg
+- Drive-thru-night.jpg by Tysto (Public domain) https://commons.wikimedia.org/wiki/File:Drive-thru-night.jpg
+- Fediverse smartphone apps (photo by Elena Rossini).jpg by Elexfedi (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg
+- Courthouse Square - Wilmington.jpg by Farragutful (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Courthouse_Square_-_Wilmington.jpg
+- Aurora electronic calculator DT210 02.jpg by Coyau (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_02.jpg
+- Hundred dollar bill 01.jpg by Revisorweb (Public domain) https://commons.wikimedia.org/wiki/File:Hundred_dollar_bill_01.jpg
+- Cleveland FRB Vault Door - brightened.jpg by Spamguy at English Wikipedia (CC BY 2.5) https://commons.wikimedia.org/wiki/File:Cleveland_FRB_Vault_Door_-_brightened.jpg
+- Scott County Museum of History 004.jpg by Brandonrush (CC0) https://commons.wikimedia.org/wiki/File:Scott_County_Museum_of_History_004.jpg
+- City of London skyline 2023 02.jpg by M R Karim Reza (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:City_of_London_skyline_2023_02.jpg
+- Backlit keyboard.jpg by Colin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg
+- Helloquence-61189.jpg by helloquence (CC0) https://commons.wikimedia.org/wiki/File:Helloquence-61189.jpg
+- NEW YORK STOCK EXCHANGE 20240521.jpg by 颐园居 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:NEW_YORK_STOCK_EXCHANGE_20240521.jpg
+- Another late night at the office - geograph.org.uk - 7107489.jpg by Neil Owen (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Another_late_night_at_the_office_-_geograph.org.uk_-_7107489.jpg
+- Business agreement handshake at coffee shop.jpg by rawpixel.com (CC0) https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg
+- Agreeing on a business plan at home.jpg by Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Agreeing_on_a_business_plan_at_home.jpg
+- Money-2180330 1920.jpg by kschneider2991 (CC0) https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg
+Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: Investigations, Covert Affair, Immersed, Rising Tide (faster)

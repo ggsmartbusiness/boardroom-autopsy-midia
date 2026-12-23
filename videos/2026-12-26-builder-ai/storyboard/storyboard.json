@@ -1221,16 +1221,6 @@
    "transicao": "dissolver"
   },
   {
-   "tipo": "foto",
-   "imagem": "inv",
-   "bloco": "c2",
-   "em": "Coverage of the round",
-   "quadro": "medio",
-   "camera": "sobe",
-   "transicao": "corte",
-   "cor": true
-  },
-  {
    "tipo": "anima",
    "modelo": "lista",
    "dados": {
@@ -2317,7 +2307,7 @@
     ]
    },
    "transicao": "corte",
-   "em": "So look at that",
+   "em": "look at that list",
    "bloco": "c4"
   },
   {
