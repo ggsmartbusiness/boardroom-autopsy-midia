@@ -1,0 +1,1320 @@
+1
+00:00:00,600 --> 00:00:03,563
+In March 2025, something unusual happened
+
+2
+00:00:03,603 --> 00:00:05,019
+in the United States.
+
+3
+00:00:05,431 --> 00:00:07,186
+State attorneys general, including
+
+4
+00:00:07,226 --> 00:00:09,254
+California's, went on the record with a
+
+5
+00:00:09,294 --> 00:00:11,243
+warning to ordinary people.
+
+6
+00:00:11,666 --> 00:00:13,693
+If you ever spat into a little plastic
+
+7
+00:00:13,733 --> 00:00:15,913
+tube and mailed it to a company called
+
+8
+00:00:15,953 --> 00:00:18,818
+23andMe, you might want to log in and
+
+9
+00:00:18,858 --> 00:00:20,983
+delete your genetic data, and ask the
+
+10
+00:00:21,023 --> 00:00:23,168
+company to destroy your sample.
+
+11
+00:00:23,569 --> 00:00:25,018
+The reason was simple.
+
+12
+00:00:25,125 --> 00:00:28,251
+23andMe had just filed for bankruptcy, and
+
+13
+00:00:28,291 --> 00:00:30,545
+everything it owned was about to be sold.
+
+14
+00:00:30,750 --> 00:00:33,289
+That included the DNA of roughly fifteen
+
+15
+00:00:33,329 --> 00:00:36,401
+million customers. Four years earlier, the
+
+16
+00:00:36,441 --> 00:00:38,196
+same company had gone public on Wall
+
+17
+00:00:38,236 --> 00:00:40,644
+Street and, within days, was worth about
+
+18
+00:00:40,684 --> 00:00:42,340
+six billion dollars.
+
+19
+00:00:42,534 --> 00:00:44,320
+It had been backed by Google.
+
+20
+00:00:44,405 --> 00:00:46,237
+Time magazine had called its product the
+
+21
+00:00:46,277 --> 00:00:47,922
+invention of the year.
+
+22
+00:00:48,148 --> 00:00:49,849
+Its founder was one of the most famous
+
+23
+00:00:49,889 --> 00:00:51,621
+women in Silicon Valley.
+
+24
+00:00:52,163 --> 00:00:53,864
+So how does a company that held the
+
+25
+00:00:53,904 --> 00:00:56,824
+genetic code of millions of people end up
+
+26
+00:00:56,864 --> 00:00:59,185
+being auctioned off, with regulators
+
+27
+00:00:59,225 --> 00:01:01,751
+telling its own customers to run?
+
+28
+00:01:02,413 --> 00:01:04,342
+Today, we treat the company the way it
+
+29
+00:01:04,382 --> 00:01:05,973
+treated its customers.
+
+30
+00:01:06,091 --> 00:01:09,119
+We take a sample, we run the tests, and we
+
+31
+00:01:09,159 --> 00:01:11,709
+read the report, one section at a time.
+
+32
+00:01:17,033 --> 00:01:19,745
+23andMe was founded in 2006 by three
+
+33
+00:01:19,785 --> 00:01:22,908
+people: Anne Wojcicki, Linda Avey and Paul
+
+34
+00:01:22,948 --> 00:01:25,945
+Cusenza. The name comes from biology.
+
+35
+00:01:25,985 --> 00:01:27,989
+Human cells carry twenty-three pairs of
+
+36
+00:01:28,029 --> 00:01:30,101
+chromosomes, and the company wanted to
+
+37
+00:01:30,141 --> 00:01:33,264
+read them for you. Wojcicki had worked as
+
+38
+00:01:33,304 --> 00:01:35,799
+a health care investment analyst and was
+
+39
+00:01:35,839 --> 00:01:39,090
+frustrated by how slowly medicine moved.
+
+40
+00:01:39,253 --> 00:01:40,972
+Her idea was that people should be able to
+
+41
+00:01:41,012 --> 00:01:42,970
+look at their own genes without waiting
+
+42
+00:01:43,010 --> 00:01:45,096
+for a doctor to order a test.
+
+43
+00:01:45,328 --> 00:01:47,435
+The company also had powerful friends.
+
+44
+00:01:47,475 --> 00:01:50,404
+Wojcicki was married to Sergey Brin, one
+
+45
+00:01:50,444 --> 00:01:52,015
+of the founders of Google.
+
+46
+00:01:52,191 --> 00:01:54,149
+Brin lent the startup money in its early
+
+47
+00:01:54,189 --> 00:01:57,734
+days, and in 2007 Google itself invested
+
+48
+00:01:57,774 --> 00:01:59,826
+three point nine million dollars.
+
+49
+00:02:00,332 --> 00:02:03,672
+In November 2007, 23andMe started selling
+
+50
+00:02:03,712 --> 00:02:05,510
+its first kit to the public.
+
+51
+00:02:05,550 --> 00:02:07,360
+You paid nine hundred and ninety-nine
+
+52
+00:02:07,400 --> 00:02:09,986
+dollars, spat into a tube, mailed it back,
+
+53
+00:02:10,026 --> 00:02:11,859
+and a few weeks later you could read a
+
+54
+00:02:11,899 --> 00:02:14,337
+report about your ancestry and some of
+
+55
+00:02:14,377 --> 00:02:16,360
+your genetic traits online.
+
+56
+00:02:16,775 --> 00:02:18,185
+The press loved it.
+
+57
+00:02:18,225 --> 00:02:20,412
+Newspapers wrote about spit parties in New
+
+58
+00:02:20,452 --> 00:02:22,547
+York and San Francisco, where wealthy
+
+59
+00:02:22,587 --> 00:02:24,968
+guests gave saliva samples between
+
+60
+00:02:25,008 --> 00:02:28,496
+cocktails. In 2008, Time magazine named
+
+61
+00:02:28,536 --> 00:02:31,524
+the saliva test its invention of the year.
+
+62
+00:02:31,870 --> 00:02:33,189
+To many people, it looked like the
+
+63
+00:02:33,229 --> 00:02:35,621
+beginning of a new kind of medicine, one
+
+64
+00:02:35,661 --> 00:02:37,632
+where you owned your own data.
+
+65
+00:02:37,865 --> 00:02:39,549
+There was just one problem nobody at the
+
+66
+00:02:39,589 --> 00:02:41,241
+party was talking about.
+
+67
+00:02:41,290 --> 00:02:43,386
+The most valuable part of the report was
+
+68
+00:02:43,426 --> 00:02:45,635
+the health information, and the government
+
+69
+00:02:45,675 --> 00:02:47,051
+had not approved it.
+
+70
+00:02:50,843 --> 00:02:53,894
+For several years, 23andMe told customers
+
+71
+00:02:53,934 --> 00:02:56,143
+about their risk for diseases, from
+
+72
+00:02:56,183 --> 00:02:58,694
+diabetes to breast cancer, and how they
+
+73
+00:02:58,734 --> 00:03:00,683
+might react to certain drugs.
+
+74
+00:03:01,241 --> 00:03:03,547
+The company cut its price again and again
+
+75
+00:03:03,587 --> 00:03:05,979
+to reach more people, and it advertised
+
+76
+00:03:06,019 --> 00:03:08,022
+the health reports on television.
+
+77
+00:03:08,397 --> 00:03:10,486
+Regulators had been asking questions for a
+
+78
+00:03:10,526 --> 00:03:14,301
+long time. In November 2013, the Food and
+
+79
+00:03:14,341 --> 00:03:16,626
+Drug Administration lost patience.
+
+80
+00:03:17,011 --> 00:03:19,511
+It sent 23andMe a warning letter and
+
+81
+00:03:19,551 --> 00:03:21,349
+ordered it to stop marketing its health
+
+82
+00:03:21,389 --> 00:03:24,332
+test. The agency said the company had not
+
+83
+00:03:24,372 --> 00:03:26,148
+shown that its results were accurate
+
+84
+00:03:26,188 --> 00:03:28,775
+enough for the way they were being used.
+
+85
+00:03:29,441 --> 00:03:31,077
+Think about what a wrong answer means
+
+86
+00:03:31,117 --> 00:03:33,487
+here. If a test tells you that you carry a
+
+87
+00:03:33,527 --> 00:03:35,865
+high risk for cancer, you might seek
+
+88
+00:03:35,905 --> 00:03:37,844
+surgery you do not need.
+
+89
+00:03:38,132 --> 00:03:40,059
+If it tells you that you are low risk, you
+
+90
+00:03:40,099 --> 00:03:41,626
+might skip a screening that could save
+
+91
+00:03:41,666 --> 00:03:44,382
+your life. The letter was a disaster for
+
+92
+00:03:44,422 --> 00:03:47,603
+the business. For about two years, 23andMe
+
+93
+00:03:47,643 --> 00:03:49,603
+could sell new customers little more than
+
+94
+00:03:49,643 --> 00:03:52,284
+ancestry. The company did not fight the
+
+95
+00:03:52,324 --> 00:03:55,213
+agency. It hired regulatory experts and
+
+96
+00:03:55,253 --> 00:03:57,656
+started submitting studies, one disease at
+
+97
+00:03:57,696 --> 00:04:00,855
+a time. In 2015, it got its first
+
+98
+00:04:00,895 --> 00:04:03,265
+authorization, for a test about a rare
+
+99
+00:04:03,305 --> 00:04:04,898
+inherited condition.
+
+100
+00:04:05,251 --> 00:04:08,043
+In 2017, the FDA allowed it to sell some
+
+101
+00:04:08,083 --> 00:04:10,194
+genetic health risk reports directly to
+
+102
+00:04:10,234 --> 00:04:12,583
+consumers, the first time the agency had
+
+103
+00:04:12,623 --> 00:04:15,340
+done that. It looked like a comeback.
+
+104
+00:04:15,681 --> 00:04:18,441
+In reality, the FDA had exposed a deeper
+
+105
+00:04:18,481 --> 00:04:20,797
+problem, and it had nothing to do with
+
+106
+00:04:20,837 --> 00:04:21,737
+science.
+
+107
+00:04:25,406 --> 00:04:27,556
+Here is the question every investor should
+
+108
+00:04:27,596 --> 00:04:29,569
+have asked about 23andMe.
+
+109
+00:04:30,007 --> 00:04:31,717
+How many times do you need to read your
+
+110
+00:04:31,757 --> 00:04:35,309
+DNA? The answer, for almost everyone, is
+
+111
+00:04:35,349 --> 00:04:38,527
+once. Your genes do not change.
+
+112
+00:04:39,000 --> 00:04:41,173
+A family that buys a kit for every member
+
+113
+00:04:41,213 --> 00:04:43,410
+is a good customer for one Christmas and
+
+114
+00:04:43,450 --> 00:04:45,480
+then never needs the product again.
+
+115
+00:04:45,953 --> 00:04:47,744
+That is very different from a phone, a
+
+116
+00:04:47,784 --> 00:04:50,259
+streaming service or a coffee shop, where
+
+117
+00:04:50,299 --> 00:04:52,874
+the same customer pays again every month.
+
+118
+00:04:53,497 --> 00:04:55,323
+For a few years, that problem was hidden
+
+119
+00:04:55,363 --> 00:04:58,290
+by a boom. Home DNA tests became one of
+
+120
+00:04:58,330 --> 00:05:00,897
+the hottest gifts in America, and ancestry
+
+121
+00:05:00,937 --> 00:05:03,134
+companies spent heavily on advertising to
+
+122
+00:05:03,174 --> 00:05:04,915
+win the holiday season.
+
+123
+00:05:05,179 --> 00:05:07,765
+Millions of people mailed in their saliva.
+
+124
+00:05:08,482 --> 00:05:11,049
+But a boom built on one-time purchases has
+
+125
+00:05:11,089 --> 00:05:13,112
+an end date, because sooner or later
+
+126
+00:05:13,152 --> 00:05:15,453
+everyone who was curious has already been
+
+127
+00:05:15,493 --> 00:05:18,976
+tested. When kit sales slowed, the revenue
+
+128
+00:05:19,016 --> 00:05:21,560
+slowed with them. The company tried to fix
+
+129
+00:05:21,600 --> 00:05:24,237
+this with a paid membership called 23andMe
+
+130
+00:05:24,277 --> 00:05:26,624
+Plus, which offered new reports and
+
+131
+00:05:26,664 --> 00:05:28,695
+updates for an annual fee.
+
+132
+00:05:29,110 --> 00:05:30,688
+It never became big enough.
+
+133
+00:05:31,010 --> 00:05:33,740
+By March 2025, the premium membership had
+
+134
+00:05:33,780 --> 00:05:35,733
+around five hundred and sixty thousand
+
+135
+00:05:35,773 --> 00:05:38,213
+members, a small fraction of the more than
+
+136
+00:05:38,253 --> 00:05:40,496
+fifteen million people who had sent in a
+
+137
+00:05:40,536 --> 00:05:43,637
+sample. The company had collected a huge
+
+138
+00:05:43,677 --> 00:05:46,279
+library of DNA and struggled to sell its
+
+139
+00:05:46,319 --> 00:05:47,828
+owners anything else.
+
+140
+00:05:48,150 --> 00:05:49,791
+So the leadership started to see the
+
+141
+00:05:49,831 --> 00:05:52,151
+library itself as the product.
+
+142
+00:05:55,880 --> 00:05:58,308
+From the beginning, 23andMe had asked
+
+143
+00:05:58,348 --> 00:06:00,245
+customers if they wanted to take part in
+
+144
+00:06:00,285 --> 00:06:03,187
+research. A large majority said yes.
+
+145
+00:06:03,579 --> 00:06:05,656
+Over time, that consent turned the company
+
+146
+00:06:05,696 --> 00:06:07,478
+into something more than a gadget for
+
+147
+00:06:07,518 --> 00:06:09,924
+curious people. It now held one of the
+
+148
+00:06:09,964 --> 00:06:12,433
+largest genetic research databases in the
+
+149
+00:06:12,473 --> 00:06:14,615
+world, and drug companies wanted to look
+
+150
+00:06:14,655 --> 00:06:18,903
+inside. In July 2018, GlaxoSmithKline, one
+
+151
+00:06:18,943 --> 00:06:20,862
+of the biggest pharmaceutical companies on
+
+152
+00:06:20,902 --> 00:06:23,224
+the planet, agreed to invest three hundred
+
+153
+00:06:23,264 --> 00:06:24,876
+million dollars in 23andMe.
+
+154
+00:06:24,916 --> 00:06:27,586
+The two would use data from consenting
+
+155
+00:06:27,626 --> 00:06:29,905
+customers to search for new drug targets,
+
+156
+00:06:29,945 --> 00:06:31,439
+and share the results.
+
+157
+00:06:32,063 --> 00:06:34,046
+To Wojcicki, this was the real business
+
+158
+00:06:34,086 --> 00:06:36,555
+plan. Kits would bring in the data, and
+
+159
+00:06:36,595 --> 00:06:38,409
+the data would lead to medicines worth
+
+160
+00:06:38,449 --> 00:06:42,115
+billions. 23andMe even built its own drug
+
+161
+00:06:42,155 --> 00:06:44,095
+development unit to create treatments,
+
+162
+00:06:44,135 --> 00:06:46,149
+including potential cancer drugs, with the
+
+163
+00:06:46,189 --> 00:06:47,863
+company owning the rights.
+
+164
+00:06:48,021 --> 00:06:50,088
+It was a bold bet, and also a very
+
+165
+00:06:50,128 --> 00:06:53,032
+expensive one. Developing a drug can take
+
+166
+00:06:53,072 --> 00:06:55,150
+more than a decade, and most candidates
+
+167
+00:06:55,190 --> 00:06:56,535
+fail along the way.
+
+168
+00:06:56,884 --> 00:06:58,729
+A business that earns money once per
+
+169
+00:06:58,769 --> 00:07:01,048
+customer was now funding research that
+
+170
+00:07:01,088 --> 00:07:03,164
+might not pay off for years.
+
+171
+00:07:03,640 --> 00:07:07,063
+In January 2022, GlaxoSmithKline extended
+
+172
+00:07:07,103 --> 00:07:09,117
+the deal for one more year, with an extra
+
+173
+00:07:09,157 --> 00:07:10,610
+fifty million dollars.
+
+174
+00:07:10,650 --> 00:07:12,527
+After that, the exclusive partnership
+
+175
+00:07:12,567 --> 00:07:14,920
+ended. The company needed cash to keep the
+
+176
+00:07:14,960 --> 00:07:17,864
+labs running, and in 2021 it found an
+
+177
+00:07:17,904 --> 00:07:19,353
+unusual place to get it.
+
+178
+00:07:23,068 --> 00:07:25,844
+In early 2021, Wall Street was in love
+
+179
+00:07:25,884 --> 00:07:28,670
+with a shortcut called a SPAC.
+
+180
+00:07:28,710 --> 00:07:31,240
+A special purpose acquisition company is a
+
+181
+00:07:31,280 --> 00:07:33,189
+shell that raises money on the stock
+
+182
+00:07:33,229 --> 00:07:35,351
+market first and then merges with a
+
+183
+00:07:35,391 --> 00:07:37,718
+private company, taking it public without
+
+184
+00:07:37,758 --> 00:07:40,120
+a traditional initial public offering.
+
+185
+00:07:40,670 --> 00:07:43,810
+In February 2021, 23andMe announced it
+
+186
+00:07:43,850 --> 00:07:46,058
+would merge with a SPAC backed by Richard
+
+187
+00:07:46,098 --> 00:07:47,754
+Branson's Virgin Group.
+
+188
+00:07:47,961 --> 00:07:49,795
+The deal valued the company at three and a
+
+189
+00:07:49,835 --> 00:07:51,416
+half billion dollars.
+
+190
+00:07:51,805 --> 00:07:53,928
+In June, the shares started trading on the
+
+191
+00:07:53,968 --> 00:07:56,609
+Nasdaq under the ticker M E.
+
+192
+00:07:57,019 --> 00:07:58,639
+They jumped on the first day, and soon the
+
+193
+00:07:58,679 --> 00:08:00,619
+company was worth roughly six billion
+
+194
+00:08:00,659 --> 00:08:03,810
+dollars. With that money, 23andMe went
+
+195
+00:08:03,850 --> 00:08:07,108
+shopping. In November 2021, it closed the
+
+196
+00:08:07,148 --> 00:08:09,356
+purchase of Lemonaid Health, an online
+
+197
+00:08:09,396 --> 00:08:11,444
+doctor and pharmacy service, for about
+
+198
+00:08:11,484 --> 00:08:13,681
+four hundred million dollars, most of it
+
+199
+00:08:13,721 --> 00:08:15,260
+paid in its own stock.
+
+200
+00:08:15,627 --> 00:08:17,846
+The idea was to connect DNA results to
+
+201
+00:08:17,886 --> 00:08:20,234
+actual care, so customers would have a
+
+202
+00:08:20,274 --> 00:08:21,705
+reason to come back.
+
+203
+00:08:22,041 --> 00:08:24,474
+On paper, the company now had a test, a
+
+204
+00:08:24,514 --> 00:08:27,343
+research database, a drug pipeline and a
+
+205
+00:08:27,383 --> 00:08:28,729
+telehealth service.
+
+206
+00:08:29,053 --> 00:08:31,390
+In practice, it had four businesses that
+
+207
+00:08:31,430 --> 00:08:33,767
+all needed money, and only one of them had
+
+208
+00:08:33,807 --> 00:08:35,624
+ever brought in steady revenue.
+
+209
+00:08:36,034 --> 00:08:37,932
+The company had never made an annual
+
+210
+00:08:37,972 --> 00:08:40,405
+profit. Investors were willing to wait
+
+211
+00:08:40,445 --> 00:08:42,322
+while the stock market was hot.
+
+212
+00:08:42,362 --> 00:08:44,527
+Then interest rates rose, the market for
+
+213
+00:08:44,567 --> 00:08:46,958
+unprofitable companies turned cold, and in
+
+214
+00:08:46,998 --> 00:08:49,463
+October 2023 the company learned that the
+
+215
+00:08:49,503 --> 00:08:52,151
+thing customers trusted it with most had
+
+216
+00:08:52,191 --> 00:08:53,091
+leaked.
+
+217
+00:08:56,327 --> 00:08:58,295
+The attack did not start with genius
+
+218
+00:08:58,335 --> 00:08:59,976
+hackers breaking a vault.
+
+219
+00:09:00,076 --> 00:09:01,686
+It started with passwords.
+
+220
+00:09:02,023 --> 00:09:03,990
+Many people reuse the same password on
+
+221
+00:09:04,030 --> 00:09:05,148
+different websites.
+
+222
+00:09:05,188 --> 00:09:07,268
+When one site is hacked, criminals take
+
+223
+00:09:07,308 --> 00:09:09,358
+the stolen emails and passwords and try
+
+224
+00:09:09,398 --> 00:09:10,321
+them everywhere else.
+
+225
+00:09:10,361 --> 00:09:13,200
+This is called credential stuffing, and it
+
+226
+00:09:13,240 --> 00:09:15,823
+worked on a number of 23andMe accounts.
+
+227
+00:09:16,128 --> 00:09:17,400
+That alone would have been a limited
+
+228
+00:09:17,440 --> 00:09:20,432
+incident. But 23andMe had a feature called
+
+229
+00:09:20,472 --> 00:09:23,065
+DNA Relatives, which let users see other
+
+230
+00:09:23,105 --> 00:09:25,656
+customers who shared part of their DNA,
+
+231
+00:09:25,696 --> 00:09:27,961
+along with names, family trees and
+
+232
+00:09:28,001 --> 00:09:30,481
+locations. By getting into a relatively
+
+233
+00:09:30,521 --> 00:09:32,540
+small number of accounts, the attackers
+
+234
+00:09:32,580 --> 00:09:34,702
+could see information about millions of
+
+235
+00:09:34,742 --> 00:09:38,154
+relatives. In December 2023, the company
+
+236
+00:09:38,194 --> 00:09:40,141
+confirmed that data from about six point
+
+237
+00:09:40,181 --> 00:09:42,457
+nine million people had been exposed.
+
+238
+00:09:42,783 --> 00:09:44,443
+Some of the stolen data was offered for
+
+239
+00:09:44,483 --> 00:09:47,097
+sale online, including lists that targeted
+
+240
+00:09:47,137 --> 00:09:49,126
+people by their ethnic background.
+
+241
+00:09:49,442 --> 00:09:51,870
+Customers were furious, and many were even
+
+242
+00:09:51,910 --> 00:09:54,124
+angrier when the company suggested that
+
+243
+00:09:54,164 --> 00:09:56,511
+users who recycled their passwords shared
+
+244
+00:09:56,551 --> 00:09:59,195
+the blame. Lawsuits followed.
+
+245
+00:09:59,624 --> 00:10:02,401
+In 2024, 23andMe agreed to a thirty
+
+246
+00:10:02,441 --> 00:10:04,142
+million dollar settlement of the class
+
+247
+00:10:04,182 --> 00:10:06,775
+action, without admitting wrongdoing, and
+
+248
+00:10:06,815 --> 00:10:08,261
+it made two-factor authentication
+
+249
+00:10:08,301 --> 00:10:11,395
+mandatory. The money hurt, but the damage
+
+250
+00:10:11,435 --> 00:10:12,779
+to trust was worse.
+
+251
+00:10:13,043 --> 00:10:14,724
+The company's whole pitch was that your
+
+252
+00:10:14,764 --> 00:10:16,979
+most personal data was safe with it.
+
+253
+00:10:17,182 --> 00:10:19,150
+After the breach, every new customer had a
+
+254
+00:10:19,190 --> 00:10:21,332
+fresh reason to hesitate, and the company
+
+255
+00:10:21,372 --> 00:10:23,436
+could not afford to lose any more of them.
+
+256
+00:10:27,052 --> 00:10:30,446
+By 2024, the numbers had become brutal.
+
+257
+00:10:30,703 --> 00:10:32,581
+For the fiscal year that ended in March
+
+258
+00:10:32,621 --> 00:10:36,383
+2024, 23andMe reported a net loss of six
+
+259
+00:10:36,423 --> 00:10:39,124
+hundred and sixty-seven million dollars,
+
+260
+00:10:39,164 --> 00:10:40,717
+more than double the loss of the year
+
+261
+00:10:40,757 --> 00:10:43,610
+before. The stock, which had traded above
+
+262
+00:10:43,650 --> 00:10:45,820
+ten dollars after the listing, fell below
+
+263
+00:10:45,860 --> 00:10:48,593
+one dollar. To avoid being kicked off the
+
+264
+00:10:48,633 --> 00:10:50,912
+Nasdaq, the company did a one-for-twenty
+
+265
+00:10:50,952 --> 00:10:53,642
+reverse split in October 2024.
+
+266
+00:10:54,321 --> 00:10:56,296
+Wojcicki, who held most of the voting
+
+267
+00:10:56,336 --> 00:10:58,539
+power, proposed buying the company and
+
+268
+00:10:58,579 --> 00:11:00,933
+taking it private. The independent
+
+269
+00:11:00,973 --> 00:11:03,024
+directors did not like the terms or the
+
+270
+00:11:03,064 --> 00:11:04,768
+way the process was going.
+
+271
+00:11:04,884 --> 00:11:07,574
+In September 2024, all seven of them
+
+272
+00:11:07,614 --> 00:11:09,838
+resigned at the same time, publicly saying
+
+273
+00:11:09,878 --> 00:11:11,778
+they disagreed with the chief executive
+
+274
+00:11:11,818 --> 00:11:13,782
+about the strategic direction.
+
+275
+00:11:14,147 --> 00:11:15,938
+For more than a month, Wojcicki was the
+
+276
+00:11:15,978 --> 00:11:17,563
+only member of the board.
+
+277
+00:11:18,145 --> 00:11:20,261
+In November, the company cut about forty
+
+278
+00:11:20,301 --> 00:11:22,319
+percent of its workforce and shut down the
+
+279
+00:11:22,359 --> 00:11:23,955
+drug development unit that had been
+
+280
+00:11:23,995 --> 00:11:26,208
+central to the long-term plan.
+
+281
+00:11:26,465 --> 00:11:30,694
+Then, on March 23, 2025, 23andMe filed for
+
+282
+00:11:30,734 --> 00:11:33,001
+Chapter 11 bankruptcy in Missouri, with a
+
+283
+00:11:33,041 --> 00:11:34,583
+plan to sell itself.
+
+284
+00:11:34,905 --> 00:11:37,053
+Wojcicki stepped down as chief executive,
+
+285
+00:11:37,093 --> 00:11:38,765
+saying she wanted to bid for the company
+
+286
+00:11:38,805 --> 00:11:41,408
+as an outsider. That was the moment the
+
+287
+00:11:41,448 --> 00:11:43,597
+attorneys general sent their warnings.
+
+288
+00:11:43,702 --> 00:11:45,493
+Within weeks, according to the company's
+
+289
+00:11:45,533 --> 00:11:47,909
+interim chief executive, close to two
+
+290
+00:11:47,949 --> 00:11:49,675
+million customers had asked for their
+
+291
+00:11:49,715 --> 00:11:51,616
+genetic data to be deleted.
+
+292
+00:11:55,349 --> 00:11:57,747
+The auction turned into a fight over who
+
+293
+00:11:57,787 --> 00:12:00,024
+should own one of the largest collections
+
+294
+00:12:00,064 --> 00:12:02,722
+of human DNA ever assembled.
+
+295
+00:12:02,916 --> 00:12:06,312
+In May 2025, the drug maker Regeneron won
+
+296
+00:12:06,352 --> 00:12:08,538
+the first round with a bid of two hundred
+
+297
+00:12:08,578 --> 00:12:10,621
+and fifty-six million dollars.
+
+298
+00:12:10,866 --> 00:12:13,979
+Then a nonprofit called the TTAM Research
+
+299
+00:12:14,019 --> 00:12:15,964
+Institute came back with three hundred and
+
+300
+00:12:16,004 --> 00:12:18,181
+five million. Its leader was Anne
+
+301
+00:12:18,221 --> 00:12:20,821
+Wojcicki. The court approved the sale at
+
+302
+00:12:20,861 --> 00:12:22,907
+the end of June, even as twenty-seven
+
+303
+00:12:22,947 --> 00:12:24,972
+states and the District of Columbia went
+
+304
+00:12:25,012 --> 00:12:27,038
+to court to fight the transfer of customer
+
+305
+00:12:27,078 --> 00:12:28,828
+data without consent.
+
+306
+00:12:29,314 --> 00:12:32,697
+On July 14, 2025, the deal closed.
+
+307
+00:12:32,841 --> 00:12:35,088
+23andMe now continues as part of a
+
+308
+00:12:35,128 --> 00:12:37,715
+nonprofit run by its own founder, which
+
+309
+00:12:37,788 --> 00:12:39,491
+promised to keep customers' rights to
+
+310
+00:12:39,531 --> 00:12:41,416
+delete their data and to opt out of
+
+311
+00:12:41,456 --> 00:12:45,030
+research. So here is the autopsy report.
+
+312
+00:12:45,255 --> 00:12:47,623
+Cause of death: a business model that sold
+
+313
+00:12:47,663 --> 00:12:49,819
+a once-in-a-lifetime product and tried to
+
+314
+00:12:49,859 --> 00:12:51,431
+survive on the promise of something
+
+315
+00:12:51,471 --> 00:12:53,719
+bigger. Contributing factors:
+
+316
+00:12:53,759 --> 00:12:55,593
+years without approval for the most
+
+317
+00:12:55,633 --> 00:12:58,061
+valuable reports, a drug pipeline the
+
+318
+00:12:58,101 --> 00:13:00,479
+company could not afford, a stock market
+
+319
+00:13:00,519 --> 00:13:02,998
+valuation built for a different era, and a
+
+320
+00:13:03,038 --> 00:13:05,235
+breach that broke the one thing the brand
+
+321
+00:13:05,275 --> 00:13:07,590
+could not live without, which was trust.
+
+322
+00:13:08,096 --> 00:13:09,907
+The lesson is uncomfortable.
+
+323
+00:13:10,021 --> 00:13:11,482
+When a company asks for something you
+
+324
+00:13:11,522 --> 00:13:14,233
+cannot change, like your DNA, ask what
+
+325
+00:13:14,273 --> 00:13:16,437
+happens to it if the company fails.
+
+326
+00:13:17,024 --> 00:13:19,533
+Next time on Boardroom Autopsy, the phone
+
+327
+00:13:19,573 --> 00:13:21,629
+that presidents carried, and the company
+
+328
+00:13:21,669 --> 00:13:23,470
+that laughed at the iPhone.
+
+329
+00:13:23,976 --> 00:13:27,026
+This was the end of 23andMe as we knew it.
+
+330
+00:13:27,079 --> 00:13:28,790
+BlackBerry is next.
+

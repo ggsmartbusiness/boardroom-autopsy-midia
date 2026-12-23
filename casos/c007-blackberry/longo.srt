@@ -1,0 +1,1312 @@
+1
+00:00:00,600 --> 00:00:04,404
+On January 4, 2022, a few of the most
+
+2
+00:00:04,444 --> 00:00:07,031
+famous phones ever made stopped being
+
+3
+00:00:07,071 --> 00:00:09,795
+phones. The company behind them had warned
+
+4
+00:00:09,835 --> 00:00:12,252
+that from that day on, its classic
+
+5
+00:00:12,292 --> 00:00:14,413
+BlackBerry devices could no longer be
+
+6
+00:00:14,453 --> 00:00:16,960
+trusted to make a call, send a text or
+
+7
+00:00:17,000 --> 00:00:18,920
+even reach nine one one.
+
+8
+00:00:19,184 --> 00:00:21,479
+There was no hack and no accident.
+
+9
+00:00:21,754 --> 00:00:23,329
+The servers that kept them alive were
+
+10
+00:00:23,369 --> 00:00:25,221
+simply being switched off.
+
+11
+00:00:25,758 --> 00:00:27,970
+Thirteen years earlier, the President of
+
+12
+00:00:28,010 --> 00:00:29,983
+the United States had fought his own
+
+13
+00:00:30,023 --> 00:00:32,488
+security team for the right to keep one.
+
+14
+00:00:32,969 --> 00:00:35,351
+In 2008, the company that made them was
+
+15
+00:00:35,391 --> 00:00:38,229
+worth around eighty-three billion dollars,
+
+16
+00:00:38,269 --> 00:00:40,654
+more than any other company in Canada.
+
+17
+00:00:41,237 --> 00:00:43,005
+People were so attached to the little
+
+18
+00:00:43,045 --> 00:00:45,223
+keyboard and the blinking red light that
+
+19
+00:00:45,263 --> 00:00:47,171
+they called it the CrackBerry.
+
+20
+00:00:47,697 --> 00:00:49,158
+You probably think you know what happened
+
+21
+00:00:49,198 --> 00:00:52,172
+next. Apple showed the world the iPhone,
+
+22
+00:00:52,212 --> 00:00:54,345
+BlackBerry didn't take it seriously, and
+
+23
+00:00:54,385 --> 00:00:56,824
+that was the end. But there is a problem
+
+24
+00:00:56,864 --> 00:00:59,542
+with that story. After the iPhone came
+
+25
+00:00:59,582 --> 00:01:02,352
+out, BlackBerry kept growing for four more
+
+26
+00:01:02,392 --> 00:01:05,149
+years, and its biggest year ever came in
+
+27
+00:01:05,189 --> 00:01:08,664
+2011. So the iPhone alone can't explain
+
+28
+00:01:08,704 --> 00:01:11,348
+it. Something else went wrong inside that
+
+29
+00:01:11,388 --> 00:01:13,896
+company while the money was still pouring
+
+30
+00:01:13,936 --> 00:01:16,773
+in. To find it, we are going to open the
+
+31
+00:01:16,813 --> 00:01:18,706
+inbox, and read the messages that
+
+32
+00:01:18,746 --> 00:01:20,436
+BlackBerry should have answered.
+
+33
+00:01:28,290 --> 00:01:31,229
+The first message arrived on January 9,
+
+34
+00:01:31,269 --> 00:01:35,183
+2007. Mike Lazaridis, the engineer who had
+
+35
+00:01:35,223 --> 00:01:37,555
+founded the company, was at home on his
+
+36
+00:01:37,595 --> 00:01:39,527
+treadmill when he saw the news on
+
+37
+00:01:39,567 --> 00:01:42,982
+television. Steve Jobs was on stage in San
+
+38
+00:01:43,022 --> 00:01:45,365
+Francisco, holding a phone with no
+
+39
+00:01:45,405 --> 00:01:48,388
+keyboard. According to the book Losing the
+
+40
+00:01:48,428 --> 00:01:51,150
+Signal, the thing that shocked Lazaridis
+
+41
+00:01:51,190 --> 00:01:53,955
+was the internet. The iPhone could show a
+
+42
+00:01:53,995 --> 00:01:56,479
+full web page, the same page you would see
+
+43
+00:01:56,519 --> 00:01:59,534
+on a computer. For years, phone carriers
+
+44
+00:01:59,574 --> 00:02:01,408
+had told his company that it couldn't do
+
+45
+00:02:01,448 --> 00:02:02,924
+that, because it would choke their
+
+46
+00:02:02,964 --> 00:02:06,023
+networks. Now one of the biggest carriers
+
+47
+00:02:06,063 --> 00:02:08,687
+in America was standing next to Apple and
+
+48
+00:02:08,727 --> 00:02:11,731
+allowing it. The next day, he showed the
+
+49
+00:02:11,771 --> 00:02:13,616
+presentation to his partner, Jim
+
+50
+00:02:13,656 --> 00:02:15,912
+Balsillie, who ran the business side.
+
+51
+00:02:16,332 --> 00:02:19,032
+Lazaridis told him these guys were really,
+
+52
+00:02:19,083 --> 00:02:21,794
+really good, and that this was different.
+
+53
+00:02:22,170 --> 00:02:24,492
+Balsillie's answer became famous.
+
+54
+00:02:24,748 --> 00:02:26,181
+It's okay, he said.
+
+55
+00:02:26,221 --> 00:02:29,117
+We'll be fine. A few weeks later, he told
+
+56
+00:02:29,157 --> 00:02:31,273
+a reporter that the iPhone was one more
+
+57
+00:02:31,313 --> 00:02:34,371
+entrant into an already very busy space,
+
+58
+00:02:34,421 --> 00:02:35,985
+and that calling it a sea change for
+
+59
+00:02:36,025 --> 00:02:38,129
+BlackBerry was overstating it.
+
+60
+00:02:38,700 --> 00:02:40,632
+It's easy to laugh at that today.
+
+61
+00:02:40,672 --> 00:02:43,069
+But in early 2007 it was a reasonable
+
+62
+00:02:43,109 --> 00:02:45,019
+thing to say, because the iPhone was
+
+63
+00:02:45,059 --> 00:02:47,597
+expensive, its battery drained fast, and
+
+64
+00:02:47,637 --> 00:02:49,113
+it was hard to type on.
+
+65
+00:02:49,543 --> 00:02:52,136
+To understand why two very smart men felt
+
+66
+00:02:52,176 --> 00:02:54,789
+so safe, you have to go back to a much
+
+67
+00:02:54,829 --> 00:02:57,218
+smaller office, above a bagel shop.
+
+68
+00:03:00,853 --> 00:03:03,040
+The company was called Research In Motion,
+
+69
+00:03:03,080 --> 00:03:06,910
+or RIM. Lazaridis started it in 1984 in
+
+70
+00:03:06,950 --> 00:03:09,582
+Waterloo, Ontario, with his childhood
+
+71
+00:03:09,622 --> 00:03:12,002
+friend Douglas Fregin, while he was still
+
+72
+00:03:12,042 --> 00:03:13,557
+an engineering student.
+
+73
+00:03:13,960 --> 00:03:15,644
+For years, they took whatever work they
+
+74
+00:03:15,684 --> 00:03:17,916
+could find. The project that changed
+
+75
+00:03:17,956 --> 00:03:20,405
+everything was wireless data, which at the
+
+76
+00:03:20,445 --> 00:03:23,123
+time was slow, expensive and mostly
+
+77
+00:03:23,163 --> 00:03:26,342
+ignored. In 1992, they brought in Jim
+
+78
+00:03:26,382 --> 00:03:28,626
+Balsillie, an ambitious accountant with a
+
+79
+00:03:28,666 --> 00:03:30,386
+Harvard business degree.
+
+80
+00:03:30,710 --> 00:03:32,702
+He believed in the company so much that he
+
+81
+00:03:32,742 --> 00:03:35,455
+remortgaged his house to invest in it.
+
+82
+00:03:35,870 --> 00:03:38,137
+From then on, RIM had two bosses.
+
+83
+00:03:38,177 --> 00:03:39,998
+Lazaridis built the products, and
+
+84
+00:03:40,038 --> 00:03:41,415
+Balsillie sold them.
+
+85
+00:03:41,967 --> 00:03:44,827
+In 1999, they launched a small device that
+
+86
+00:03:44,867 --> 00:03:47,065
+looked like a pager and carried a tiny
+
+87
+00:03:47,105 --> 00:03:49,647
+keyboard you typed on with your thumbs.
+
+88
+00:03:49,891 --> 00:03:52,134
+It did one thing better than anything else
+
+89
+00:03:52,174 --> 00:03:54,863
+on Earth. When someone sent you an email,
+
+90
+00:03:54,903 --> 00:03:56,541
+it simply appeared in your hand.
+
+91
+00:03:56,581 --> 00:03:58,380
+You didn't have to dial in or go looking
+
+92
+00:03:58,420 --> 00:04:02,537
+for it. Then came September 11, 2001.
+
+93
+00:04:02,792 --> 00:04:04,819
+In New York and Washington, the cell phone
+
+94
+00:04:04,859 --> 00:04:06,965
+networks were jammed with calls, and many
+
+95
+00:04:07,005 --> 00:04:09,194
+people could not get through to anyone.
+
+96
+00:04:09,506 --> 00:04:11,418
+The BlackBerry used a separate data
+
+97
+00:04:11,458 --> 00:04:14,354
+network, and its messages kept moving.
+
+98
+00:04:14,529 --> 00:04:16,773
+A staff member in Congress later said it
+
+99
+00:04:16,813 --> 00:04:18,394
+was the only way his office could
+
+100
+00:04:18,434 --> 00:04:19,960
+communicate that day.
+
+101
+00:04:20,444 --> 00:04:22,470
+After that, the BlackBerry stopped being a
+
+102
+00:04:22,510 --> 00:04:25,016
+gadget. For governments, banks and law
+
+103
+00:04:25,056 --> 00:04:27,973
+firms, it became essential equipment, and
+
+104
+00:04:28,013 --> 00:04:30,165
+that is a wonderful position for a company
+
+105
+00:04:30,205 --> 00:04:33,008
+to be in. It is also how a company starts
+
+106
+00:04:33,048 --> 00:04:35,235
+to believe it can't be replaced.
+
+107
+00:04:38,684 --> 00:04:41,263
+In 2006, the world found out just how
+
+108
+00:04:41,303 --> 00:04:43,670
+essential it was. A small company in
+
+109
+00:04:43,710 --> 00:04:46,799
+Virginia called NTP owned patents on
+
+110
+00:04:46,839 --> 00:04:49,762
+wireless email and had sued RIM, and it
+
+111
+00:04:49,802 --> 00:04:53,101
+was winning. NTP asked a federal judge to
+
+112
+00:04:53,141 --> 00:04:55,665
+shut down BlackBerry service in the United
+
+113
+00:04:55,705 --> 00:04:58,372
+States. The Department of Justice stepped
+
+114
+00:04:58,412 --> 00:05:00,358
+in, and it told the court that government
+
+115
+00:05:00,398 --> 00:05:02,377
+workers needed their BlackBerrys to do
+
+116
+00:05:02,417 --> 00:05:05,883
+their jobs. In March, RIM paid six hundred
+
+117
+00:05:05,923 --> 00:05:07,814
+and twelve and a half million dollars to
+
+118
+00:05:07,854 --> 00:05:09,480
+make the case go away.
+
+119
+00:05:09,807 --> 00:05:11,553
+That's an enormous amount of money for a
+
+120
+00:05:11,593 --> 00:05:14,161
+lawsuit, and yet the company barely slowed
+
+121
+00:05:14,201 --> 00:05:17,269
+down, because customers were lining up.
+
+122
+00:05:17,718 --> 00:05:19,988
+Think about who those customers were.
+
+123
+00:05:20,436 --> 00:05:22,926
+RIM didn't really sell phones to you.
+
+124
+00:05:22,966 --> 00:05:24,824
+It sold them to the people who managed
+
+125
+00:05:24,864 --> 00:05:27,032
+technology at your company, and to the
+
+126
+00:05:27,072 --> 00:05:29,717
+phone carriers. Those buyers wanted
+
+127
+00:05:29,757 --> 00:05:32,446
+security, long battery life and a system
+
+128
+00:05:32,486 --> 00:05:34,434
+that didn't waste network data.
+
+129
+00:05:34,583 --> 00:05:37,217
+They did not care about games, or music,
+
+130
+00:05:37,257 --> 00:05:39,016
+or a beautiful web browser.
+
+131
+00:05:39,221 --> 00:05:41,267
+RIM was extremely good at listening to
+
+132
+00:05:41,307 --> 00:05:45,517
+them. By January 2009, even Barack Obama
+
+133
+00:05:45,557 --> 00:05:47,192
+got to keep his BlackBerry in the White
+
+134
+00:05:47,232 --> 00:05:49,644
+House, with extra security and a very
+
+135
+00:05:49,684 --> 00:05:51,253
+short list of people who could write to
+
+136
+00:05:51,293 --> 00:05:54,005
+him. No advertising campaign could buy
+
+137
+00:05:54,045 --> 00:05:57,067
+that. But the same week, millions of
+
+138
+00:05:57,107 --> 00:05:59,164
+ordinary people were carrying a different
+
+139
+00:05:59,204 --> 00:06:01,261
+phone in the other pocket, one they had
+
+140
+00:06:01,301 --> 00:06:03,482
+picked and paid for themselves.
+
+141
+00:06:03,842 --> 00:06:05,466
+The person choosing the phone was
+
+142
+00:06:05,506 --> 00:06:07,974
+changing, and RIM's own results were
+
+143
+00:06:08,014 --> 00:06:08,914
+hiding it.
+
+144
+00:06:12,332 --> 00:06:14,567
+This is the part of the story most people
+
+145
+00:06:14,607 --> 00:06:16,994
+get wrong. If the iPhone had killed
+
+146
+00:06:17,034 --> 00:06:19,823
+BlackBerry in 2007, you would see it in
+
+147
+00:06:19,863 --> 00:06:21,945
+the numbers, so let's look at them.
+
+148
+00:06:22,038 --> 00:06:24,605
+At the end of 2006, just before the
+
+149
+00:06:24,645 --> 00:06:27,233
+iPhone, RIM had about seven million
+
+150
+00:06:27,273 --> 00:06:30,827
+subscribers. By September 2012, it had
+
+151
+00:06:30,867 --> 00:06:34,069
+eighty million. At the end of 2009, more
+
+152
+00:06:34,109 --> 00:06:36,486
+than four in ten smartphones in the United
+
+153
+00:06:36,526 --> 00:06:38,416
+States were BlackBerrys.
+
+154
+00:06:38,630 --> 00:06:40,584
+In the fiscal year that ended in February
+
+155
+00:06:40,624 --> 00:06:43,634
+2011, RIM shipped fifty-two million
+
+156
+00:06:43,674 --> 00:06:46,010
+phones, took in almost twenty billion
+
+157
+00:06:46,050 --> 00:06:48,467
+dollars and made three point four billion
+
+158
+00:06:48,507 --> 00:06:51,024
+in profit. It was the best year in its
+
+159
+00:06:51,064 --> 00:06:54,579
+history. Now imagine that you run this
+
+160
+00:06:54,619 --> 00:06:56,451
+company, and somebody walks into your
+
+161
+00:06:56,491 --> 00:06:58,183
+office to say that the product is in
+
+162
+00:06:58,223 --> 00:07:01,281
+danger. You would point at that chart.
+
+163
+00:07:01,868 --> 00:07:03,640
+But a chart like that can only tell you
+
+164
+00:07:03,680 --> 00:07:05,399
+what already happened.
+
+165
+00:07:05,502 --> 00:07:07,587
+RIM was growing because the whole world
+
+166
+00:07:07,627 --> 00:07:09,812
+was buying its first smartphone, and in
+
+167
+00:07:09,852 --> 00:07:11,584
+many countries a BlackBerry was the
+
+168
+00:07:11,624 --> 00:07:13,779
+affordable choice, with free messaging
+
+169
+00:07:13,819 --> 00:07:16,850
+included. In the United States, the market
+
+170
+00:07:16,890 --> 00:07:19,175
+that came first, people were already
+
+171
+00:07:19,215 --> 00:07:22,347
+leaving. In July 2010, BlackBerry had
+
+172
+00:07:22,387 --> 00:07:24,220
+almost forty percent of American
+
+173
+00:07:24,260 --> 00:07:26,978
+smartphones. One year later, it had less
+
+174
+00:07:27,018 --> 00:07:28,707
+than twenty-two percent.
+
+175
+00:07:29,103 --> 00:07:31,278
+Nearly half of its share had disappeared
+
+176
+00:07:31,318 --> 00:07:33,402
+in twelve months, while the company was
+
+177
+00:07:33,442 --> 00:07:35,997
+reporting the best year in its history.
+
+178
+00:07:36,603 --> 00:07:38,386
+And the reason goes back to a phone RIM
+
+179
+00:07:38,426 --> 00:07:41,165
+had rushed out in a panic, one that most
+
+180
+00:07:41,205 --> 00:07:42,714
+people have tried to forget.
+
+181
+00:07:46,320 --> 00:07:48,897
+When Apple signed with AT&T, its biggest
+
+182
+00:07:48,937 --> 00:07:51,030
+rival, Verizon, was left without an
+
+183
+00:07:51,070 --> 00:07:54,390
+iPhone. Verizon needed an answer quickly,
+
+184
+00:07:54,430 --> 00:07:56,459
+and it asked RIM to build one.
+
+185
+00:07:56,810 --> 00:07:59,006
+So RIM, the company of the keyboard,
+
+186
+00:07:59,046 --> 00:08:01,139
+agreed to make a phone with no keyboard at
+
+187
+00:08:01,179 --> 00:08:04,610
+all. It was called the BlackBerry Storm.
+
+188
+00:08:04,847 --> 00:08:06,930
+Its big idea was a glass screen that
+
+189
+00:08:06,970 --> 00:08:09,630
+clicked, so that the entire display moved
+
+190
+00:08:09,670 --> 00:08:11,928
+down like one giant button every time you
+
+191
+00:08:11,968 --> 00:08:14,813
+pressed it. The deadline slipped, and the
+
+192
+00:08:14,853 --> 00:08:17,709
+phone reached stores in November 2008,
+
+193
+00:08:17,749 --> 00:08:19,572
+just in time for Black Friday.
+
+194
+00:08:20,036 --> 00:08:21,748
+In the first two months, it sold about a
+
+195
+00:08:21,788 --> 00:08:24,808
+million units. Then people started to use
+
+196
+00:08:24,848 --> 00:08:27,405
+it. The software was slow and full of
+
+197
+00:08:27,445 --> 00:08:30,404
+bugs, the clicking screen was awkward, and
+
+198
+00:08:30,444 --> 00:08:31,711
+there was no Wi-Fi.
+
+199
+00:08:32,113 --> 00:08:34,134
+According to Losing the Signal, Verizon
+
+200
+00:08:34,174 --> 00:08:36,411
+told RIM that virtually every Storm it had
+
+201
+00:08:36,451 --> 00:08:39,420
+shipped in 2008 needed to be replaced, and
+
+202
+00:08:39,460 --> 00:08:41,440
+it asked the company to cover about five
+
+203
+00:08:41,480 --> 00:08:43,695
+hundred million dollars in losses.
+
+204
+00:08:44,169 --> 00:08:46,448
+RIM offered repairs and other concessions
+
+205
+00:08:46,488 --> 00:08:49,467
+instead. Years later, Balsillie said this
+
+206
+00:08:49,507 --> 00:08:51,208
+was the moment he knew RIM couldn't
+
+207
+00:08:51,248 --> 00:08:53,690
+compete in high-end hardware anymore.
+
+208
+00:08:54,165 --> 00:08:56,369
+Verizon drew its own conclusion.
+
+209
+00:08:56,432 --> 00:08:59,050
+In late 2009, it put its marketing power
+
+210
+00:08:59,090 --> 00:09:01,544
+behind a new phone called the Droid, which
+
+211
+00:09:01,584 --> 00:09:03,356
+ran software from Google.
+
+212
+00:09:03,665 --> 00:09:05,696
+RIM's most important American partner had
+
+213
+00:09:05,736 --> 00:09:08,353
+just helped turn Android into a giant.
+
+214
+00:09:08,879 --> 00:09:11,106
+And inside RIM, the two men at the top
+
+215
+00:09:11,146 --> 00:09:13,177
+were beginning to disagree about what the
+
+216
+00:09:13,217 --> 00:09:14,520
+company should become.
+
+217
+00:09:17,996 --> 00:09:19,911
+Balsillie thought the answer was already
+
+218
+00:09:19,951 --> 00:09:21,753
+sitting on every BlackBerry.
+
+219
+00:09:21,793 --> 00:09:23,750
+It was called BlackBerry Messenger, or
+
+220
+00:09:23,790 --> 00:09:27,395
+BBM, and it had launched in 2005.
+
+221
+00:09:27,628 --> 00:09:29,179
+You could write as much as you wanted for
+
+222
+00:09:29,219 --> 00:09:31,332
+free, and you could see when your message
+
+223
+00:09:31,372 --> 00:09:33,371
+had been delivered and when it had been
+
+224
+00:09:33,411 --> 00:09:35,722
+read. If that sounds familiar, it's
+
+225
+00:09:35,762 --> 00:09:37,792
+because nearly every messaging app works
+
+226
+00:09:37,832 --> 00:09:40,444
+that way now. Balsillie wanted to offer
+
+227
+00:09:40,484 --> 00:09:43,523
+BBM on every phone, including the iPhone
+
+228
+00:09:43,563 --> 00:09:46,290
+and Android, and convince carriers to use
+
+229
+00:09:46,330 --> 00:09:48,594
+it as a replacement for text messages.
+
+230
+00:09:49,024 --> 00:09:51,147
+Inside the company, the plan was known as
+
+231
+00:09:51,187 --> 00:09:55,298
+SMS 2.0. Others were afraid that if anyone
+
+232
+00:09:55,338 --> 00:09:57,409
+could have BBM, nobody would need a
+
+233
+00:09:57,449 --> 00:09:59,791
+BlackBerry. While they argued, the bad
+
+234
+00:09:59,831 --> 00:10:03,338
+news piled up. In April 2011, RIM released
+
+235
+00:10:03,378 --> 00:10:05,668
+a tablet, the PlayBook, that came without
+
+236
+00:10:05,708 --> 00:10:08,424
+its own email app. This was a tablet from
+
+237
+00:10:08,464 --> 00:10:11,061
+the company that had made email famous.
+
+238
+00:10:11,418 --> 00:10:13,427
+By December, RIM had taken a charge of
+
+239
+00:10:13,467 --> 00:10:15,289
+four hundred and eighty-five million
+
+240
+00:10:15,329 --> 00:10:17,375
+dollars on the ones it couldn't sell.
+
+241
+00:10:17,763 --> 00:10:19,949
+In October, a failed switch knocked out
+
+242
+00:10:19,989 --> 00:10:21,676
+service for days across several
+
+243
+00:10:21,716 --> 00:10:25,441
+continents. In January 2012, Lazaridis and
+
+244
+00:10:25,481 --> 00:10:27,678
+Balsillie stepped down together, and an
+
+245
+00:10:27,718 --> 00:10:30,533
+executive named Thorsten Heins took over.
+
+246
+00:10:30,880 --> 00:10:32,982
+He canceled the BBM plan, with the support
+
+247
+00:10:33,022 --> 00:10:35,827
+of Lazaridis, to focus on new phones.
+
+248
+00:10:35,893 --> 00:10:37,913
+Balsillie left the board in March, and
+
+249
+00:10:37,953 --> 00:10:39,827
+later said that this decision was the
+
+250
+00:10:39,867 --> 00:10:42,645
+reason. Two years after that, Facebook
+
+251
+00:10:42,685 --> 00:10:44,518
+agreed to buy a simple messaging app
+
+252
+00:10:44,558 --> 00:10:46,931
+called WhatsApp. The price was about
+
+253
+00:10:46,971 --> 00:10:48,741
+nineteen billion dollars.
+
+254
+00:10:52,151 --> 00:10:54,798
+Everything now depended on a new operating
+
+255
+00:10:54,838 --> 00:10:56,914
+system called BlackBerry 10.
+
+256
+00:10:56,998 --> 00:10:59,655
+It was modern and fast, and it was very
+
+257
+00:10:59,695 --> 00:11:02,125
+late. It was delayed again in the middle
+
+258
+00:11:02,165 --> 00:11:04,864
+of 2012, and when it finally launched, on
+
+259
+00:11:04,904 --> 00:11:08,243
+January 30, 2013, Americans were told to
+
+260
+00:11:08,283 --> 00:11:10,576
+wait until March to buy the phone.
+
+261
+00:11:10,846 --> 00:11:12,811
+The company even changed its name that
+
+262
+00:11:12,851 --> 00:11:14,547
+day, from Research In Motion to
+
+263
+00:11:14,587 --> 00:11:17,596
+BlackBerry. But by then, choosing a phone
+
+264
+00:11:17,636 --> 00:11:19,735
+meant choosing a world of apps, and both
+
+265
+00:11:19,775 --> 00:11:21,750
+customers and developers had already
+
+266
+00:11:21,790 --> 00:11:24,241
+picked their side. The first model, the
+
+267
+00:11:24,281 --> 00:11:27,630
+Z10, had a touchscreen and no keyboard, so
+
+268
+00:11:27,670 --> 00:11:29,718
+it didn't excite iPhone owners, and it
+
+269
+00:11:29,758 --> 00:11:31,650
+didn't comfort the loyal fans who had
+
+270
+00:11:31,690 --> 00:11:33,167
+stayed for the keys.
+
+271
+00:11:33,385 --> 00:11:35,699
+The phones sat in warehouses.
+
+272
+00:11:35,865 --> 00:11:38,667
+In September 2013, BlackBerry announced a
+
+273
+00:11:38,707 --> 00:11:40,786
+quarterly loss of nine hundred and
+
+274
+00:11:40,826 --> 00:11:43,504
+sixty-five million dollars, almost all of
+
+275
+00:11:43,544 --> 00:11:45,744
+it because of unsold Z10s.
+
+276
+00:11:46,128 --> 00:11:48,030
+It said it would cut four thousand five
+
+277
+00:11:48,070 --> 00:11:50,159
+hundred jobs, around forty percent of its
+
+278
+00:11:50,199 --> 00:11:53,239
+staff. A group led by Fairfax, one of its
+
+279
+00:11:53,279 --> 00:11:55,430
+largest shareholders, had offered to buy
+
+280
+00:11:55,470 --> 00:11:57,579
+the company for four point seven billion
+
+281
+00:11:57,619 --> 00:11:59,946
+dollars. Remember that five years before,
+
+282
+00:11:59,986 --> 00:12:02,403
+it had been worth about eighty-three.
+
+283
+00:12:02,673 --> 00:12:05,092
+In November, even that offer fell apart.
+
+284
+00:12:05,132 --> 00:12:07,500
+Heins was out, and a turnaround specialist
+
+285
+00:12:07,540 --> 00:12:09,327
+named John Chen came in.
+
+286
+00:12:09,628 --> 00:12:11,810
+In 2016, he announced that BlackBerry
+
+287
+00:12:11,850 --> 00:12:14,132
+would stop designing its own phones.
+
+288
+00:12:14,382 --> 00:12:16,274
+In the last three months of that year, out
+
+289
+00:12:16,314 --> 00:12:18,289
+of four hundred and thirty-two million
+
+290
+00:12:18,329 --> 00:12:20,749
+smartphones sold in the world, about two
+
+291
+00:12:20,789 --> 00:12:23,002
+hundred thousand ran BlackBerry's own
+
+292
+00:12:23,042 --> 00:12:25,761
+software. Rounded to one decimal place,
+
+293
+00:12:25,801 --> 00:12:27,624
+the market share was zero.
+
+294
+00:12:31,139 --> 00:12:33,852
+And yet BlackBerry is still here, and you
+
+295
+00:12:33,892 --> 00:12:35,424
+may have used one of its products this
+
+296
+00:12:35,464 --> 00:12:39,031
+morning. In 2010, near the top, RIM paid
+
+297
+00:12:39,071 --> 00:12:40,849
+about two hundred million dollars for a
+
+298
+00:12:40,889 --> 00:12:42,935
+small Canadian software company called
+
+299
+00:12:42,975 --> 00:12:46,490
+QNX. The plan was to use it in tablets and
+
+300
+00:12:46,530 --> 00:12:49,202
+phones. The tablets and phones are gone,
+
+301
+00:12:49,242 --> 00:12:51,617
+but QNX was also very good at running the
+
+302
+00:12:51,657 --> 00:12:53,836
+computers inside cars.
+
+303
+00:12:54,174 --> 00:12:56,055
+Today its software is in more than two
+
+304
+00:12:56,095 --> 00:12:58,675
+hundred and seventy-five million vehicles,
+
+305
+00:12:58,808 --> 00:13:02,014
+and in December 2026, BlackBerry reported
+
+306
+00:13:02,054 --> 00:13:03,981
+a record quarter for that business.
+
+307
+00:13:05,332 --> 00:13:07,254
+The phone company died, and a quiet
+
+308
+00:13:07,294 --> 00:13:08,744
+software company walked out of the
+
+309
+00:13:08,784 --> 00:13:11,559
+building. So here is our report.
+
+310
+00:13:11,774 --> 00:13:14,118
+Cause of death: success that arrived at
+
+311
+00:13:14,158 --> 00:13:16,234
+the same time as the threat.
+
+312
+00:13:16,675 --> 00:13:18,680
+The iPhone was the wound, but it took
+
+313
+00:13:18,720 --> 00:13:20,981
+years to kill, and in those years
+
+314
+00:13:21,021 --> 00:13:23,262
+BlackBerry had the money, the customers
+
+315
+00:13:23,302 --> 00:13:25,573
+and even the right idea for messaging.
+
+316
+00:13:25,747 --> 00:13:27,906
+It lost because its best customers wanted
+
+317
+00:13:27,946 --> 00:13:30,824
+the old product to stay the same, and
+
+318
+00:13:30,864 --> 00:13:32,673
+because its record sales made every
+
+319
+00:13:32,713 --> 00:13:34,399
+warning look wrong.
+
+320
+00:13:34,861 --> 00:13:36,413
+That is worth remembering the next time a
+
+321
+00:13:36,453 --> 00:13:38,571
+business tells you it can't be in trouble,
+
+322
+00:13:38,611 --> 00:13:40,732
+because it has never sold more.
+
+323
+00:13:42,279 --> 00:13:44,807
+Next time on Boardroom Autopsy, a startup
+
+324
+00:13:44,847 --> 00:13:46,718
+promised that artificial intelligence
+
+325
+00:13:46,758 --> 00:13:48,897
+could build an app for anyone, even if
+
+326
+00:13:48,937 --> 00:13:51,085
+they had never written a line of code.
+
+327
+00:13:51,464 --> 00:13:54,229
+Microsoft backed it, and in 2025 it
+
+328
+00:13:54,269 --> 00:13:57,671
+collapsed. Builder dot A I is next.
+

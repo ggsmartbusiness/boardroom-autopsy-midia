@@ -1,0 +1,99 @@
+{
+ "titulo": "<título>",
+ "quadro": "The Fatal Decision",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "<a decisão>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "<foto forte>",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "gancho": "<*palavra* do gancho>"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<sede>",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  },
+  {
+   "em": "<o auge>",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "rotulo": "<rótulo>"
+   },
+   "transicao": "zoom",
+   "fundo": "<foto>"
+  },
+  {
+   "em": "<quem decidiu>",
+   "tipo": "foto",
+   "imagem": "<pessoa>",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "deslizar"
+  },
+  {
+   "em": "<a decisão>",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "<a decisão em *poucas* palavras>"
+   },
+   "transicao": "flash"
+  },
+  {
+   "em": "<consequência>",
+   "tipo": "foto",
+   "imagem": "<produto>",
+   "quadro": "detalhe",
+   "camera": "direita",
+   "transicao": "corte"
+  },
+  {
+   "em": "<a queda>",
+   "tipo": "anima",
+   "modelo": "linha",
+   "dados": {
+    "titulo": "<título>",
+    "pontos": [
+     [
+      2000,
+      10
+     ],
+     [
+      2010,
+      2
+     ]
+    ],
+    "fonte": "Source: <fonte>"
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "<fim>",
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "<BANKRUPT>"
+   },
+   "transicao": "corte",
+   "fundo": "<foto>"
+  }
+ ]
+}

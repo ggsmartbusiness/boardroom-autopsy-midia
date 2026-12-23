@@ -1,0 +1,73 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.62,C,,0,0,0,,Red Lobster filed for
+Dialogue: 0,0:00:01.66,0:00:02.86,C,,0,0,0,,bankruptcy in May
+Dialogue: 0,0:00:02.90,0:00:04.94,C,,0,0,0,,2024. So who killed
+Dialogue: 0,0:00:04.98,0:00:06.11,C,,0,0,0,,it? Let's line up the
+Dialogue: 0,0:00:06.15,0:00:07.20,C,,0,0,0,,suspects.
+Dialogue: 0,0:00:07.41,0:00:08.69,C,,0,0,0,,Suspect number one is
+Dialogue: 0,0:00:08.73,0:00:10.21,C,,0,0,0,,Endless Shrimp.
+Dialogue: 0,0:00:10.36,0:00:11.66,C,,0,0,0,,In 2023, the chain
+Dialogue: 0,0:00:11.70,0:00:12.04,C,,0,0,0,,made its
+Dialogue: 0,0:00:12.08,0:00:12.75,C,,0,0,0,,twenty-dollar,
+Dialogue: 0,0:00:12.79,0:00:13.87,C,,0,0,0,,all-you-can-eat shrimp
+Dialogue: 0,0:00:13.91,0:00:15.01,C,,0,0,0,,deal permanent.
+Dialogue: 0,0:00:15.05,0:00:16.27,C,,0,0,0,,Customers loved it,
+Dialogue: 0,0:00:16.31,0:00:17.28,C,,0,0,0,,and the deal lost more
+Dialogue: 0,0:00:17.32,0:00:18.30,C,,0,0,0,,than eleven million
+Dialogue: 0,0:00:18.34,0:00:19.32,C,,0,0,0,,dollars in a single
+Dialogue: 0,0:00:19.36,0:00:20.21,C,,0,0,0,,quarter.
+Dialogue: 0,0:00:20.25,0:00:20.93,C,,0,0,0,,Guilty?
+Dialogue: 0,0:00:20.97,0:00:22.23,C,,0,0,0,,It hurt, but eleven
+Dialogue: 0,0:00:22.27,0:00:23.58,C,,0,0,0,,million dollars is not
+Dialogue: 0,0:00:23.62,0:00:24.66,C,,0,0,0,,enough to sink a chain
+Dialogue: 0,0:00:24.70,0:00:25.78,C,,0,0,0,,with more than five
+Dialogue: 0,0:00:25.82,0:00:27.08,C,,0,0,0,,hundred restaurants.
+Dialogue: 0,0:00:27.40,0:00:28.50,C,,0,0,0,,Suspect number two is
+Dialogue: 0,0:00:28.54,0:00:29.50,C,,0,0,0,,the owner.
+Dialogue: 0,0:00:29.54,0:00:30.80,C,,0,0,0,,Thai Union, a giant
+Dialogue: 0,0:00:30.84,0:00:31.62,C,,0,0,0,,seafood company,
+Dialogue: 0,0:00:31.66,0:00:32.93,C,,0,0,0,,controlled Red Lobster
+Dialogue: 0,0:00:32.97,0:00:34.02,C,,0,0,0,,and also sold it
+Dialogue: 0,0:00:34.06,0:00:34.90,C,,0,0,0,,shrimp.
+Dialogue: 0,0:00:34.94,0:00:35.52,C,,0,0,0,,The chain's own
+Dialogue: 0,0:00:35.56,0:00:36.69,C,,0,0,0,,bankruptcy filing said
+Dialogue: 0,0:00:36.73,0:00:37.71,C,,0,0,0,,Thai Union had an
+Dialogue: 0,0:00:37.75,0:00:39.18,C,,0,0,0,,outsized influence on
+Dialogue: 0,0:00:39.22,0:00:40.86,C,,0,0,0,,its shrimp buying.
+Dialogue: 0,0:00:40.96,0:00:42.15,C,,0,0,0,,Suspicious, but those
+Dialogue: 0,0:00:42.19,0:00:43.17,C,,0,0,0,,are claims from one
+Dialogue: 0,0:00:43.21,0:00:44.06,C,,0,0,0,,side in a court
+Dialogue: 0,0:00:44.10,0:00:45.11,C,,0,0,0,,filing.
+Dialogue: 0,0:00:45.15,0:00:46.18,C,,0,0,0,,Suspect number three
+Dialogue: 0,0:00:46.22,0:00:47.83,C,,0,0,0,,is the leases.
+Dialogue: 0,0:00:47.98,0:00:49.41,C,,0,0,0,,In 2014, a private
+Dialogue: 0,0:00:49.45,0:00:50.62,C,,0,0,0,,equity firm bought Red
+Dialogue: 0,0:00:50.66,0:00:51.94,C,,0,0,0,,Lobster, and about
+Dialogue: 0,0:00:51.98,0:00:53.01,C,,0,0,0,,five hundred of its
+Dialogue: 0,0:00:53.05,0:00:53.87,C,,0,0,0,,buildings were sold
+Dialogue: 0,0:00:53.91,0:00:54.96,C,,0,0,0,,for one point five
+Dialogue: 0,0:00:55.00,0:00:56.66,C,,0,0,0,,billion dollars and
+Dialogue: 0,0:00:56.70,0:00:57.43,C,,0,0,0,,rented back on
+Dialogue: 0,0:00:57.47,0:00:58.26,C,,0,0,0,,twenty-five year
+Dialogue: 0,0:00:58.30,0:00:59.52,C,,0,0,0,,leases, with the rent
+Dialogue: 0,0:00:59.56,0:01:00.76,C,,0,0,0,,rising two percent
+Dialogue: 0,0:01:00.80,0:01:01.85,C,,0,0,0,,every year.
+Dialogue: 0,0:01:01.97,0:01:03.60,C,,0,0,0,,By 2024, rent was
+Dialogue: 0,0:01:03.64,0:01:04.69,C,,0,0,0,,reportedly costing
+Dialogue: 0,0:01:04.73,0:01:05.84,C,,0,0,0,,more than one hundred
+Dialogue: 0,0:01:05.88,0:01:06.89,C,,0,0,0,,and ninety million
+Dialogue: 0,0:01:06.93,0:01:08.10,C,,0,0,0,,dollars a year.
+Dialogue: 0,0:01:08.33,0:01:09.21,C,,0,0,0,,The verdict?
+Dialogue: 0,0:01:09.25,0:01:10.09,C,,0,0,0,,The shrimp was the
+Dialogue: 0,0:01:10.13,0:01:11.68,C,,0,0,0,,witness everyone saw.
+Dialogue: 0,0:01:11.72,0:01:12.74,C,,0,0,0,,The leases were the
+Dialogue: 0,0:01:12.78,0:01:14.04,C,,0,0,0,,slow poison.
+Dialogue: 0,0:01:14.09,0:01:15.15,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:15.19,0:01:16.24,C,,0,0,0,,the channel.

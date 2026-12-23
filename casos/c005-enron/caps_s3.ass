@@ -1,0 +1,73 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:02.41,C,,0,0,0,,Myth: Enron was a fake
+Dialogue: 0,0:00:02.45,0:00:03.39,C,,0,0,0,,company that never
+Dialogue: 0,0:00:03.43,0:00:04.84,C,,0,0,0,,really did anything.
+Dialogue: 0,0:00:05.14,0:00:07.00,C,,0,0,0,,Fact: Enron was very
+Dialogue: 0,0:00:07.04,0:00:08.07,C,,0,0,0,,real. It owned
+Dialogue: 0,0:00:08.11,0:00:09.38,C,,0,0,0,,thousands of miles of
+Dialogue: 0,0:00:09.42,0:00:10.93,C,,0,0,0,,natural gas pipelines.
+Dialogue: 0,0:00:10.97,0:00:11.57,C,,0,0,0,,It ran one of the
+Dialogue: 0,0:00:11.61,0:00:12.88,C,,0,0,0,,biggest energy trading
+Dialogue: 0,0:00:12.92,0:00:13.68,C,,0,0,0,,operations in the
+Dialogue: 0,0:00:13.72,0:00:15.80,C,,0,0,0,,world. In 2000, it
+Dialogue: 0,0:00:15.84,0:00:16.67,C,,0,0,0,,reported about one
+Dialogue: 0,0:00:16.71,0:00:17.71,C,,0,0,0,,hundred billion
+Dialogue: 0,0:00:17.75,0:00:18.88,C,,0,0,0,,dollars in revenue,
+Dialogue: 0,0:00:18.92,0:00:19.80,C,,0,0,0,,and around twenty
+Dialogue: 0,0:00:19.84,0:00:21.02,C,,0,0,0,,thousand people worked
+Dialogue: 0,0:00:21.06,0:00:22.46,C,,0,0,0,,there. So what was
+Dialogue: 0,0:00:22.50,0:00:24.55,C,,0,0,0,,fake? The numbers.
+Dialogue: 0,0:00:24.79,0:00:25.52,C,,0,0,0,,Enron used an
+Dialogue: 0,0:00:25.56,0:00:26.50,C,,0,0,0,,accounting method that
+Dialogue: 0,0:00:26.54,0:00:27.17,C,,0,0,0,,let it book the
+Dialogue: 0,0:00:27.21,0:00:28.39,C,,0,0,0,,expected profit of a
+Dialogue: 0,0:00:28.43,0:00:29.62,C,,0,0,0,,long contract on the
+Dialogue: 0,0:00:29.66,0:00:31.15,C,,0,0,0,,very first day.
+Dialogue: 0,0:00:31.22,0:00:32.52,C,,0,0,0,,Then it moved debt
+Dialogue: 0,0:00:32.56,0:00:33.15,C,,0,0,0,,into side
+Dialogue: 0,0:00:33.19,0:00:34.30,C,,0,0,0,,partnerships, some of
+Dialogue: 0,0:00:34.34,0:00:35.14,C,,0,0,0,,them named after Star
+Dialogue: 0,0:00:35.18,0:00:36.43,C,,0,0,0,,Wars characters, so
+Dialogue: 0,0:00:36.47,0:00:37.39,C,,0,0,0,,investors could not
+Dialogue: 0,0:00:37.43,0:00:38.68,C,,0,0,0,,see how much it really
+Dialogue: 0,0:00:38.72,0:00:40.21,C,,0,0,0,,owed. One of them was
+Dialogue: 0,0:00:40.25,0:00:41.63,C,,0,0,0,,called Chewco, after
+Dialogue: 0,0:00:41.67,0:00:42.72,C,,0,0,0,,Chewbacca.
+Dialogue: 0,0:00:43.32,0:00:44.06,C,,0,0,0,,Here is the part that
+Dialogue: 0,0:00:44.10,0:00:45.44,C,,0,0,0,,surprises people.
+Dialogue: 0,0:00:45.75,0:00:46.83,C,,0,0,0,,Much of this started
+Dialogue: 0,0:00:46.87,0:00:47.96,C,,0,0,0,,out legal.
+Dialogue: 0,0:00:48.21,0:00:48.98,C,,0,0,0,,The accounting method
+Dialogue: 0,0:00:49.02,0:00:49.76,C,,0,0,0,,was accepted by
+Dialogue: 0,0:00:49.80,0:00:51.81,C,,0,0,0,,regulators in 1992,
+Dialogue: 0,0:00:51.85,0:00:52.41,C,,0,0,0,,and those side
+Dialogue: 0,0:00:52.45,0:00:53.15,C,,0,0,0,,partnerships were
+Dialogue: 0,0:00:53.19,0:00:53.86,C,,0,0,0,,allowed under the
+Dialogue: 0,0:00:53.90,0:00:55.14,C,,0,0,0,,rules of the time.
+Dialogue: 0,0:00:55.69,0:00:56.74,C,,0,0,0,,The crime was in how
+Dialogue: 0,0:00:56.78,0:00:58.17,C,,0,0,0,,Enron used them,
+Dialogue: 0,0:00:58.21,0:00:59.83,C,,0,0,0,,hiding losses and debt
+Dialogue: 0,0:00:59.87,0:01:00.52,C,,0,0,0,,and misleading
+Dialogue: 0,0:01:00.56,0:01:01.35,C,,0,0,0,,investors about what
+Dialogue: 0,0:01:01.39,0:01:02.79,C,,0,0,0,,the company was worth.
+Dialogue: 0,0:01:03.30,0:01:04.86,C,,0,0,0,,In November 2001,
+Dialogue: 0,0:01:04.90,0:01:06.08,C,,0,0,0,,Enron admitted it had
+Dialogue: 0,0:01:06.12,0:01:07.30,C,,0,0,0,,overstated its profits
+Dialogue: 0,0:01:07.34,0:01:08.42,C,,0,0,0,,by about five hundred
+Dialogue: 0,0:01:08.46,0:01:09.92,C,,0,0,0,,and eighty-six million
+Dialogue: 0,0:01:09.96,0:01:11.01,C,,0,0,0,,dollars.
+Dialogue: 0,0:01:11.13,0:01:11.65,C,,0,0,0,,Less than a month
+Dialogue: 0,0:01:11.69,0:01:12.61,C,,0,0,0,,later, it was
+Dialogue: 0,0:01:12.65,0:01:13.70,C,,0,0,0,,bankrupt.
+Dialogue: 0,0:01:14.06,0:01:15.38,C,,0,0,0,,A real company, with
+Dialogue: 0,0:01:15.42,0:01:17.08,C,,0,0,0,,real pipes, can still
+Dialogue: 0,0:01:17.12,0:01:18.83,C,,0,0,0,,die from fake numbers.
+Dialogue: 0,0:01:19.33,0:01:20.08,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:20.12,0:01:21.17,C,,0,0,0,,the channel.

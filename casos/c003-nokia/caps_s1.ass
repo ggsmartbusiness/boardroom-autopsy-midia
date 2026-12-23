@@ -1,0 +1,65 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.66,C,,0,0,0,,Nokia's fatal decision
+Dialogue: 0,0:00:01.70,0:00:03.62,C,,0,0,0,,was not made in 2011.
+Dialogue: 0,0:00:03.66,0:00:04.75,C,,0,0,0,,It was made around
+Dialogue: 0,0:00:04.79,0:00:06.80,C,,0,0,0,,2004, years before
+Dialogue: 0,0:00:06.84,0:00:07.82,C,,0,0,0,,anyone had seen an
+Dialogue: 0,0:00:07.86,0:00:08.91,C,,0,0,0,,iPhone.
+Dialogue: 0,0:00:09.18,0:00:09.96,C,,0,0,0,,According to former
+Dialogue: 0,0:00:10.00,0:00:11.50,C,,0,0,0,,employees, Nokia had a
+Dialogue: 0,0:00:11.54,0:00:12.62,C,,0,0,0,,working touchscreen
+Dialogue: 0,0:00:12.66,0:00:13.64,C,,0,0,0,,phone that could go on
+Dialogue: 0,0:00:13.68,0:00:14.73,C,,0,0,0,,the internet.
+Dialogue: 0,0:00:14.90,0:00:15.85,C,,0,0,0,,A big display.
+Dialogue: 0,0:00:15.89,0:00:17.07,C,,0,0,0,,Almost no buttons.
+Dialogue: 0,0:00:17.11,0:00:18.33,C,,0,0,0,,One former manager
+Dialogue: 0,0:00:18.37,0:00:19.56,C,,0,0,0,,said Nokia even showed
+Dialogue: 0,0:00:19.60,0:00:20.12,C,,0,0,0,,it to business
+Dialogue: 0,0:00:20.16,0:00:21.13,C,,0,0,0,,customers.
+Dialogue: 0,0:00:21.17,0:00:22.10,C,,0,0,0,,And then the company
+Dialogue: 0,0:00:22.14,0:00:23.19,C,,0,0,0,,put it away.
+Dialogue: 0,0:00:23.36,0:00:24.13,C,,0,0,0,,It was expensive to
+Dialogue: 0,0:00:24.17,0:00:25.51,C,,0,0,0,,produce, and expensive
+Dialogue: 0,0:00:25.55,0:00:26.75,C,,0,0,0,,meant risky.
+Dialogue: 0,0:00:26.92,0:00:27.70,C,,0,0,0,,Nokia was selling
+Dialogue: 0,0:00:27.74,0:00:28.77,C,,0,0,0,,hundreds of millions
+Dialogue: 0,0:00:28.81,0:00:29.35,C,,0,0,0,,of phones with
+Dialogue: 0,0:00:29.39,0:00:29.99,C,,0,0,0,,keypads.
+Dialogue: 0,0:00:30.03,0:00:31.23,C,,0,0,0,,Why gamble?
+Dialogue: 0,0:00:31.87,0:00:33.97,C,,0,0,0,,On January 9, 2007,
+Dialogue: 0,0:00:34.01,0:00:34.88,C,,0,0,0,,Steve Jobs pulled
+Dialogue: 0,0:00:34.92,0:00:36.34,C,,0,0,0,,almost the same idea
+Dialogue: 0,0:00:36.38,0:00:37.29,C,,0,0,0,,out of his pocket on a
+Dialogue: 0,0:00:37.33,0:00:37.96,C,,0,0,0,,stage in San
+Dialogue: 0,0:00:38.00,0:00:39.05,C,,0,0,0,,Francisco.
+Dialogue: 0,0:00:39.38,0:00:40.99,C,,0,0,0,,Nokia still felt safe.
+Dialogue: 0,0:00:41.03,0:00:42.67,C,,0,0,0,,At the end of 2007, it
+Dialogue: 0,0:00:42.71,0:00:43.94,C,,0,0,0,,sold about half of all
+Dialogue: 0,0:00:43.98,0:00:44.78,C,,0,0,0,,the smartphones in the
+Dialogue: 0,0:00:44.82,0:00:46.59,C,,0,0,0,,world. But inside,
+Dialogue: 0,0:00:46.63,0:00:47.78,C,,0,0,0,,managers were afraid
+Dialogue: 0,0:00:47.82,0:00:49.15,C,,0,0,0,,to deliver bad news,
+Dialogue: 0,0:00:49.19,0:00:49.51,C,,0,0,0,,and the new
+Dialogue: 0,0:00:49.55,0:00:50.57,C,,0,0,0,,touchscreen software
+Dialogue: 0,0:00:50.61,0:00:51.77,C,,0,0,0,,kept slipping.
+Dialogue: 0,0:00:52.03,0:00:53.98,C,,0,0,0,,In April 2012, Samsung
+Dialogue: 0,0:00:54.02,0:00:55.05,C,,0,0,0,,passed Nokia as the
+Dialogue: 0,0:00:55.09,0:00:56.18,C,,0,0,0,,biggest phone maker on
+Dialogue: 0,0:00:56.22,0:00:58.46,C,,0,0,0,,Earth. In 2013, Nokia
+Dialogue: 0,0:00:58.50,0:00:59.16,C,,0,0,0,,sold its phone
+Dialogue: 0,0:00:59.20,0:01:00.81,C,,0,0,0,,business to Microsoft.
+Dialogue: 0,0:01:01.36,0:01:02.67,C,,0,0,0,,Nokia did not miss the
+Dialogue: 0,0:01:02.71,0:01:03.58,C,,0,0,0,,future.
+Dialogue: 0,0:01:03.62,0:01:05.01,C,,0,0,0,,It built the future,
+Dialogue: 0,0:01:05.05,0:01:05.95,C,,0,0,0,,decided it was too
+Dialogue: 0,0:01:05.99,0:01:07.31,C,,0,0,0,,risky, and watched
+Dialogue: 0,0:01:07.35,0:01:08.70,C,,0,0,0,,someone else sell it.
+Dialogue: 0,0:01:09.19,0:01:10.50,C,,0,0,0,,Full case on Boardroom
+Dialogue: 0,0:01:10.54,0:01:11.59,C,,0,0,0,,Autopsy.

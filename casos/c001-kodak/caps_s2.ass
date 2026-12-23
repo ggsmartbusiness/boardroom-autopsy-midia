@@ -1,0 +1,70 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.35,C,,0,0,0,,Kodak's entire
+Dialogue: 0,0:00:01.39,0:00:02.95,C,,0,0,0,,collapse, told only in
+Dialogue: 0,0:00:02.99,0:00:04.04,C,,0,0,0,,numbers.
+Dialogue: 0,0:00:04.42,0:00:05.28,C,,0,0,0,,One dollar.
+Dialogue: 0,0:00:05.32,0:00:06.13,C,,0,0,0,,The price of the Kodak
+Dialogue: 0,0:00:06.17,0:00:06.89,C,,0,0,0,,Brownie camera in
+Dialogue: 0,0:00:06.93,0:00:08.62,C,,0,0,0,,1900. Kodak didn't
+Dialogue: 0,0:00:08.66,0:00:09.68,C,,0,0,0,,care about the camera.
+Dialogue: 0,0:00:09.72,0:00:10.24,C,,0,0,0,,It cared about the
+Dialogue: 0,0:00:10.28,0:00:11.37,C,,0,0,0,,film you'd buy forever
+Dialogue: 0,0:00:11.41,0:00:14.37,C,,0,0,0,,after. Ninety percent.
+Dialogue: 0,0:00:14.51,0:00:15.39,C,,0,0,0,,Kodak's share of all
+Dialogue: 0,0:00:15.43,0:00:16.06,C,,0,0,0,,film sold in the
+Dialogue: 0,0:00:16.10,0:00:16.94,C,,0,0,0,,United States by the
+Dialogue: 0,0:00:16.98,0:00:17.58,C,,0,0,0,,mid-1970s.
+Dialogue: 0,0:00:17.62,0:00:20.52,C,,0,0,0,,Twenty-three seconds.
+Dialogue: 0,0:00:20.87,0:00:21.83,C,,0,0,0,,The time Kodak's first
+Dialogue: 0,0:00:21.87,0:00:22.85,C,,0,0,0,,digital camera, built
+Dialogue: 0,0:00:22.89,0:00:24.38,C,,0,0,0,,in 1975, needed to
+Dialogue: 0,0:00:24.42,0:00:25.96,C,,0,0,0,,save one photo.
+Dialogue: 0,0:00:26.54,0:00:28.40,C,,0,0,0,,Ten. The years Kodak's
+Dialogue: 0,0:00:28.44,0:00:29.97,C,,0,0,0,,own 1981 report said
+Dialogue: 0,0:00:30.01,0:00:30.67,C,,0,0,0,,it had to prepare
+Dialogue: 0,0:00:30.71,0:00:31.65,C,,0,0,0,,before digital took
+Dialogue: 0,0:00:31.69,0:00:33.66,C,,0,0,0,,over. Nine hundred and
+Dialogue: 0,0:00:33.70,0:00:34.65,C,,0,0,0,,twenty-five million
+Dialogue: 0,0:00:34.69,0:00:35.74,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:35.97,0:00:36.62,C,,0,0,0,,What Kodak paid
+Dialogue: 0,0:00:36.66,0:00:38.23,C,,0,0,0,,Polaroid in 1991 after
+Dialogue: 0,0:00:38.27,0:00:39.40,C,,0,0,0,,losing a patent war
+Dialogue: 0,0:00:39.44,0:00:40.86,C,,0,0,0,,over instant cameras.
+Dialogue: 0,0:00:41.33,0:00:41.91,C,,0,0,0,,One hundred and
+Dialogue: 0,0:00:41.95,0:00:43.32,C,,0,0,0,,forty-five thousand.
+Dialogue: 0,0:00:43.64,0:00:44.67,C,,0,0,0,,Kodak employees at the
+Dialogue: 0,0:00:44.71,0:00:45.41,C,,0,0,0,,peak in the late
+Dialogue: 0,0:00:45.45,0:00:47.87,C,,0,0,0,,1980s. Thirty billion
+Dialogue: 0,0:00:47.91,0:00:48.96,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:49.10,0:00:49.91,C,,0,0,0,,Roughly what the stock
+Dialogue: 0,0:00:49.95,0:00:50.88,C,,0,0,0,,market said Kodak was
+Dialogue: 0,0:00:50.92,0:00:51.53,C,,0,0,0,,worth in the late
+Dialogue: 0,0:00:51.57,0:00:53.67,C,,0,0,0,,1990s. Then the line
+Dialogue: 0,0:00:53.71,0:00:54.76,C,,0,0,0,,turns red.
+Dialogue: 0,0:00:55.13,0:00:57.18,C,,0,0,0,,January 19, 2012.
+Dialogue: 0,0:00:57.25,0:00:58.06,C,,0,0,0,,Kodak files for
+Dialogue: 0,0:00:58.10,0:00:59.15,C,,0,0,0,,bankruptcy.
+Dialogue: 0,0:00:59.47,0:01:00.01,C,,0,0,0,,Five hundred and
+Dialogue: 0,0:01:00.05,0:01:01.46,C,,0,0,0,,twenty-five million.
+Dialogue: 0,0:01:01.80,0:01:02.52,C,,0,0,0,,What it got for over a
+Dialogue: 0,0:01:02.56,0:01:03.20,C,,0,0,0,,thousand of its
+Dialogue: 0,0:01:03.24,0:01:04.02,C,,0,0,0,,digital imaging
+Dialogue: 0,0:01:04.06,0:01:05.11,C,,0,0,0,,patents.
+Dialogue: 0,0:01:05.45,0:01:06.51,C,,0,0,0,,And thirteen.
+Dialogue: 0,0:01:06.92,0:01:07.27,C,,0,0,0,,The number of
+Dialogue: 0,0:01:07.31,0:01:08.39,C,,0,0,0,,employees at Instagram
+Dialogue: 0,0:01:08.43,0:01:09.30,C,,0,0,0,,when it sold for one
+Dialogue: 0,0:01:09.34,0:01:10.46,C,,0,0,0,,billion dollars, three
+Dialogue: 0,0:01:10.50,0:01:11.36,C,,0,0,0,,months after Kodak
+Dialogue: 0,0:01:11.40,0:01:12.60,C,,0,0,0,,went bankrupt.
+Dialogue: 0,0:01:12.77,0:01:13.59,C,,0,0,0,,Every number tells the
+Dialogue: 0,0:01:13.63,0:01:14.68,C,,0,0,0,,same story.
+Dialogue: 0,0:01:14.82,0:01:15.73,C,,0,0,0,,Full case on Boardroom
+Dialogue: 0,0:01:15.77,0:01:16.82,C,,0,0,0,,Autopsy.

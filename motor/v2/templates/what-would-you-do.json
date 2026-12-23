@@ -1,0 +1,72 @@
+{
+ "titulo": "<título>",
+ "quadro": "What Would You Do?",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "<o que aconteceu>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "<a *pergunta*?>"
+   },
+   "transicao": "corte",
+   "fundo": "<foto>",
+   "nitido": true
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "zoom",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  },
+  {
+   "em": "<opções>",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Option 1",
+     "valor": "<x>",
+     "nota": "<nota>"
+    },
+    "b": {
+     "rotulo": "Option 2",
+     "valor": "<y>",
+     "nota": "<nota>",
+     "em": "<opção 2>"
+    }
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte"
+  },
+  {
+   "em": "<o que aconteceu>",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "What happened",
+    "titulo": "<resposta>"
+   },
+   "transicao": "flash"
+  }
+ ]
+}

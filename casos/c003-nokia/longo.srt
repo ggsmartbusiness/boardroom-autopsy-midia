@@ -1,0 +1,1276 @@
+1
+00:00:00,600 --> 00:00:03,487
+Picture the last three months of 2007.
+
+2
+00:00:03,709 --> 00:00:05,613
+If you walked into a phone store anywhere
+
+3
+00:00:05,653 --> 00:00:07,513
+on Earth and bought a smartphone, there
+
+4
+00:00:07,553 --> 00:00:09,458
+was roughly a fifty-fifty chance it was
+
+5
+00:00:09,498 --> 00:00:11,155
+made by one company.
+
+6
+00:00:11,288 --> 00:00:13,275
+Not Apple. Not Samsung.
+
+7
+00:00:13,496 --> 00:00:15,906
+A company from Finland that started out,
+
+8
+00:00:15,946 --> 00:00:18,267
+more than a century earlier, as a paper
+
+9
+00:00:18,307 --> 00:00:22,540
+mill. Nokia. At its peak, this one company
+
+10
+00:00:22,580 --> 00:00:24,529
+made up about four percent of Finland's
+
+11
+00:00:24,569 --> 00:00:27,472
+entire economy, and around seventy percent
+
+12
+00:00:27,512 --> 00:00:29,175
+of the value of the Helsinki stock
+
+13
+00:00:29,215 --> 00:00:32,778
+exchange. In September 2013, Nokia sold
+
+14
+00:00:32,818 --> 00:00:35,140
+its phone business to Microsoft for about
+
+15
+00:00:35,180 --> 00:00:36,782
+seven billion dollars.
+
+16
+00:00:37,047 --> 00:00:39,226
+Two years later, Microsoft wrote almost
+
+17
+00:00:39,266 --> 00:00:42,077
+all of it off. Six years.
+
+18
+00:00:42,199 --> 00:00:44,455
+From owning the market to selling what was
+
+19
+00:00:44,495 --> 00:00:47,459
+left. And here is the strange part:
+
+20
+00:00:47,549 --> 00:00:50,057
+Nokia saw the touchscreen future before
+
+21
+00:00:50,097 --> 00:00:52,677
+Apple did. Its engineers built it.
+
+22
+00:00:52,788 --> 00:00:54,995
+The company just never shipped it.
+
+23
+00:00:55,348 --> 00:00:57,312
+So who killed the king of phones?
+
+24
+00:00:57,698 --> 00:00:59,800
+Today we open the file and examine three
+
+25
+00:00:59,840 --> 00:01:02,699
+wounds. Only one of them was fatal.
+
+26
+00:01:07,825 --> 00:01:10,437
+Before the autopsy, meet the patient.
+
+27
+00:01:10,741 --> 00:01:14,068
+In 1865, a mining engineer named Fredrik
+
+28
+00:01:14,108 --> 00:01:16,319
+Idestam opened a wood pulp mill in
+
+29
+00:01:16,359 --> 00:01:18,581
+Finland. A few years later he built a
+
+30
+00:01:18,621 --> 00:01:20,983
+second mill on a river near a small town
+
+31
+00:01:21,023 --> 00:01:23,931
+called Nokia. The town gave the company
+
+32
+00:01:23,971 --> 00:01:26,033
+its name. For most of the twentieth
+
+33
+00:01:26,073 --> 00:01:28,391
+century, Nokia was not a tech company at
+
+34
+00:01:28,431 --> 00:01:30,761
+all. After merging with Finnish Rubber
+
+35
+00:01:30,801 --> 00:01:33,001
+Works and Finnish Cable Works, it made
+
+36
+00:01:33,041 --> 00:01:35,499
+paper, rubber boots, car tires and
+
+37
+00:01:35,539 --> 00:01:37,890
+electrical cables. A Finnish kid in the
+
+38
+00:01:37,930 --> 00:01:40,495
+seventies might have worn Nokia boots long
+
+39
+00:01:40,535 --> 00:01:43,276
+before anyone had heard of a Nokia phone.
+
+40
+00:01:44,041 --> 00:01:47,121
+Then came radio. In the eighties, Nokia's
+
+41
+00:01:47,161 --> 00:01:49,533
+mobile unit, Mobira, built some of the
+
+42
+00:01:49,573 --> 00:01:52,003
+first handheld phones in the world.
+
+43
+00:01:52,340 --> 00:01:54,079
+The Mobira Cityman weighed about eight
+
+44
+00:01:54,119 --> 00:01:56,148
+hundred grams with its battery, nearly two
+
+45
+00:01:56,188 --> 00:01:58,844
+pounds, and it cost a small fortune.
+
+46
+00:01:58,965 --> 00:02:00,505
+It became a status symbol.
+
+47
+00:02:00,820 --> 00:02:02,785
+When Soviet leader Mikhail Gorbachev
+
+48
+00:02:02,825 --> 00:02:05,669
+visited Helsinki in 1989, he used one to
+
+49
+00:02:05,709 --> 00:02:08,263
+call Moscow, and in Finland the phone
+
+50
+00:02:08,303 --> 00:02:09,357
+picked up a nickname:
+
+51
+00:02:09,397 --> 00:02:13,796
+the Gorba. In 1992, a new chief executive,
+
+52
+00:02:13,836 --> 00:02:16,015
+Jorma Ollila, made a radical bet.
+
+53
+00:02:16,055 --> 00:02:18,002
+Sell almost everything.
+
+54
+00:02:18,092 --> 00:02:19,821
+Forget the boots, the tires, the
+
+55
+00:02:19,861 --> 00:02:22,580
+televisions. Focus on one thing:
+
+56
+00:02:22,648 --> 00:02:25,471
+mobile phones. The bet worked better than
+
+57
+00:02:25,511 --> 00:02:28,773
+anyone imagined. In 1998, Nokia became the
+
+58
+00:02:28,813 --> 00:02:31,164
+biggest phone maker on the planet, and it
+
+59
+00:02:31,204 --> 00:02:33,484
+held that crown for fourteen years.
+
+60
+00:02:33,777 --> 00:02:35,210
+You probably remember why.
+
+61
+00:02:35,417 --> 00:02:36,943
+Phones that survived being dropped down
+
+62
+00:02:36,983 --> 00:02:39,173
+the stairs. Batteries that lasted for
+
+63
+00:02:39,213 --> 00:02:41,621
+days. A game called Snake.
+
+64
+00:02:41,668 --> 00:02:44,184
+A ringtone that half the world could hum.
+
+65
+00:02:44,627 --> 00:02:46,414
+Nokia was not just a brand.
+
+66
+00:02:46,557 --> 00:02:48,951
+For a whole generation, Nokia was simply
+
+67
+00:02:48,991 --> 00:02:50,177
+the phone.
+
+68
+00:02:53,607 --> 00:02:55,539
+The first wound was invisible from the
+
+69
+00:02:55,579 --> 00:02:58,980
+outside, because it was inside the phone.
+
+70
+00:02:59,269 --> 00:03:01,223
+Nokia's smartphones ran an operating
+
+71
+00:03:01,263 --> 00:03:03,304
+system called Symbian.
+
+72
+00:03:03,344 --> 00:03:04,813
+In the middle of the two-thousands,
+
+73
+00:03:04,853 --> 00:03:06,829
+Symbian was the most popular smartphone
+
+74
+00:03:06,869 --> 00:03:07,986
+system in the world.
+
+75
+00:03:08,026 --> 00:03:10,652
+In the last quarter of 2007, it ran on
+
+76
+00:03:10,692 --> 00:03:12,844
+about sixty-two percent of all smartphones
+
+77
+00:03:12,884 --> 00:03:15,047
+sold, according to the research firm
+
+78
+00:03:15,087 --> 00:03:17,690
+Gartner. But Symbian was built for a
+
+79
+00:03:17,730 --> 00:03:20,025
+different era, when phones had small
+
+80
+00:03:20,065 --> 00:03:22,746
+screens, physical keypads and very little
+
+81
+00:03:22,786 --> 00:03:25,875
+memory. Every new model needed custom
+
+82
+00:03:25,915 --> 00:03:27,835
+work. Different screens, different
+
+83
+00:03:27,875 --> 00:03:29,822
+versions, different code.
+
+84
+00:03:29,935 --> 00:03:32,885
+Writing apps for it was famously painful.
+
+85
+00:03:33,306 --> 00:03:35,491
+Nokia was a hardware genius, and it
+
+86
+00:03:35,531 --> 00:03:37,771
+treated software like a part you bolt on
+
+87
+00:03:37,811 --> 00:03:39,835
+at the end of the assembly line.
+
+88
+00:03:40,069 --> 00:03:42,644
+And Nokia made a lot of models.
+
+89
+00:03:42,735 --> 00:03:45,052
+Cheap phones for India, business phones
+
+90
+00:03:45,092 --> 00:03:48,070
+for Europe, music phones, camera phones,
+
+91
+00:03:48,110 --> 00:03:50,020
+phones with keyboards that slid out from
+
+92
+00:03:50,060 --> 00:03:53,038
+under the screen. Making many devices for
+
+93
+00:03:53,078 --> 00:03:55,704
+many markets was its superpower in the age
+
+94
+00:03:55,744 --> 00:03:58,777
+of hardware. In the age of software, that
+
+95
+00:03:58,817 --> 00:04:01,480
+same superpower turned into a trap:
+
+96
+00:04:01,560 --> 00:04:03,855
+dozens of devices, all running slightly
+
+97
+00:04:03,895 --> 00:04:06,106
+different versions of an aging system.
+
+98
+00:04:06,560 --> 00:04:09,164
+This wound did not kill Nokia on its own.
+
+99
+00:04:09,204 --> 00:04:10,920
+Software can be rebuilt.
+
+100
+00:04:11,022 --> 00:04:13,449
+But it made Nokia slow, at the exact
+
+101
+00:04:13,489 --> 00:04:15,619
+moment when speed was about to matter more
+
+102
+00:04:15,659 --> 00:04:16,972
+than anything else.
+
+103
+00:04:20,398 --> 00:04:22,337
+Here is the part of the story that sounds
+
+104
+00:04:22,377 --> 00:04:24,864
+made up. According to former Nokia
+
+105
+00:04:24,904 --> 00:04:26,896
+employees who spoke to the New York Times
+
+106
+00:04:26,936 --> 00:04:28,929
+and the Wall Street Journal, Nokia had
+
+107
+00:04:28,969 --> 00:04:31,037
+working touchscreen phones that could go
+
+108
+00:04:31,077 --> 00:04:33,965
+on the internet years before the iPhone.
+
+109
+00:04:34,400 --> 00:04:36,639
+One former marketing manager said Nokia
+
+110
+00:04:36,679 --> 00:04:39,253
+demonstrated an internet-ready touchscreen
+
+111
+00:04:39,293 --> 00:04:41,909
+handset with a large display to business
+
+112
+00:04:41,949 --> 00:04:44,245
+customers around 2004.
+
+113
+00:04:44,777 --> 00:04:46,920
+The company decided not to develop it.
+
+114
+00:04:46,960 --> 00:04:49,082
+It was expensive to produce, and expensive
+
+115
+00:04:49,122 --> 00:04:53,727
+meant risky. Then, on January 9, 2007,
+
+116
+00:04:53,767 --> 00:04:55,835
+Steve Jobs walked onto a stage in San
+
+117
+00:04:55,875 --> 00:04:57,534
+Francisco and pulled out a phone with
+
+118
+00:04:57,574 --> 00:05:00,416
+almost no buttons. A lot of people in the
+
+119
+00:05:00,456 --> 00:05:02,137
+industry were not impressed.
+
+120
+00:05:02,177 --> 00:05:03,793
+The first iPhone was expensive.
+
+121
+00:05:03,833 --> 00:05:06,331
+It had no 3G. It did not even let you
+
+122
+00:05:06,371 --> 00:05:07,990
+install apps at first.
+
+123
+00:05:08,350 --> 00:05:10,106
+For a company whose phones were famous for
+
+124
+00:05:10,146 --> 00:05:12,396
+surviving anything, it looked fragile, a
+
+125
+00:05:12,436 --> 00:05:13,754
+toy for rich people.
+
+126
+00:05:14,286 --> 00:05:16,063
+And for a while, the sales numbers seemed
+
+127
+00:05:16,103 --> 00:05:19,225
+to agree. At the end of 2007, Nokia was
+
+128
+00:05:19,265 --> 00:05:20,956
+still selling about half of all the
+
+129
+00:05:20,996 --> 00:05:22,518
+smartphones in the world.
+
+130
+00:05:23,050 --> 00:05:24,688
+But something was rotting inside the
+
+131
+00:05:24,728 --> 00:05:27,559
+company. Years later, two researchers,
+
+132
+00:05:27,599 --> 00:05:30,237
+Timo Vuori and Quy Huy, interviewed
+
+133
+00:05:30,277 --> 00:05:32,828
+seventy-six Nokia managers, engineers and
+
+134
+00:05:32,868 --> 00:05:34,420
+consultants to understand what had
+
+135
+00:05:34,460 --> 00:05:37,055
+happened. Their conclusion surprised a lot
+
+136
+00:05:37,095 --> 00:05:39,528
+of people. The core problem was not that
+
+137
+00:05:39,568 --> 00:05:41,840
+Nokia's people were lazy or stupid.
+
+138
+00:05:41,880 --> 00:05:44,679
+It was fear. Top managers were afraid of
+
+139
+00:05:44,719 --> 00:05:46,701
+competitors and of investors, so they
+
+140
+00:05:46,741 --> 00:05:49,005
+pushed hard for short-term results.
+
+141
+00:05:49,462 --> 00:05:50,874
+Middle managers were afraid of their
+
+142
+00:05:50,914 --> 00:05:53,325
+bosses and of each other, so they stopped
+
+143
+00:05:53,365 --> 00:05:55,404
+passing bad news up the chain.
+
+144
+00:05:55,968 --> 00:05:57,509
+Leaders believed the new touchscreen
+
+145
+00:05:57,549 --> 00:05:59,251
+software was closer to ready than it
+
+146
+00:05:59,291 --> 00:06:01,767
+really was, because almost nobody wanted
+
+147
+00:06:01,807 --> 00:06:03,706
+to be the person who told them the truth.
+
+148
+00:06:04,797 --> 00:06:07,488
+In 2008, Google's Android arrived, free
+
+149
+00:06:07,528 --> 00:06:09,362
+for any phone maker to use.
+
+150
+00:06:09,539 --> 00:06:11,865
+Suddenly companies like Samsung and HTC
+
+151
+00:06:11,905 --> 00:06:14,080
+could build iPhone rivals without writing
+
+152
+00:06:14,120 --> 00:06:15,890
+their own operating system.
+
+153
+00:06:16,228 --> 00:06:18,167
+Nokia was no longer fighting one company
+
+154
+00:06:18,207 --> 00:06:20,350
+from California. It was fighting everyone
+
+155
+00:06:20,390 --> 00:06:23,074
+at once. You could see it in the data.
+
+156
+00:06:23,293 --> 00:06:25,350
+According to Gartner, Symbian went from
+
+157
+00:06:25,390 --> 00:06:27,372
+about sixty-two percent of smartphone
+
+158
+00:06:27,412 --> 00:06:30,351
+sales at the end of 2007 to about
+
+159
+00:06:30,391 --> 00:06:33,534
+forty-seven percent at the end of 2008.
+
+160
+00:06:33,574 --> 00:06:36,806
+One year, fifteen points gone.
+
+161
+00:06:37,188 --> 00:06:38,793
+And the smartphone market itself was
+
+162
+00:06:38,833 --> 00:06:41,471
+exploding, which meant every point lost
+
+163
+00:06:41,511 --> 00:06:43,915
+was worth more than the one before.
+
+164
+00:06:44,543 --> 00:06:48,012
+Inside Nokia, the answer was more Symbian.
+
+165
+00:06:48,221 --> 00:06:50,289
+Touchscreen Symbian, new versions of
+
+166
+00:06:50,329 --> 00:06:52,934
+Symbian, and in parallel a separate
+
+167
+00:06:52,974 --> 00:06:55,346
+Linux-based system called MeeGo.
+
+168
+00:06:55,458 --> 00:06:57,325
+Two roads, both slow.
+
+169
+00:06:58,373 --> 00:07:00,451
+Nokia's share of the whole phone market
+
+170
+00:07:00,491 --> 00:07:02,269
+fell from about forty percent in the
+
+171
+00:07:02,309 --> 00:07:05,226
+middle of 2008 to thirty-one percent at
+
+172
+00:07:05,266 --> 00:07:07,928
+the end of 2010. Still huge.
+
+173
+00:07:08,030 --> 00:07:10,725
+Still number one. But bleeding.
+
+174
+00:07:14,347 --> 00:07:16,802
+In September 2010, Nokia did something it
+
+175
+00:07:16,842 --> 00:07:18,420
+had never done before.
+
+176
+00:07:18,553 --> 00:07:20,536
+It handed the company to a chief executive
+
+177
+00:07:20,576 --> 00:07:22,123
+who was not Finnish.
+
+178
+00:07:22,327 --> 00:07:24,410
+Stephen Elop, a Canadian, came from
+
+179
+00:07:24,450 --> 00:07:26,372
+Microsoft, where he had run the business
+
+180
+00:07:26,412 --> 00:07:29,512
+behind Office. Five months later, Elop
+
+181
+00:07:29,552 --> 00:07:31,303
+sent a memo to every employee.
+
+182
+00:07:31,343 --> 00:07:33,487
+It became one of the most famous memos in
+
+183
+00:07:33,527 --> 00:07:35,892
+business history. He told the story of a
+
+184
+00:07:35,932 --> 00:07:37,945
+man working on an oil platform in the
+
+185
+00:07:37,985 --> 00:07:40,662
+North Sea. One night the platform catches
+
+186
+00:07:40,702 --> 00:07:43,419
+fire. The man has seconds to decide.
+
+187
+00:07:43,459 --> 00:07:45,462
+He can stay and burn, or jump into the
+
+188
+00:07:45,502 --> 00:07:47,432
+freezing water far below.
+
+189
+00:07:47,544 --> 00:07:51,187
+He jumps. Nokia, Elop wrote, was standing
+
+190
+00:07:51,227 --> 00:07:52,815
+on a burning platform.
+
+191
+00:07:53,220 --> 00:07:55,371
+And then came the line that hurt the most:
+
+192
+00:07:55,605 --> 00:07:58,272
+"The first iPhone shipped in 2007, and we
+
+193
+00:07:58,312 --> 00:08:00,234
+still don't have a product that is close
+
+194
+00:08:00,274 --> 00:08:03,253
+to their experience." Days later, on
+
+195
+00:08:03,293 --> 00:08:06,845
+February 11, 2011, Nokia announced where
+
+196
+00:08:06,885 --> 00:08:09,510
+it was jumping. Not to Android.
+
+197
+00:08:09,743 --> 00:08:11,864
+To Microsoft's Windows Phone.
+
+198
+00:08:12,541 --> 00:08:15,198
+On paper, the logic was not crazy.
+
+199
+00:08:15,238 --> 00:08:17,512
+Android was crowded, and Nokia would be
+
+200
+00:08:17,552 --> 00:08:19,374
+just one more Android maker fighting
+
+201
+00:08:19,414 --> 00:08:22,715
+Samsung on price. Windows Phone badly
+
+202
+00:08:22,755 --> 00:08:25,019
+needed a champion, and Microsoft was ready
+
+203
+00:08:25,059 --> 00:08:26,607
+to help pay for the switch.
+
+204
+00:08:26,850 --> 00:08:28,783
+Nokia could become the king of a third
+
+205
+00:08:28,823 --> 00:08:32,566
+ecosystem. Investors did not buy it.
+
+206
+00:08:32,606 --> 00:08:35,070
+Nokia's shares fell sharply that day.
+
+207
+00:08:35,766 --> 00:08:37,367
+And the memo had a side effect nobody
+
+208
+00:08:37,407 --> 00:08:39,611
+planned for. When the boss tells the world
+
+209
+00:08:39,651 --> 00:08:41,311
+that your current phones are a burning
+
+210
+00:08:41,351 --> 00:08:43,726
+platform, people stop buying your current
+
+211
+00:08:43,766 --> 00:08:46,705
+phones. Symbian sales collapsed before the
+
+212
+00:08:46,745 --> 00:08:48,504
+new Windows phones were ready.
+
+213
+00:08:49,190 --> 00:08:51,213
+The first Lumia phones, launched in late
+
+214
+00:08:51,253 --> 00:08:53,887
+2011, were beautifully designed.
+
+215
+00:08:54,202 --> 00:08:56,285
+But Windows Phone had few apps, and few
+
+216
+00:08:56,325 --> 00:08:58,245
+developers wanted to build for it.
+
+217
+00:08:58,327 --> 00:09:00,813
+Customers walked into stores, compared,
+
+218
+00:09:00,853 --> 00:09:03,045
+and picked iPhones and Androids.
+
+219
+00:09:03,822 --> 00:09:05,955
+Back in Finland, some employees openly
+
+220
+00:09:05,995 --> 00:09:07,354
+asked whether their new boss was a
+
+221
+00:09:07,394 --> 00:09:10,783
+Microsoft mole. Elop always denied it.
+
+222
+00:09:11,560 --> 00:09:13,855
+In April 2012, the numbers made it
+
+223
+00:09:13,895 --> 00:09:16,461
+official. In the first quarter, Samsung
+
+224
+00:09:16,501 --> 00:09:18,914
+shipped about ninety-three million phones.
+
+225
+00:09:19,047 --> 00:09:21,561
+Nokia shipped about eighty-three million.
+
+226
+00:09:21,704 --> 00:09:23,918
+Nokia's fourteen-year run as the biggest
+
+227
+00:09:23,958 --> 00:09:25,939
+phone maker on Earth was over.
+
+228
+00:09:29,337 --> 00:09:33,039
+On September 3, 2013, Microsoft announced
+
+229
+00:09:33,079 --> 00:09:35,220
+it would buy Nokia's phone business for
+
+230
+00:09:35,260 --> 00:09:37,916
+about seven point two billion dollars.
+
+231
+00:09:38,080 --> 00:09:40,420
+Stephen Elop went back to Microsoft along
+
+232
+00:09:40,460 --> 00:09:42,862
+with it. By then, the damage to the
+
+233
+00:09:42,902 --> 00:09:45,296
+company's value was enormous.
+
+234
+00:09:45,408 --> 00:09:47,999
+According to one analysis, between 2007
+
+235
+00:09:48,039 --> 00:09:51,154
+and 2012 Nokia lost about three quarters
+
+236
+00:09:51,194 --> 00:09:52,561
+of its market value.
+
+237
+00:09:52,956 --> 00:09:55,266
+And the sale did not save the phones.
+
+238
+00:09:55,608 --> 00:09:58,325
+In July 2015, Microsoft took a charge of
+
+239
+00:09:58,365 --> 00:10:00,746
+about seven point six billion dollars on
+
+240
+00:10:00,786 --> 00:10:03,650
+the Nokia deal, almost its entire value,
+
+241
+00:10:03,690 --> 00:10:05,590
+and announced up to seven thousand eight
+
+242
+00:10:05,630 --> 00:10:07,435
+hundred job cuts, most of them in the
+
+243
+00:10:07,475 --> 00:10:10,035
+phone business. Around two thousand three
+
+244
+00:10:10,075 --> 00:10:12,553
+hundred of those jobs were in Finland.
+
+245
+00:10:12,643 --> 00:10:15,276
+Within a few years, Windows Phone itself
+
+246
+00:10:15,316 --> 00:10:18,526
+was gone. For Finland, this was not just a
+
+247
+00:10:18,566 --> 00:10:20,518
+business story. At its peak around the
+
+248
+00:10:20,558 --> 00:10:23,065
+year 2000, Nokia employed more than
+
+249
+00:10:23,105 --> 00:10:25,675
+twenty-four thousand people in the country
+
+250
+00:10:25,715 --> 00:10:27,908
+and paid more than a billion euros a year
+
+251
+00:10:27,948 --> 00:10:29,565
+in taxes, according to the Finnish
+
+252
+00:10:29,605 --> 00:10:32,919
+broadcaster Yle. Whole towns had grown
+
+253
+00:10:32,959 --> 00:10:35,016
+around Nokia factories and research
+
+254
+00:10:35,056 --> 00:10:37,469
+centers. When the phones went, a piece of
+
+255
+00:10:37,509 --> 00:10:39,819
+the national economy went with them.
+
+256
+00:10:40,287 --> 00:10:43,277
+In 2014, during a long economic slump,
+
+257
+00:10:43,317 --> 00:10:45,782
+Finland's prime minister Alexander Stubb
+
+258
+00:10:45,822 --> 00:10:47,713
+summed it up in one line:
+
+259
+00:10:47,803 --> 00:10:50,562
+the iPhone killed Nokia, and the iPad
+
+260
+00:10:50,602 --> 00:10:52,651
+killed the Finnish paper industry.
+
+261
+00:10:53,244 --> 00:10:54,905
+That is the time of death.
+
+262
+00:10:55,047 --> 00:10:57,880
+Not one dramatic day, but a slow fade,
+
+263
+00:10:57,920 --> 00:11:00,364
+from the phone everybody owned to a brand
+
+264
+00:11:00,404 --> 00:11:02,575
+most teenagers have never touched.
+
+265
+00:11:05,988 --> 00:11:08,675
+But here is the twist most Nokia stories
+
+266
+00:11:08,715 --> 00:11:11,870
+leave out: Nokia did not die.
+
+267
+00:11:12,011 --> 00:11:13,860
+What Microsoft bought was the phone
+
+268
+00:11:13,900 --> 00:11:16,397
+business. Nokia kept its other half:
+
+269
+00:11:16,437 --> 00:11:18,900
+the networks. That means the equipment
+
+270
+00:11:18,940 --> 00:11:21,045
+that phone carriers use to build towers
+
+271
+00:11:21,085 --> 00:11:23,224
+and move data, plus a huge collection of
+
+272
+00:11:23,264 --> 00:11:26,119
+patents. That smaller company rebuilt
+
+273
+00:11:26,159 --> 00:11:28,845
+itself. In 2016 it bought the telecom
+
+274
+00:11:28,885 --> 00:11:31,280
+equipment maker Alcatel-Lucent.
+
+275
+00:11:31,377 --> 00:11:33,729
+Today Nokia is one of the largest makers
+
+276
+00:11:33,769 --> 00:11:36,365
+of 5G base stations in the world.
+
+277
+00:11:36,864 --> 00:11:39,942
+In October 2025, the chip giant Nvidia
+
+278
+00:11:39,982 --> 00:11:41,540
+announced it would invest about one
+
+279
+00:11:41,580 --> 00:11:43,887
+billion dollars in Nokia, for a stake of
+
+280
+00:11:43,927 --> 00:11:45,798
+close to three percent, as part of a
+
+281
+00:11:45,838 --> 00:11:48,100
+partnership on artificial intelligence and
+
+282
+00:11:48,140 --> 00:11:50,177
+future 6G networks.
+
+283
+00:11:50,811 --> 00:11:53,084
+And for years after the Microsoft deal,
+
+284
+00:11:53,124 --> 00:11:55,453
+the Nokia name lived on in phone stores
+
+285
+00:11:55,493 --> 00:11:57,386
+through licensing, on phones built by a
+
+286
+00:11:57,426 --> 00:12:00,067
+separate Finnish company called HMD.
+
+287
+00:12:00,488 --> 00:12:02,281
+So the patient was not killed.
+
+288
+00:12:02,321 --> 00:12:04,415
+It lost the limb everybody knew, and it
+
+289
+00:12:04,455 --> 00:12:06,203
+survived as something almost nobody
+
+290
+00:12:06,243 --> 00:12:08,483
+notices: the plumbing behind other
+
+291
+00:12:08,523 --> 00:12:09,606
+people's phones.
+
+292
+00:12:13,028 --> 00:12:14,976
+So which wound was fatal?
+
+293
+00:12:15,016 --> 00:12:16,528
+Not the old software.
+
+294
+00:12:16,568 --> 00:12:18,426
+Software can be replaced.
+
+295
+00:12:18,513 --> 00:12:20,064
+Not even the iPhone.
+
+296
+00:12:20,119 --> 00:12:22,308
+Nokia had the money, the engineers, and
+
+297
+00:12:22,348 --> 00:12:24,194
+the prototypes to answer it.
+
+298
+00:12:24,434 --> 00:12:26,937
+The fatal wound was silence.
+
+299
+00:12:27,100 --> 00:12:29,005
+A company where middle managers were too
+
+300
+00:12:29,045 --> 00:12:31,332
+afraid to tell leaders the truth, and
+
+301
+00:12:31,372 --> 00:12:33,321
+leaders were too afraid of investors to
+
+302
+00:12:33,361 --> 00:12:35,393
+slow down and rebuild.
+
+303
+00:12:35,458 --> 00:12:37,800
+By the time a chief executive finally said
+
+304
+00:12:37,840 --> 00:12:40,288
+out loud that the platform was burning,
+
+305
+00:12:40,517 --> 00:12:42,301
+the fire had been spreading for four
+
+306
+00:12:42,341 --> 00:12:45,044
+years, and the only exits left were bad
+
+307
+00:12:45,084 --> 00:12:48,081
+ones. Nokia's story is not really about
+
+308
+00:12:48,121 --> 00:12:49,480
+missing the future.
+
+309
+00:12:49,520 --> 00:12:52,364
+Nokia built the future and left it in a
+
+310
+00:12:52,404 --> 00:12:55,216
+drawer, because almost nobody inside felt
+
+311
+00:12:55,256 --> 00:12:57,444
+safe enough to say that the old phones
+
+312
+00:12:57,484 --> 00:13:01,345
+were dying. Next time, a very different
+
+313
+00:13:01,385 --> 00:13:03,749
+kind of collapse. A seafood chain with
+
+314
+00:13:03,789 --> 00:13:05,628
+hundreds of restaurants, and an
+
+315
+00:13:05,668 --> 00:13:07,966
+all-you-can-eat shrimp deal that became
+
+316
+00:13:08,006 --> 00:13:10,541
+part of the story of its bankruptcy.
+
+317
+00:13:10,639 --> 00:13:13,767
+That case is next. This is Boardroom
+
+318
+00:13:13,807 --> 00:13:16,422
+Autopsy. Subscribe, so you don't miss the
+
+319
+00:13:16,462 --> 00:13:17,555
+next case.
+

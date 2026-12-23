@@ -1,0 +1,70 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.88,C,,0,0,0,,This is Red Lobster,
+Dialogue: 0,0:00:01.92,0:00:03.34,C,,0,0,0,,then and now.
+Dialogue: 0,0:00:03.77,0:00:05.66,C,,0,0,0,,Then, in 2014, Red
+Dialogue: 0,0:00:05.70,0:00:06.83,C,,0,0,0,,Lobster has seven
+Dialogue: 0,0:00:06.87,0:00:07.50,C,,0,0,0,,hundred and six
+Dialogue: 0,0:00:07.54,0:00:08.65,C,,0,0,0,,restaurants across the
+Dialogue: 0,0:00:08.69,0:00:09.54,C,,0,0,0,,United States and
+Dialogue: 0,0:00:09.58,0:00:10.58,C,,0,0,0,,Canada.
+Dialogue: 0,0:00:10.62,0:00:11.72,C,,0,0,0,,It is the flagship of
+Dialogue: 0,0:00:11.76,0:00:12.85,C,,0,0,0,,a public company,
+Dialogue: 0,0:00:12.89,0:00:14.22,C,,0,0,0,,Darden, which sells it
+Dialogue: 0,0:00:14.26,0:00:15.12,C,,0,0,0,,that year for two
+Dialogue: 0,0:00:15.16,0:00:16.12,C,,0,0,0,,point one billion
+Dialogue: 0,0:00:16.16,0:00:17.21,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:17.30,0:00:18.17,C,,0,0,0,,It owns hundreds of
+Dialogue: 0,0:00:18.21,0:00:19.33,C,,0,0,0,,its own buildings, and
+Dialogue: 0,0:00:19.37,0:00:20.24,C,,0,0,0,,its Cheddar Bay
+Dialogue: 0,0:00:20.28,0:00:21.09,C,,0,0,0,,Biscuits are a
+Dialogue: 0,0:00:21.13,0:00:22.78,C,,0,0,0,,national obsession.
+Dialogue: 0,0:00:23.39,0:00:24.67,C,,0,0,0,,Now, the buildings are
+Dialogue: 0,0:00:24.71,0:00:26.08,C,,0,0,0,,gone. On the day of
+Dialogue: 0,0:00:26.12,0:00:27.42,C,,0,0,0,,that sale, about five
+Dialogue: 0,0:00:27.46,0:00:28.25,C,,0,0,0,,hundred properties
+Dialogue: 0,0:00:28.29,0:00:29.26,C,,0,0,0,,were sold for one
+Dialogue: 0,0:00:29.30,0:00:30.23,C,,0,0,0,,point five billion
+Dialogue: 0,0:00:30.27,0:00:31.36,C,,0,0,0,,dollars and rented
+Dialogue: 0,0:00:31.40,0:00:33.18,C,,0,0,0,,back on long leases
+Dialogue: 0,0:00:33.22,0:00:33.77,C,,0,0,0,,that got more
+Dialogue: 0,0:00:33.81,0:00:35.49,C,,0,0,0,,expensive every year.
+Dialogue: 0,0:00:35.73,0:00:37.35,C,,0,0,0,,By 2024, rent was
+Dialogue: 0,0:00:37.39,0:00:38.50,C,,0,0,0,,reportedly costing
+Dialogue: 0,0:00:38.54,0:00:39.56,C,,0,0,0,,more than one hundred
+Dialogue: 0,0:00:39.60,0:00:40.48,C,,0,0,0,,and ninety million
+Dialogue: 0,0:00:40.52,0:00:41.80,C,,0,0,0,,dollars a year.
+Dialogue: 0,0:00:42.19,0:00:43.07,C,,0,0,0,,The seafood company
+Dialogue: 0,0:00:43.11,0:00:43.71,C,,0,0,0,,that later took
+Dialogue: 0,0:00:43.75,0:00:45.26,C,,0,0,0,,control, Thai Union,
+Dialogue: 0,0:00:45.30,0:00:46.36,C,,0,0,0,,walked away and wrote
+Dialogue: 0,0:00:46.40,0:00:47.61,C,,0,0,0,,off about five hundred
+Dialogue: 0,0:00:47.65,0:00:48.53,C,,0,0,0,,and thirty million
+Dialogue: 0,0:00:48.57,0:00:49.62,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:49.87,0:00:51.63,C,,0,0,0,,In May 2024, close to
+Dialogue: 0,0:00:51.67,0:00:52.62,C,,0,0,0,,a hundred restaurants
+Dialogue: 0,0:00:52.66,0:00:53.54,C,,0,0,0,,closed almost
+Dialogue: 0,0:00:53.58,0:00:54.93,C,,0,0,0,,overnight, and their
+Dialogue: 0,0:00:54.97,0:00:55.64,C,,0,0,0,,equipment was
+Dialogue: 0,0:00:55.68,0:00:56.88,C,,0,0,0,,auctioned off.
+Dialogue: 0,0:00:57.09,0:00:57.62,C,,0,0,0,,The chain went
+Dialogue: 0,0:00:57.66,0:00:58.62,C,,0,0,0,,bankrupt and was
+Dialogue: 0,0:00:58.66,0:01:00.36,C,,0,0,0,,handed to its lenders.
+Dialogue: 0,0:01:00.47,0:01:01.47,C,,0,0,0,,Today it is still
+Dialogue: 0,0:01:01.51,0:01:02.97,C,,0,0,0,,open, with about five
+Dialogue: 0,0:01:03.01,0:01:03.66,C,,0,0,0,,hundred and fifty
+Dialogue: 0,0:01:03.70,0:01:04.95,C,,0,0,0,,locations, still
+Dialogue: 0,0:01:04.99,0:01:05.68,C,,0,0,0,,closing weak
+Dialogue: 0,0:01:05.72,0:01:06.92,C,,0,0,0,,restaurants and still
+Dialogue: 0,0:01:06.96,0:01:07.88,C,,0,0,0,,trying to turn things
+Dialogue: 0,0:01:07.92,0:01:08.97,C,,0,0,0,,around.
+Dialogue: 0,0:01:09.02,0:01:10.13,C,,0,0,0,,The biscuits survived.
+Dialogue: 0,0:01:10.17,0:01:12.12,C,,0,0,0,,The empire did not.
+Dialogue: 0,0:01:12.20,0:01:13.35,C,,0,0,0,,The full case is on
+Dialogue: 0,0:01:13.39,0:01:14.44,C,,0,0,0,,the channel.

@@ -1,0 +1,97 @@
+{
+ "titulo": "<título>",
+ "quadro": "By the Numbers",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "<último número>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "prefixo": "$",
+    "rotulo": "<rótulo>"
+   },
+   "transicao": "corte",
+   "fundo": "<foto>"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "deslizar",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "<título>",
+    "itens": [
+     {
+      "rotulo": "<ano>",
+      "valor": 10
+     },
+     {
+      "rotulo": "<ano>",
+      "valor": 2,
+      "em": "<frase do 2º número>"
+     }
+    ],
+    "fonte": "Source: <fonte>"
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "close",
+   "camera": "soco",
+   "transicao": "corte"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "linha",
+   "dados": {
+    "titulo": "<título>",
+    "pontos": [
+     [
+      2000,
+      10
+     ],
+     [
+      2010,
+      2
+     ]
+    ],
+    "fonte": "Source: <fonte>"
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "<último número>",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 0,
+    "de": 100,
+    "rotulo": "<rótulo>",
+    "cor": "red"
+   },
+   "transicao": "flash"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# Case #006 23andMe: checagem de números (21/12/2026, produção noturna)
+
+Situação atual confirmada na web em 21/12/2026: a venda para a TTAM Research Institute (US$ 305 mi) foi concluída em 14/07/2025; a 23andMe segue operando sob a TTAM (sem fins lucrativos, liderada por Anne Wojcicki). Nada mais recente encontrado.
+
+| Afirmação | Fonte |
+|---|---|
+| Fundada em 2006 por Anne Wojcicki, Linda Avey e Paul Cusenza | Fortune (timeline, 24/03/2025); Wikipedia "23andMe" (via busca) |
+| Google investe US$ 3,9 mi (2007); Brin emprestou dinheiro no início | Yahoo "The rise and fall of 23andMe"; MedicalXpress (2011) |
+| Kit lançado em novembro de 2007 por US$ 999 | Domain-B (22/11/2007); Yahoo "The rise and fall of 23andMe" |
+| "Spit parties" | Fortune (12/12/2012); Fast Company "Spit Party" |
+| Time: "Invention of the Year" 2008 | Fortune (timeline); Wikipedia |
+| Carta de advertência da FDA em 22/11/2013 (falta de validação analítica/clínica) | Fortune (timeline); Wikipedia |
+| Primeira autorização da FDA em 2015 (Bloom syndrome carrier test); relatórios de risco genético direto ao consumidor em 2017, primeira vez | FDA, comunicado de 06/04/2017 (amplamente documentado) |
+| Compra única: a maioria compra o teste uma vez; dificuldade de converter em assinantes | McGraw Hill blog (out/2024) |
+| 23andMe+ Premium ~564 mil membros em 31/03/2025 | Reuters via iTiger (resultado anual FY2025) |
+| "Mais de 15 milhões" de clientes | Bloomberg (24/03/2025); NPR (25/04/2025); 404 Media |
+| GSK investe US$ 300 mi (julho de 2018); extensão em jan/2022 com +US$ 50 mi até jul/2023 | Wikipedia; Fortune (timeline) |
+| SPAC com VG Acquisition (Virgin, Richard Branson), anúncio em fev/2021, avaliação US$ 3,5 bi; estreia na Nasdaq em junho de 2021 (ticker ME) | Bloomberg (04/02/2021); Fox Business; SiliconANGLE (17/06/2021) |
+| Pico de valor ~US$ 6 bi | Entrepreneur ("Once Worth $6 Billion"); Fast Company; BioSpace |
+| Compra da Lemonaid Health por US$ 400 mi (3/4 em ações), concluída em 01/11/2021 | 23andMe 10-Q/10-K (SEC) via busca |
+| Nunca teve lucro anual | Fortune (12/11/2024, citando WSJ); Bloomberg (24/03/2025) |
+| Vazamento: ~6,9 milhões de pessoas, credential stuffing, recurso DNA Relatives; confirmado em dez/2023 | Fox Business; BleepingComputer; Engadget |
+| Listas de dados oferecidas à venda por origem étnica | TechCrunch / NBC (out/2023), amplamente noticiado |
+| Empresa disse que usuários que reciclaram senhas tinham parte da culpa (carta de jan/2024) | TechCrunch (03/01/2024), amplamente noticiado |
+| Acordo de US$ 30 mi na ação coletiva, sem admitir culpa; 2FA obrigatório | Fox Business; HIPAA Journal (depois houve proposta de elevar para ~US$ 50 mi: não citada no vídeo) |
+| Prejuízo líquido de US$ 667 mi no ano fiscal encerrado em março de 2024 (US$ 312 mi no anterior) | Reuters via iTiger; Fortune |
+| Ação abaixo de US$ 1; grupamento 1 por 20 em vigor em 16/10/2024 | 247 Wall St; 23andMe 10-Q (SEC) |
+| Os 7 conselheiros independentes renunciaram em 17/09/2024; Wojcicki ficou sozinha no conselho por mais de um mês | Fortune (12/11/2024); comunicado da 23andMe |
+| Corte de 40% do quadro e fim da divisão de terapias (nov/2024) | CBS News; Entrepreneur |
+| Chapter 11 em 23/03/2025 (E.D. Missouri), Wojcicki deixa o cargo de CEO para concorrer como compradora | Bloomberg Law; Engadget; AJC/AP |
+| Alertas de procuradores-gerais (Califórnia, Nova York) para apagar dados | Fox Business; Axios; Fortune (24/03/2025) |
+| ~1,9 milhão de pedidos de exclusão (CEO interino Joe Selsavage ao Congresso) | Good Morning America / ABC; GadgetReview |
+| Regeneron US$ 256 mi (maio/2025); TTAM US$ 305 mi; aprovação no fim de junho; fechamento em 14/07/2025 | Global News; GMA; TipRanks (8-K); Washington Times |
+| 27 estados + D.C. contestaram a venda dos dados sem consentimento | Global News; Ground News |

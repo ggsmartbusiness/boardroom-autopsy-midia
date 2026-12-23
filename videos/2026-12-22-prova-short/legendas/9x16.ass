@@ -1,0 +1,199 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,104,&H00E4EDF2,&H00FFFFFF,&H00100D0A,&H96000000,0,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:00.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Kodak{\c&HE4EDF2&} filed
+Dialogue: 0,0:00:00.54,0:00:00.82,C,,0,0,0,,{\pos(540,1400)\fs104}Kodak {\c&H41A4D9&}filed{\c&HE4EDF2&}
+Dialogue: 0,0:00:00.82,0:00:00.96,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}for{\c&HE4EDF2&} bankruptcy
+Dialogue: 0,0:00:00.96,0:00:01.50,C,,0,0,0,,{\pos(540,1400)\fs104}for {\c&H41A4D9&}bankruptcy{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.50,0:00:01.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} January 2012.
+Dialogue: 0,0:00:01.60,0:00:02.10,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}January{\c&HE4EDF2&} 2012.
+Dialogue: 0,0:00:02.10,0:00:03.13,C,,0,0,0,,{\pos(540,1400)\fs104}in January {\c&H41A4D9&}2012.{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.17,0:00:03.51,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} who killed it?
+Dialogue: 0,0:00:03.51,0:00:03.66,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}who{\c&HE4EDF2&} killed it?
+Dialogue: 0,0:00:03.66,0:00:03.94,C,,0,0,0,,{\pos(540,1400)\fs104}So who {\c&H41A4D9&}killed{\c&HE4EDF2&} it?
+Dialogue: 0,0:00:03.94,0:00:04.21,C,,0,0,0,,{\pos(540,1400)\fs104}So who killed {\c&H41A4D9&}it?{\c&HE4EDF2&}
+Dialogue: 0,0:00:04.41,0:00:04.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Let's{\c&HE4EDF2&} line up
+Dialogue: 0,0:00:04.66,0:00:04.88,C,,0,0,0,,{\pos(540,1400)\fs104}Let's {\c&H41A4D9&}line{\c&HE4EDF2&} up
+Dialogue: 0,0:00:04.88,0:00:04.98,C,,0,0,0,,{\pos(540,1400)\fs104}Let's line {\c&H41A4D9&}up{\c&HE4EDF2&}
+Dialogue: 0,0:00:04.98,0:00:05.10,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} suspects.
+Dialogue: 0,0:00:05.10,0:00:05.77,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}suspects.{\c&HE4EDF2&}
+Dialogue: 0,0:00:06.31,0:00:06.70,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Suspect{\c&HE4EDF2&} number one is
+Dialogue: 0,0:00:06.70,0:00:07.03,C,,0,0,0,,{\pos(540,1400)\fs96}Suspect {\c&H41A4D9&}number{\c&HE4EDF2&} one is
+Dialogue: 0,0:00:07.03,0:00:07.35,C,,0,0,0,,{\pos(540,1400)\fs96}Suspect number {\c&H41A4D9&}one{\c&HE4EDF2&} is
+Dialogue: 0,0:00:07.35,0:00:07.50,C,,0,0,0,,{\pos(540,1400)\fs96}Suspect number one {\c&H41A4D9&}is{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.50,0:00:07.65,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} digital camera.
+Dialogue: 0,0:00:07.65,0:00:08.12,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}digital{\c&HE4EDF2&} camera.
+Dialogue: 0,0:00:08.12,0:00:08.67,C,,0,0,0,,{\pos(540,1400)\fs104}the digital {\c&H41A4D9&}camera.{\c&HE4EDF2&}
+Dialogue: 0,0:00:08.73,0:00:09.01,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} here is the twist.
+Dialogue: 0,0:00:09.01,0:00:09.22,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}here{\c&HE4EDF2&} is the twist.
+Dialogue: 0,0:00:09.22,0:00:09.32,C,,0,0,0,,{\pos(540,1400)\fs104}But here {\c&H41A4D9&}is{\c&HE4EDF2&} the twist.
+Dialogue: 0,0:00:09.32,0:00:09.42,C,,0,0,0,,{\pos(540,1400)\fs104}But here is {\c&H41A4D9&}the{\c&HE4EDF2&} twist.
+Dialogue: 0,0:00:09.42,0:00:09.91,C,,0,0,0,,{\pos(540,1400)\fs104}But here is the {\c&H41A4D9&}twist.{\c&HE4EDF2&}
+Dialogue: 0,0:00:10.17,0:00:10.67,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Kodak{\c&HE4EDF2&} invented it.
+Dialogue: 0,0:00:10.67,0:00:11.24,C,,0,0,0,,{\pos(540,1400)\fs104}Kodak {\c&H41A4D9&}invented{\c&HE4EDF2&} it.
+Dialogue: 0,0:00:11.24,0:00:11.53,C,,0,0,0,,{\pos(540,1400)\fs104}Kodak invented {\c&H41A4D9&}it.{\c&HE4EDF2&}
+Dialogue: 0,0:00:11.97,0:00:12.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} 1975,
+Dialogue: 0,0:00:12.08,0:00:13.15,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}1975,{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.15,0:00:13.24,C,,0,0,0,,{\pos(540,1400)\fs92\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} young Kodak engineer
+Dialogue: 0,0:00:13.24,0:00:13.50,C,,0,0,0,,{\pos(540,1400)\fs92}a {\c&H41A4D9&}young{\c&HE4EDF2&} Kodak engineer
+Dialogue: 0,0:00:13.50,0:00:13.87,C,,0,0,0,,{\pos(540,1400)\fs92}a young {\c&H41A4D9&}Kodak{\c&HE4EDF2&} engineer
+Dialogue: 0,0:00:13.87,0:00:14.37,C,,0,0,0,,{\pos(540,1400)\fs92}a young Kodak {\c&H41A4D9&}engineer{\c&HE4EDF2&}
+Dialogue: 0,0:00:14.37,0:00:14.69,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}named{\c&HE4EDF2&} Steve Sasson
+Dialogue: 0,0:00:14.69,0:00:15.07,C,,0,0,0,,{\pos(540,1400)\fs104}named {\c&H41A4D9&}Steve{\c&HE4EDF2&} Sasson
+Dialogue: 0,0:00:15.07,0:00:15.57,C,,0,0,0,,{\pos(540,1400)\fs104}named Steve {\c&H41A4D9&}Sasson{\c&HE4EDF2&}
+Dialogue: 0,0:00:15.57,0:00:15.89,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}built{\c&HE4EDF2&} the first one.
+Dialogue: 0,0:00:15.89,0:00:16.07,C,,0,0,0,,{\pos(540,1400)\fs104}built {\c&H41A4D9&}the{\c&HE4EDF2&} first one.
+Dialogue: 0,0:00:16.07,0:00:16.45,C,,0,0,0,,{\pos(540,1400)\fs104}built the {\c&H41A4D9&}first{\c&HE4EDF2&} one.
+Dialogue: 0,0:00:16.45,0:00:16.77,C,,0,0,0,,{\pos(540,1400)\fs104}built the first {\c&H41A4D9&}one.{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.05,0:00:17.16,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It{\c&HE4EDF2&} weighed
+Dialogue: 0,0:00:17.16,0:00:17.36,C,,0,0,0,,{\pos(540,1400)\fs104}It {\c&H41A4D9&}weighed{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.36,0:00:17.67,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}about{\c&HE4EDF2&} eight pounds,
+Dialogue: 0,0:00:17.67,0:00:17.92,C,,0,0,0,,{\pos(540,1400)\fs104}about {\c&H41A4D9&}eight{\c&HE4EDF2&} pounds,
+Dialogue: 0,0:00:17.92,0:00:18.47,C,,0,0,0,,{\pos(540,1400)\fs104}about eight {\c&H41A4D9&}pounds,{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.47,0:00:18.73,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}took{\c&HE4EDF2&} twenty-three
+Dialogue: 0,0:00:18.73,0:00:19.30,C,,0,0,0,,{\pos(540,1400)\fs104}took {\c&H41A4D9&}twenty-three{\c&HE4EDF2&}
+Dialogue: 0,0:00:19.30,0:00:19.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}seconds{\c&HE4EDF2&} to save
+Dialogue: 0,0:00:19.68,0:00:19.80,C,,0,0,0,,{\pos(540,1400)\fs104}seconds {\c&H41A4D9&}to{\c&HE4EDF2&} save
+Dialogue: 0,0:00:19.80,0:00:20.02,C,,0,0,0,,{\pos(540,1400)\fs104}seconds to {\c&H41A4D9&}save{\c&HE4EDF2&}
+Dialogue: 0,0:00:20.02,0:00:20.13,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} single photo,
+Dialogue: 0,0:00:20.13,0:00:20.50,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}single{\c&HE4EDF2&} photo,
+Dialogue: 0,0:00:20.50,0:00:21.01,C,,0,0,0,,{\pos(540,1400)\fs104}a single {\c&H41A4D9&}photo,{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.19,0:00:21.32,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} recorded it onto
+Dialogue: 0,0:00:21.32,0:00:21.77,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}recorded{\c&HE4EDF2&} it onto
+Dialogue: 0,0:00:21.77,0:00:21.97,C,,0,0,0,,{\pos(540,1400)\fs104}and recorded {\c&H41A4D9&}it{\c&HE4EDF2&} onto
+Dialogue: 0,0:00:21.97,0:00:22.22,C,,0,0,0,,{\pos(540,1400)\fs104}and recorded it {\c&H41A4D9&}onto{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.22,0:00:22.33,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} cassette tape.
+Dialogue: 0,0:00:22.33,0:00:22.82,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}cassette{\c&HE4EDF2&} tape.
+Dialogue: 0,0:00:22.82,0:00:23.29,C,,0,0,0,,{\pos(540,1400)\fs104}a cassette {\c&H41A4D9&}tape.{\c&HE4EDF2&}
+Dialogue: 0,0:00:23.79,0:00:24.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Suspect{\c&HE4EDF2&} number
+Dialogue: 0,0:00:24.22,0:00:24.51,C,,0,0,0,,{\pos(540,1400)\fs104}Suspect {\c&H41A4D9&}number{\c&HE4EDF2&}
+Dialogue: 0,0:00:24.51,0:00:24.89,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}two{\c&HE4EDF2&} is the smartphone.
+Dialogue: 0,0:00:24.89,0:00:25.04,C,,0,0,0,,{\pos(540,1400)\fs96}two {\c&H41A4D9&}is{\c&HE4EDF2&} the smartphone.
+Dialogue: 0,0:00:25.04,0:00:25.23,C,,0,0,0,,{\pos(540,1400)\fs96}two is {\c&H41A4D9&}the{\c&HE4EDF2&} smartphone.
+Dialogue: 0,0:00:25.23,0:00:26.07,C,,0,0,0,,{\pos(540,1400)\fs96}two is the {\c&H41A4D9&}smartphone.{\c&HE4EDF2&}
+Dialogue: 0,0:00:26.35,0:00:26.50,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}By{\c&HE4EDF2&} the late 2000s,
+Dialogue: 0,0:00:26.50,0:00:26.60,C,,0,0,0,,{\pos(540,1400)\fs104}By {\c&H41A4D9&}the{\c&HE4EDF2&} late 2000s,
+Dialogue: 0,0:00:26.60,0:00:26.76,C,,0,0,0,,{\pos(540,1400)\fs104}By the {\c&H41A4D9&}late{\c&HE4EDF2&} 2000s,
+Dialogue: 0,0:00:26.76,0:00:27.55,C,,0,0,0,,{\pos(540,1400)\fs104}By the late {\c&H41A4D9&}2000s,{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.63,0:00:28.06,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}everyone{\c&HE4EDF2&} carried
+Dialogue: 0,0:00:28.06,0:00:28.38,C,,0,0,0,,{\pos(540,1400)\fs104}everyone {\c&H41A4D9&}carried{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.38,0:00:28.44,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} camera
+Dialogue: 0,0:00:28.44,0:00:28.78,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}camera{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.78,0:00:28.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} their pocket,
+Dialogue: 0,0:00:28.86,0:00:29.04,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}their{\c&HE4EDF2&} pocket,
+Dialogue: 0,0:00:29.04,0:00:29.49,C,,0,0,0,,{\pos(540,1400)\fs104}in their {\c&H41A4D9&}pocket,{\c&HE4EDF2&}
+Dialogue: 0,0:00:29.49,0:00:29.71,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} nobody needed
+Dialogue: 0,0:00:29.71,0:00:30.08,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}nobody{\c&HE4EDF2&} needed
+Dialogue: 0,0:00:30.08,0:00:30.38,C,,0,0,0,,{\pos(540,1400)\fs104}and nobody {\c&H41A4D9&}needed{\c&HE4EDF2&}
+Dialogue: 0,0:00:30.38,0:00:30.52,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}to{\c&HE4EDF2&} print anything.
+Dialogue: 0,0:00:30.52,0:00:31.09,C,,0,0,0,,{\pos(540,1400)\fs104}to {\c&H41A4D9&}print{\c&HE4EDF2&} anything.
+Dialogue: 0,0:00:31.09,0:00:31.69,C,,0,0,0,,{\pos(540,1400)\fs104}to print {\c&H41A4D9&}anything.{\c&HE4EDF2&}
+Dialogue: 0,0:00:31.89,0:00:32.41,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Guilty?{\c&HE4EDF2&}
+Dialogue: 0,0:00:32.73,0:00:32.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It{\c&HE4EDF2&} finished the job,
+Dialogue: 0,0:00:32.86,0:00:33.16,C,,0,0,0,,{\pos(540,1400)\fs104}It {\c&H41A4D9&}finished{\c&HE4EDF2&} the job,
+Dialogue: 0,0:00:33.16,0:00:33.28,C,,0,0,0,,{\pos(540,1400)\fs104}It finished {\c&H41A4D9&}the{\c&HE4EDF2&} job,
+Dialogue: 0,0:00:33.28,0:00:33.60,C,,0,0,0,,{\pos(540,1400)\fs104}It finished the {\c&H41A4D9&}job,{\c&HE4EDF2&}
+Dialogue: 0,0:00:33.60,0:00:33.93,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}but{\c&HE4EDF2&} Kodak was already
+Dialogue: 0,0:00:33.93,0:00:34.32,C,,0,0,0,,{\pos(540,1400)\fs96}but {\c&H41A4D9&}Kodak{\c&HE4EDF2&} was already
+Dialogue: 0,0:00:34.32,0:00:34.57,C,,0,0,0,,{\pos(540,1400)\fs96}but Kodak {\c&H41A4D9&}was{\c&HE4EDF2&} already
+Dialogue: 0,0:00:34.57,0:00:35.05,C,,0,0,0,,{\pos(540,1400)\fs96}but Kodak was {\c&H41A4D9&}already{\c&HE4EDF2&}
+Dialogue: 0,0:00:35.05,0:00:35.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}bleeding{\c&HE4EDF2&} by then.
+Dialogue: 0,0:00:35.56,0:00:35.72,C,,0,0,0,,{\pos(540,1400)\fs104}bleeding {\c&H41A4D9&}by{\c&HE4EDF2&} then.
+Dialogue: 0,0:00:35.72,0:00:36.09,C,,0,0,0,,{\pos(540,1400)\fs104}bleeding by {\c&H41A4D9&}then.{\c&HE4EDF2&}
+Dialogue: 0,0:00:36.55,0:00:36.98,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Suspect{\c&HE4EDF2&} number
+Dialogue: 0,0:00:36.98,0:00:37.24,C,,0,0,0,,{\pos(540,1400)\fs104}Suspect {\c&H41A4D9&}number{\c&HE4EDF2&}
+Dialogue: 0,0:00:37.24,0:00:37.61,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}three{\c&HE4EDF2&} is Kodak's
+Dialogue: 0,0:00:37.61,0:00:37.77,C,,0,0,0,,{\pos(540,1400)\fs104}three {\c&H41A4D9&}is{\c&HE4EDF2&} Kodak's
+Dialogue: 0,0:00:37.77,0:00:38.41,C,,0,0,0,,{\pos(540,1400)\fs104}three is {\c&H41A4D9&}Kodak's{\c&HE4EDF2&}
+Dialogue: 0,0:00:38.43,0:00:38.67,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}own{\c&HE4EDF2&} success.
+Dialogue: 0,0:00:38.67,0:00:39.37,C,,0,0,0,,{\pos(540,1400)\fs104}own {\c&H41A4D9&}success.{\c&HE4EDF2&}
+Dialogue: 0,0:00:39.85,0:00:39.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} the mid-seventies,
+Dialogue: 0,0:00:39.94,0:00:40.04,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}the{\c&HE4EDF2&} mid-seventies,
+Dialogue: 0,0:00:40.04,0:00:40.85,C,,0,0,0,,{\pos(540,1400)\fs104}In the {\c&H41A4D9&}mid-seventies,{\c&HE4EDF2&}
+Dialogue: 0,0:00:40.87,0:00:41.26,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Kodak{\c&HE4EDF2&} sold
+Dialogue: 0,0:00:41.26,0:00:41.52,C,,0,0,0,,{\pos(540,1400)\fs104}Kodak {\c&H41A4D9&}sold{\c&HE4EDF2&}
+Dialogue: 0,0:00:41.52,0:00:41.83,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}about{\c&HE4EDF2&} ninety
+Dialogue: 0,0:00:41.83,0:00:42.28,C,,0,0,0,,{\pos(540,1400)\fs104}about {\c&H41A4D9&}ninety{\c&HE4EDF2&}
+Dialogue: 0,0:00:42.28,0:00:42.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}percent{\c&HE4EDF2&} of the film
+Dialogue: 0,0:00:42.60,0:00:42.68,C,,0,0,0,,{\pos(540,1400)\fs104}percent {\c&H41A4D9&}of{\c&HE4EDF2&} the film
+Dialogue: 0,0:00:42.68,0:00:42.78,C,,0,0,0,,{\pos(540,1400)\fs104}percent of {\c&H41A4D9&}the{\c&HE4EDF2&} film
+Dialogue: 0,0:00:42.78,0:00:43.07,C,,0,0,0,,{\pos(540,1400)\fs104}percent of the {\c&H41A4D9&}film{\c&HE4EDF2&}
+Dialogue: 0,0:00:43.07,0:00:43.18,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} America.
+Dialogue: 0,0:00:43.18,0:00:43.79,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}America.{\c&HE4EDF2&}
+Dialogue: 0,0:00:44.17,0:00:44.43,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Every{\c&HE4EDF2&} roll meant
+Dialogue: 0,0:00:44.43,0:00:44.81,C,,0,0,0,,{\pos(540,1400)\fs104}Every {\c&H41A4D9&}roll{\c&HE4EDF2&} meant
+Dialogue: 0,0:00:44.81,0:00:45.02,C,,0,0,0,,{\pos(540,1400)\fs104}Every roll {\c&H41A4D9&}meant{\c&HE4EDF2&}
+Dialogue: 0,0:00:45.02,0:00:45.61,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}chemicals,{\c&HE4EDF2&}
+Dialogue: 0,0:00:45.61,0:00:46.03,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}paper{\c&HE4EDF2&} and printing,
+Dialogue: 0,0:00:46.03,0:00:46.16,C,,0,0,0,,{\pos(540,1400)\fs104}paper {\c&H41A4D9&}and{\c&HE4EDF2&} printing,
+Dialogue: 0,0:00:46.16,0:00:46.73,C,,0,0,0,,{\pos(540,1400)\fs104}paper and {\c&H41A4D9&}printing,{\c&HE4EDF2&}
+Dialogue: 0,0:00:46.81,0:00:46.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} the margins
+Dialogue: 0,0:00:46.94,0:00:47.08,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}the{\c&HE4EDF2&} margins
+Dialogue: 0,0:00:47.08,0:00:47.60,C,,0,0,0,,{\pos(540,1400)\fs104}and the {\c&H41A4D9&}margins{\c&HE4EDF2&}
+Dialogue: 0,0:00:47.60,0:00:47.89,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}were{\c&HE4EDF2&} enormous.
+Dialogue: 0,0:00:47.89,0:00:48.69,C,,0,0,0,,{\pos(540,1400)\fs104}were {\c&H41A4D9&}enormous.{\c&HE4EDF2&}
+Dialogue: 0,0:00:49.17,0:00:49.28,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} 1981,
+Dialogue: 0,0:00:49.28,0:00:50.15,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}1981,{\c&HE4EDF2&}
+Dialogue: 0,0:00:50.15,0:00:50.37,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}an{\c&HE4EDF2&} internal report
+Dialogue: 0,0:00:50.37,0:00:50.84,C,,0,0,0,,{\pos(540,1400)\fs104}an {\c&H41A4D9&}internal{\c&HE4EDF2&} report
+Dialogue: 0,0:00:50.84,0:00:51.25,C,,0,0,0,,{\pos(540,1400)\fs104}an internal {\c&H41A4D9&}report{\c&HE4EDF2&}
+Dialogue: 0,0:00:51.25,0:00:51.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}warned{\c&HE4EDF2&} that digital
+Dialogue: 0,0:00:51.60,0:00:51.83,C,,0,0,0,,{\pos(540,1400)\fs104}warned {\c&H41A4D9&}that{\c&HE4EDF2&} digital
+Dialogue: 0,0:00:51.83,0:00:52.26,C,,0,0,0,,{\pos(540,1400)\fs104}warned that {\c&H41A4D9&}digital{\c&HE4EDF2&}
+Dialogue: 0,0:00:52.26,0:00:52.46,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}would{\c&HE4EDF2&} replace film,
+Dialogue: 0,0:00:52.46,0:00:52.91,C,,0,0,0,,{\pos(540,1400)\fs104}would {\c&H41A4D9&}replace{\c&HE4EDF2&} film,
+Dialogue: 0,0:00:52.91,0:00:53.39,C,,0,0,0,,{\pos(540,1400)\fs104}would replace {\c&H41A4D9&}film,{\c&HE4EDF2&}
+Dialogue: 0,0:00:53.57,0:00:53.70,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} that Kodak had
+Dialogue: 0,0:00:53.70,0:00:53.89,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}that{\c&HE4EDF2&} Kodak had
+Dialogue: 0,0:00:53.89,0:00:54.41,C,,0,0,0,,{\pos(540,1400)\fs104}and that {\c&H41A4D9&}Kodak{\c&HE4EDF2&} had
+Dialogue: 0,0:00:54.41,0:00:54.60,C,,0,0,0,,{\pos(540,1400)\fs104}and that Kodak {\c&H41A4D9&}had{\c&HE4EDF2&}
+Dialogue: 0,0:00:54.60,0:00:54.85,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}about{\c&HE4EDF2&} ten years
+Dialogue: 0,0:00:54.85,0:00:55.17,C,,0,0,0,,{\pos(540,1400)\fs104}about {\c&H41A4D9&}ten{\c&HE4EDF2&} years
+Dialogue: 0,0:00:55.17,0:00:55.54,C,,0,0,0,,{\pos(540,1400)\fs104}about ten {\c&H41A4D9&}years{\c&HE4EDF2&}
+Dialogue: 0,0:00:55.54,0:00:55.64,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}to{\c&HE4EDF2&} get ready.
+Dialogue: 0,0:00:55.64,0:00:55.80,C,,0,0,0,,{\pos(540,1400)\fs104}to {\c&H41A4D9&}get{\c&HE4EDF2&} ready.
+Dialogue: 0,0:00:55.80,0:00:56.25,C,,0,0,0,,{\pos(540,1400)\fs104}to get {\c&H41A4D9&}ready.{\c&HE4EDF2&}
+Dialogue: 0,0:00:56.61,0:00:56.76,C,,0,0,0,,{\pos(540,1400)\fs88\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} company used those
+Dialogue: 0,0:00:56.76,0:00:57.23,C,,0,0,0,,{\pos(540,1400)\fs88}The {\c&H41A4D9&}company{\c&HE4EDF2&} used those
+Dialogue: 0,0:00:57.23,0:00:57.42,C,,0,0,0,,{\pos(540,1400)\fs88}The company {\c&H41A4D9&}used{\c&HE4EDF2&} those
+Dialogue: 0,0:00:57.42,0:00:57.66,C,,0,0,0,,{\pos(540,1400)\fs88}The company used {\c&H41A4D9&}those{\c&HE4EDF2&}
+Dialogue: 0,0:00:57.66,0:00:58.07,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}years{\c&HE4EDF2&} to protect film.
+Dialogue: 0,0:00:58.07,0:00:58.24,C,,0,0,0,,{\pos(540,1400)\fs104}years {\c&H41A4D9&}to{\c&HE4EDF2&} protect film.
+Dialogue: 0,0:00:58.24,0:00:58.89,C,,0,0,0,,{\pos(540,1400)\fs104}years to {\c&H41A4D9&}protect{\c&HE4EDF2&} film.
+Dialogue: 0,0:00:58.89,0:00:59.37,C,,0,0,0,,{\pos(540,1400)\fs104}years to protect {\c&H41A4D9&}film.{\c&HE4EDF2&}
+Dialogue: 0,0:00:59.81,0:00:59.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} verdict?
+Dialogue: 0,0:00:59.94,0:01:00.45,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}verdict?{\c&HE4EDF2&}
+Dialogue: 0,0:01:00.77,0:01:00.90,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} phone pulled
+Dialogue: 0,0:01:00.90,0:01:01.29,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}phone{\c&HE4EDF2&} pulled
+Dialogue: 0,0:01:01.29,0:01:01.56,C,,0,0,0,,{\pos(540,1400)\fs104}The phone {\c&H41A4D9&}pulled{\c&HE4EDF2&}
+Dialogue: 0,0:01:01.56,0:01:01.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} trigger.
+Dialogue: 0,0:01:01.68,0:01:02.17,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}trigger.{\c&HE4EDF2&}
+Dialogue: 0,0:01:02.43,0:01:02.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} the weapon
+Dialogue: 0,0:01:02.56,0:01:02.70,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}the{\c&HE4EDF2&} weapon
+Dialogue: 0,0:01:02.70,0:01:03.19,C,,0,0,0,,{\pos(540,1400)\fs104}But the {\c&H41A4D9&}weapon{\c&HE4EDF2&}
+Dialogue: 0,0:01:03.37,0:01:03.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}was{\c&HE4EDF2&} a business
+Dialogue: 0,0:01:03.56,0:01:03.66,C,,0,0,0,,{\pos(540,1400)\fs104}was {\c&H41A4D9&}a{\c&HE4EDF2&} business
+Dialogue: 0,0:01:03.66,0:01:04.10,C,,0,0,0,,{\pos(540,1400)\fs104}was a {\c&H41A4D9&}business{\c&HE4EDF2&}
+Dialogue: 0,0:01:04.10,0:01:04.41,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}so{\c&HE4EDF2&} profitable
+Dialogue: 0,0:01:04.41,0:01:05.02,C,,0,0,0,,{\pos(540,1400)\fs104}so {\c&H41A4D9&}profitable{\c&HE4EDF2&}
+Dialogue: 0,0:01:05.02,0:01:05.29,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}that{\c&HE4EDF2&} nobody
+Dialogue: 0,0:01:05.29,0:01:05.72,C,,0,0,0,,{\pos(540,1400)\fs104}that {\c&H41A4D9&}nobody{\c&HE4EDF2&}
+Dialogue: 0,0:01:05.72,0:01:06.23,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}inside{\c&HE4EDF2&} wanted
+Dialogue: 0,0:01:06.23,0:01:06.56,C,,0,0,0,,{\pos(540,1400)\fs104}inside {\c&H41A4D9&}wanted{\c&HE4EDF2&}
+Dialogue: 0,0:01:06.56,0:01:06.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}to{\c&HE4EDF2&} kill it first.
+Dialogue: 0,0:01:06.66,0:01:06.90,C,,0,0,0,,{\pos(540,1400)\fs104}to {\c&H41A4D9&}kill{\c&HE4EDF2&} it first.
+Dialogue: 0,0:01:06.90,0:01:07.02,C,,0,0,0,,{\pos(540,1400)\fs104}to kill {\c&H41A4D9&}it{\c&HE4EDF2&} first.
+Dialogue: 0,0:01:07.02,0:01:07.53,C,,0,0,0,,{\pos(540,1400)\fs104}to kill it {\c&H41A4D9&}first.{\c&HE4EDF2&}
+Dialogue: 0,0:01:07.95,0:01:08.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} full case
+Dialogue: 0,0:01:08.08,0:01:08.26,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}full{\c&HE4EDF2&} case
+Dialogue: 0,0:01:08.26,0:01:08.71,C,,0,0,0,,{\pos(540,1400)\fs104}The full {\c&H41A4D9&}case{\c&HE4EDF2&}
+Dialogue: 0,0:01:08.73,0:01:08.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} on the channel.
+Dialogue: 0,0:01:08.86,0:01:08.96,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}on{\c&HE4EDF2&} the channel.
+Dialogue: 0,0:01:08.96,0:01:09.06,C,,0,0,0,,{\pos(540,1400)\fs104}is on {\c&H41A4D9&}the{\c&HE4EDF2&} channel.
+Dialogue: 0,0:01:09.06,0:01:09.53,C,,0,0,0,,{\pos(540,1400)\fs104}is on the {\c&H41A4D9&}channel.{\c&HE4EDF2&}

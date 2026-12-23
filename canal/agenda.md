@@ -1,0 +1,19 @@
+# Agenda de publicação (atualizar a cada caso agendado)
+Horários (Brasília): longo 13:00 · Fatal Decision 15:00 · By the Numbers 19:00 · Myth vs Fact 22:00.
+Em UTC durante o horário padrão dos EUA (até 8/3/2027): 16:00, 18:00, 22:00 e 01:00 do dia seguinte.
+A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de Brasília, salvo decisão nova.
+
+| Data | Caso | Longo | Short 1 | Short 2 | Short 3 |
+|---|---|---|---|---|---|
+| 2026-12-18 | #001 Kodak | P1byFoe95ZM | eDzHHSrHwwI | D4r6K1AWZaA | 80BSrikToxo |
+| 2026-12-19 | #002 Blockbuster | 8NfBR8B1pQc | gyczAxA2ljU | BSAoY86GoLE | HxMhLGJn7m0 |
+| 2026-12-20 | #003 Nokia | L5tOSWl6sjc | OIKJhEtksWw | ocmYrNkCutY | BZfboRrfeU0 |
+| 2026-12-21 | #004 Red Lobster | zo9d9RXYB9A | q46kYeb7r-o (Who Killed It?) | nRV2n3WlxeE (What Would You Do?) | 9edQipMZ-oQ (Then vs Now) |
+| 2026-12-22 | #005 Enron | -RvtN-ydQQE | GX0rvPM17to (Fatal Decision) | iqB9-AV7iAM (By the Numbers) | 0U_IPoO8T50 (Myth vs Fact) |
+| 2026-12-23 | #006 23andMe | 19YD_PJ18pQ | BBbeEy4xzJI (Who Killed It?) | m5q7nbgpAiU (What Would You Do?) | ey54h2CbDyo (Then vs Now) |
+| 2026-12-24 | #007 BlackBerry | DDCdQatGoJU | dbwozb1RuTA (Fatal Decision) | fblscqdX3GA (By the Numbers) | DLfqskpdMko (Myth vs Fact) |
+| 2026-12-25 | shorts do #001 Kodak | — | G527OIhpyZg (Who Killed It?) | QMR0lV8LSpw (What Would You Do?) | Qa7IB3WaoCM (Then vs Now) |
+
+Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
+Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.
+Versões com defeito de 25/12 (2YKsNsQ9-lk, HMB1TbkPRyo, H6aWmEgqexM) estão privadas e sem agendamento: não reagendar.

@@ -1,0 +1,73 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,64,&H00E4EDF2,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,3,14,0,2,70,70,470,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.73,C,,0,0,0,,23andMe once held the
+Dialogue: 0,0:00:01.77,0:00:02.72,C,,0,0,0,,DNA of more than
+Dialogue: 0,0:00:02.76,0:00:03.93,C,,0,0,0,,fifteen million
+Dialogue: 0,0:00:03.97,0:00:05.13,C,,0,0,0,,people, and was worth
+Dialogue: 0,0:00:05.17,0:00:06.57,C,,0,0,0,,around six billion
+Dialogue: 0,0:00:06.61,0:00:07.42,C,,0,0,0,,dollars.
+Dialogue: 0,0:00:07.46,0:00:09.09,C,,0,0,0,,In 2025, it filed for
+Dialogue: 0,0:00:09.13,0:00:10.17,C,,0,0,0,,bankruptcy.
+Dialogue: 0,0:00:10.21,0:00:11.63,C,,0,0,0,,So who killed it?
+Dialogue: 0,0:00:11.98,0:00:13.10,C,,0,0,0,,Suspect number one:
+Dialogue: 0,0:00:13.14,0:00:14.11,C,,0,0,0,,the hackers.
+Dialogue: 0,0:00:14.15,0:00:15.56,C,,0,0,0,,In 2023, attackers
+Dialogue: 0,0:00:15.60,0:00:16.59,C,,0,0,0,,reused stolen
+Dialogue: 0,0:00:16.63,0:00:17.97,C,,0,0,0,,passwords, got into
+Dialogue: 0,0:00:18.01,0:00:19.03,C,,0,0,0,,customer accounts, and
+Dialogue: 0,0:00:19.07,0:00:19.86,C,,0,0,0,,exposed data from
+Dialogue: 0,0:00:19.90,0:00:21.07,C,,0,0,0,,about six point nine
+Dialogue: 0,0:00:21.11,0:00:22.48,C,,0,0,0,,million people.
+Dialogue: 0,0:00:22.54,0:00:24.16,C,,0,0,0,,That shattered trust.
+Dialogue: 0,0:00:24.20,0:00:24.84,C,,0,0,0,,But the company was
+Dialogue: 0,0:00:24.88,0:00:25.87,C,,0,0,0,,already losing money
+Dialogue: 0,0:00:25.91,0:00:27.29,C,,0,0,0,,long before that.
+Dialogue: 0,0:00:27.47,0:00:28.60,C,,0,0,0,,Suspect number two:
+Dialogue: 0,0:00:28.64,0:00:29.61,C,,0,0,0,,the regulators.
+Dialogue: 0,0:00:29.65,0:00:30.94,C,,0,0,0,,In 2013, the FDA
+Dialogue: 0,0:00:30.98,0:00:32.43,C,,0,0,0,,ordered 23andMe to
+Dialogue: 0,0:00:32.47,0:00:33.45,C,,0,0,0,,stop marketing its
+Dialogue: 0,0:00:33.49,0:00:34.49,C,,0,0,0,,health test.
+Dialogue: 0,0:00:34.53,0:00:35.37,C,,0,0,0,,That hurt for years,
+Dialogue: 0,0:00:35.41,0:00:35.91,C,,0,0,0,,but the company
+Dialogue: 0,0:00:35.95,0:00:36.90,C,,0,0,0,,recovered and won
+Dialogue: 0,0:00:36.94,0:00:37.99,C,,0,0,0,,approvals.
+Dialogue: 0,0:00:38.09,0:00:39.21,C,,0,0,0,,Suspect number three:
+Dialogue: 0,0:00:39.25,0:00:40.16,C,,0,0,0,,Wall Street.
+Dialogue: 0,0:00:40.20,0:00:40.75,C,,0,0,0,,The company went
+Dialogue: 0,0:00:40.79,0:00:41.84,C,,0,0,0,,public through a SPAC
+Dialogue: 0,0:00:41.88,0:00:43.43,C,,0,0,0,,in 2021, at the peak
+Dialogue: 0,0:00:43.47,0:00:44.61,C,,0,0,0,,of a bubble, and when
+Dialogue: 0,0:00:44.65,0:00:45.50,C,,0,0,0,,the bubble burst, the
+Dialogue: 0,0:00:45.54,0:00:46.95,C,,0,0,0,,stock fell below one
+Dialogue: 0,0:00:46.99,0:00:48.04,C,,0,0,0,,dollar.
+Dialogue: 0,0:00:48.11,0:00:49.25,C,,0,0,0,,Painful, but not the
+Dialogue: 0,0:00:49.29,0:00:50.34,C,,0,0,0,,root cause.
+Dialogue: 0,0:00:50.46,0:00:51.48,C,,0,0,0,,The real culprit is
+Dialogue: 0,0:00:51.52,0:00:53.10,C,,0,0,0,,the product itself.
+Dialogue: 0,0:00:53.25,0:00:53.94,C,,0,0,0,,Your DNA never
+Dialogue: 0,0:00:53.98,0:00:55.15,C,,0,0,0,,changes, so almost
+Dialogue: 0,0:00:55.19,0:00:56.16,C,,0,0,0,,everyone buys a test
+Dialogue: 0,0:00:56.20,0:00:57.82,C,,0,0,0,,once and never again.
+Dialogue: 0,0:00:57.96,0:00:58.90,C,,0,0,0,,23andMe built a
+Dialogue: 0,0:00:58.94,0:00:59.77,C,,0,0,0,,company that needed
+Dialogue: 0,0:00:59.81,0:01:00.69,C,,0,0,0,,customers to keep
+Dialogue: 0,0:01:00.73,0:01:01.64,C,,0,0,0,,paying, around a
+Dialogue: 0,0:01:01.68,0:01:02.62,C,,0,0,0,,product they only
+Dialogue: 0,0:01:02.66,0:01:04.56,C,,0,0,0,,needed one time.
+Dialogue: 0,0:01:04.76,0:01:05.52,C,,0,0,0,,Everything else just
+Dialogue: 0,0:01:05.56,0:01:06.62,C,,0,0,0,,sped up the ending.
+Dialogue: 0,0:01:06.66,0:01:07.33,C,,0,0,0,,The hackers, the
+Dialogue: 0,0:01:07.37,0:01:08.22,C,,0,0,0,,regulators and Wall
+Dialogue: 0,0:01:08.26,0:01:09.42,C,,0,0,0,,Street only pushed a
+Dialogue: 0,0:01:09.46,0:01:10.28,C,,0,0,0,,company that was
+Dialogue: 0,0:01:10.32,0:01:11.15,C,,0,0,0,,already standing at
+Dialogue: 0,0:01:11.19,0:01:12.05,C,,0,0,0,,the edge.
+Dialogue: 0,0:01:12.09,0:01:12.61,C,,0,0,0,,Full case on the
+Dialogue: 0,0:01:12.65,0:01:13.70,C,,0,0,0,,channel.

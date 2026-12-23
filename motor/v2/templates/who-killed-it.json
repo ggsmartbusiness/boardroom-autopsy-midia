@@ -1,0 +1,81 @@
+{
+ "titulo": "<título>",
+ "quadro": "Who Killed It?",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "<veredito>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "<foto forte>",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "gancho": "<*palavra* do gancho>"
+  },
+  {
+   "em": "<suspeitos>",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Suspects",
+    "itens": [
+     {
+      "texto": "<1>",
+      "em": "<frase 1>"
+     },
+     {
+      "texto": "<2>",
+      "em": "<frase 2>"
+     }
+    ]
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "<suspeito 1>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "legenda": [
+    "<Suspect #1>",
+    "<quem>"
+   ]
+  },
+  {
+   "em": "<detalhe>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "detalhe",
+   "camera": "aproxima",
+   "transicao": "corte"
+  },
+  {
+   "em": "<suspeito 2>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "deslizar",
+   "legenda": [
+    "<Suspect #2>",
+    "<quem>"
+   ]
+  },
+  {
+   "em": "<veredito>",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "<o *culpado*>"
+   },
+   "transicao": "flash"
+  }
+ ]
+}

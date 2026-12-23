@@ -1,0 +1,9 @@
+{"titulo": "Kodak invented its own killer", "quadro": "Teste do motor", "tipo": "teste",
+ "trilha": ["investigations"], "viradas": ["When it went"], "respiro": 0.7,
+ "cenas": [
+  {"em": "inicio", "tipo": "foto", "imagem": "towernight", "quadro": "medio", "camera": "soco", "foco": [0.5, 0.3], "cor": true, "gancho": "Kodak invented its own *killer*"},
+  {"em": "It built one", "tipo": "foto", "imagem": "sasson", "quadro": "geral", "camera": "direita", "transicao": "deslizar", "legenda": ["1975", "First digital camera (drawing)"]},
+  {"em": "but stuck", "tipo": "foto", "imagem": "films", "quadro": "close", "camera": "aproxima", "transicao": "corte", "cor": true},
+  {"em": "In 1988", "tipo": "anima", "modelo": "numero", "dados": {"valor": 145300, "olho": "1988", "rotulo": "Kodak workers", "em": "it had"}, "fundo": "tower25", "transicao": "zoom"},
+  {"em": "When it went", "tipo": "anima", "modelo": "barras", "transicao": "flash", "dados": {"titulo": "Kodak's workforce", "itens": [{"rotulo": "1988", "valor": 145300, "t": 0.05}, {"rotulo": "2012", "valor": 18800, "em": "fewer than"}], "fonte": "Source: AP, January 2012"}}
+ ]}

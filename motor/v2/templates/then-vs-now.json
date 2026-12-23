@@ -1,0 +1,80 @@
+{
+ "titulo": "<título>",
+ "quadro": "Then vs Now",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "<hoje>"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "<auge>",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "gancho": "<*THEN*...>"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Then",
+     "valor": "<x>",
+     "nota": "<nota>"
+    },
+    "b": {
+     "rotulo": "Now",
+     "valor": "<y>",
+     "nota": "<nota>",
+     "em": "<frase>"
+    }
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "<ano>",
+      "texto": "<fato>"
+     },
+     {
+      "ano": "<ano>",
+      "texto": "<fato>",
+      "em": "<frase>"
+     }
+    ]
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "<hoje>",
+   "tipo": "foto",
+   "imagem": "<foto hoje>",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}
