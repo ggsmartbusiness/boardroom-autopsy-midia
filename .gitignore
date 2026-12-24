@@ -29,3 +29,4 @@ videos/**/imagens/*.jpg
 videos/**/imagens/*.png
 videos/**/videos/*
 videos/**/renders/*
+videos/**/storyboard/storyboard_*.jpg
