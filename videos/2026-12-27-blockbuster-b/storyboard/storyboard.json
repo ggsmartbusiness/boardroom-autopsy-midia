@@ -1,0 +1,382 @@
+{
+ "titulo": "Would you kill Blockbuster's late fees?",
+ "tipo": "short",
+ "quadro": "What Would You Do?",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "In January 2005"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "anc4",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ],
+   "gancho": "Would you kill an *$800 million* fee?"
+  },
+  {
+   "em": "eight hundred million dollars?",
+   "tipo": "foto",
+   "imagem": "anc2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "Would you kill an *$800 million* fee?"
+  },
+  {
+   "em": "It's the end of",
+   "tipo": "foto",
+   "imagem": "fair",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "legenda": [
+    "End of 2004",
+    "You run Blockbuster"
+   ]
+  },
+  {
+   "em": "Customers can't",
+   "tipo": "foto",
+   "imagem": "anc3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "And a rival",
+   "tipo": "foto",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "Netflix",
+    "No late fees"
+   ]
+  },
+  {
+   "em": "But in the year",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Late fees, 2000",
+    "valor": 800,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "collected in one year",
+    "em": "about eight hundred"
+   },
+   "transicao": "zoom",
+   "fundo": "anc2"
+  },
+  {
+   "em": "So you have two",
+   "tipo": "foto",
+   "imagem": "minn",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "em": "Option one",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Option 1",
+    "itens": [
+     {
+      "texto": "Keep the fees"
+     },
+     {
+      "texto": "Protect the money",
+      "em": "protect the money"
+     },
+     {
+      "texto": "Live with complaints",
+      "em": "and live with"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "anc1"
+  },
+  {
+   "em": "Option two",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Option 2",
+    "itens": [
+     {
+      "texto": "Drop the fees"
+     },
+     {
+      "texto": "Lose a fortune",
+      "em": "lose a fortune"
+     },
+     {
+      "texto": "Hope they come back",
+      "em": "and hope that"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "bint"
+  },
+  {
+   "em": "Take a second",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "What would *you* do?"
+   },
+   "transicao": "flash",
+   "fundo": "anc3"
+  },
+  {
+   "em": "Here's what Blockbuster",
+   "tipo": "foto",
+   "imagem": "ancs",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "em": "In January 2005",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "January 2005",
+    "titulo": "No more late fees"
+   },
+   "transicao": "flash",
+   "fundo": "fair",
+   "som": "impacto"
+  },
+  {
+   "em": "But there was a catch",
+   "tipo": "foto",
+   "imagem": "anc2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "If you kept",
+   "tipo": "foto",
+   "imagem": "bint",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "em": "more than seven days",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The catch",
+    "itens": [
+     {
+      "texto": "7+ days late"
+     },
+     {
+      "texto": "Pay for the movie",
+      "em": "you were charged"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "fundo": "bint"
+  },
+  {
+   "em": "Bring it back",
+   "tipo": "foto",
+   "imagem": "anc1",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "and you got that",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Back within 30 days",
+    "itens": [
+     {
+      "texto": "Refund"
+     },
+     {
+      "texto": "minus $1.25 or more",
+      "em": "minus a restocking"
+     }
+    ]
+   },
+   "transicao": "corte",
+   "fundo": "anc3"
+  },
+  {
+   "em": "Forty-seven states",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 47,
+    "rotulo": "states went after the ads",
+    "em": "Forty-seven"
+   },
+   "transicao": "cortina",
+   "fundo": "anc4"
+  },
+  {
+   "em": "and said that customers",
+   "tipo": "foto",
+   "imagem": "anc1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Blockbuster settled",
+   "tipo": "foto",
+   "imagem": "anc4",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "March 2005",
+    "No admission of wrongdoing"
+   ]
+  },
+  {
+   "em": "It paid about",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 630000,
+    "prefixo": "$",
+    "rotulo": "paid to the states",
+    "em": "six hundred and thirty"
+   },
+   "transicao": "zoom",
+   "fundo": "ancs"
+  },
+  {
+   "em": "and some customers got",
+   "tipo": "foto",
+   "imagem": "bint",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "So it gave up",
+   "tipo": "foto",
+   "imagem": "minn",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "em": "and it still got",
+   "tipo": "foto",
+   "imagem": "fair",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "em": "Less than six",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "September 2010",
+    "Bankruptcy"
+   ]
+  },
+  {
+   "em": "Blockbuster was bankrupt",
+   "tipo": "foto",
+   "imagem": "closed",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "So, would you",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Would you have *dropped* them?"
+   },
+   "transicao": "zoom",
+   "fundo": "anc2"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bext",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}

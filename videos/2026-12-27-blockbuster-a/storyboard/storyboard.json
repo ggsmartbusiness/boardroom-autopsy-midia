@@ -1,0 +1,481 @@
+{
+ "titulo": "Who really killed Blockbuster?",
+ "tipo": "short",
+ "quadro": "Who Killed It?",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "Suspect number four"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "gancho": "Who *killed* Blockbuster?"
+  },
+  {
+   "em": "Most people point",
+   "tipo": "foto",
+   "imagem": "hast",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ],
+   "legenda": [
+    "Reed Hastings",
+    "Netflix co-founder"
+   ]
+  },
+  {
+   "em": "but there are four",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Four suspects",
+    "itens": [
+     {
+      "texto": "Netflix"
+     },
+     {
+      "texto": "Redbox"
+     },
+     {
+      "texto": "The boardroom"
+     },
+     {
+      "texto": "???"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "fundo": "closed"
+  },
+  {
+   "em": "Suspect number one",
+   "tipo": "foto",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "Suspect #1",
+    "Netflix"
+   ]
+  },
+  {
+   "em": "In 2000, it offered",
+   "tipo": "foto",
+   "imagem": "rand",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "legenda": [
+    "Marc Randolph",
+    "Netflix co-founder"
+   ]
+  },
+  {
+   "em": "for fifty million",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 50,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "the price Netflix asked, 2000",
+    "em": "fifty million"
+   },
+   "transicao": "zoom",
+   "fundo": "nflx"
+  },
+  {
+   "em": "Blockbuster said no",
+   "tipo": "foto",
+   "imagem": "ancs",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "em": "That hurt later",
+   "tipo": "foto",
+   "imagem": "nf2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "But in the spring",
+   "tipo": "foto",
+   "imagem": "nflx",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ],
+   "legenda": [
+    "Spring 2007",
+    "Los Gatos, California"
+   ]
+  },
+  {
+   "em": "Fifty-five thousand",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 55000,
+    "prefixo": "-",
+    "rotulo": "Netflix subscribers, Q2 2007",
+    "cor": "red",
+    "em": "Fifty-five thousand"
+   },
+   "transicao": "zoom",
+   "fundo": "env"
+  },
+  {
+   "em": "while Blockbuster's online",
+   "tipo": "foto",
+   "imagem": "anc4",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "em": "Suspect number two",
+   "tipo": "foto",
+   "imagem": "red1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "Suspect #2",
+    "Redbox"
+   ]
+  },
+  {
+   "em": "By 2010, it had",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 25000,
+    "sufixo": "+",
+    "rotulo": "Redbox kiosks, 2010",
+    "em": "twenty-five thousand"
+   },
+   "transicao": "zoom",
+   "fundo": "red3"
+  },
+  {
+   "em": "A kiosk doesn't",
+   "tipo": "foto",
+   "imagem": "red5",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "and it doesn't need",
+   "tipo": "foto",
+   "imagem": "red2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "Suspect number three",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "Suspect #3",
+    "The boardroom"
+   ]
+  },
+  {
+   "em": "The investor Carl",
+   "tipo": "foto",
+   "imagem": "icahn",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "legenda": [
+    "Carl Icahn",
+    "Investor (1980s photo)"
+   ]
+  },
+  {
+   "em": "fought with the chief",
+   "tipo": "foto",
+   "imagem": "ant",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "legenda": [
+    "John Antioco",
+    "CEO (2022 photo)"
+   ]
+  },
+  {
+   "em": "over strategy and",
+   "tipo": "foto",
+   "imagem": "icahn",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "em": "Antioco left in",
+   "tipo": "foto",
+   "imagem": "ant",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "em": "and the new boss",
+   "tipo": "foto",
+   "imagem": "anc1",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "Suspect number four",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Suspect #4: *the debt*",
+    "rotulo": "the one almost nobody mentions"
+   },
+   "transicao": "flash",
+   "fundo": "closed",
+   "som": "impacto"
+  },
+  {
+   "em": "In 2004, Blockbuster was",
+   "tipo": "foto",
+   "imagem": "minn",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "2004",
+    "Leaving Viacom"
+   ]
+  },
+  {
+   "em": "On the way out",
+   "tipo": "foto",
+   "imagem": "fair",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "of about nine hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 905,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "special dividend, 2004",
+    "em": "nine hundred and five"
+   },
+   "transicao": "cortina",
+   "fundo": "minn"
+  },
+  {
+   "em": "and it financed",
+   "tipo": "foto",
+   "imagem": "ancs",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "More than eighty",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*80%+* of it for Viacom"
+   },
+   "transicao": "zoom",
+   "fundo": "anc1"
+  },
+  {
+   "em": "So Blockbuster went",
+   "tipo": "foto",
+   "imagem": "anc3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true
+  },
+  {
+   "em": "already owing",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "In September 2010",
+   "tipo": "foto",
+   "imagem": "closed",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "September 2010",
+    "Bankruptcy"
+   ]
+  },
+  {
+   "em": "with about one point",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.46,
+    "casas": 2,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "in debts listed",
+    "cor": "red",
+    "em": "one point four six"
+   },
+   "transicao": "zoom",
+   "fundo": "closed"
+  },
+  {
+   "em": "Our verdict",
+   "tipo": "foto",
+   "imagem": "fair",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "em": "Netflix and Redbox threw",
+   "tipo": "foto",
+   "imagem": "red3",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "But the debt",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The *debt* held its arms",
+    "rotulo": "our verdict"
+   },
+   "transicao": "flash",
+   "fundo": "closed",
+   "som": "impacto"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bext",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}

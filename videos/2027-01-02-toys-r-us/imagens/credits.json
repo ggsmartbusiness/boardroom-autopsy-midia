@@ -1,0 +1,350 @@
+{
+ "cl1": {
+  "file": "Toys \"R\" Us Store Closing 01.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_01.jpg"
+ },
+ "cl2": {
+  "file": "Toys \"R\" Us Store Closing 02.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_02.jpg"
+ },
+ "cl3": {
+  "file": "Toys \"R\" Us Store Closing 03.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_03.jpg"
+ },
+ "cl4": {
+  "file": "Toys \"R\" Us Store Closing 04.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_04.jpg"
+ },
+ "cl5": {
+  "file": "Toys \"R\" Us Store Closing 05.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_05.jpg"
+ },
+ "cl6": {
+  "file": "Toys \"R\" Us Store Closing 06.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_06.jpg"
+ },
+ "cl7": {
+  "file": "Toys \"R\" Us Store Closing 07.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_07.jpg"
+ },
+ "cl8": {
+  "file": "Toys \"R\" Us Store Closing 08.jpg",
+  "license": "CC BY 2.0",
+  "author": "Talor Berthelson",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_08.jpg"
+ },
+ "kash": {
+  "file": "George H. W. Bush at the Grand Opening Ceremony of Toys R Us Kashihara, Nara, Japan 19920107.jpg",
+  "license": "CC BY 4.0",
+  "author": "外務省大臣官房儀典官室",
+  "page": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_at_the_Grand_Opening_Ceremony_of_Toys_R_Us_Kashihara,_Nara,_Japan_19920107.jpg"
+ },
+ "geo65": {
+  "file": "Geoffrey the Giraffe (1965).jpg",
+  "license": "Public domain",
+  "author": "Toys “R” Us",
+  "page": "https://commons.wikimedia.org/wiki/File:Geoffrey_the_Giraffe_(1965).jpg"
+ },
+ "ts05a": {
+  "file": "Toys \"R\" Us Times Square 2005 A.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Joris van Rooden",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Times_Square_2005_A.jpg"
+ },
+ "ts05b": {
+  "file": "Toys \"R\" Us Times Square 2005 B.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Joris van Rooden",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Times_Square_2005_B.jpg"
+ },
+ "ts05c": {
+  "file": "Toys \"R\" Us Times Square 2005 C.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Joris van Rooden",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Times_Square_2005_C.jpg"
+ },
+ "whl1": {
+  "file": "Toys 'R' Us Ferris Wheel (2120024404).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Mack Male from Edmonton, AB, Canada",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_'R'_Us_Ferris_Wheel_(2120024404).jpg"
+ },
+ "whl2": {
+  "file": "Toys-R-Us Ferris Wheel (8502427998).jpg",
+  "license": "CC BY 2.0",
+  "author": "Eden, Janine and Jim from New York City",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys-R-Us_Ferris_Wheel_(8502427998).jpg"
+ },
+ "ts05d": {
+  "file": "Toys'R'Us store in Time Square, NYC 2005.jpg",
+  "license": "Public domain",
+  "author": "No machine-readable author provided. Mdanser assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys'R'Us_store_in_Time_Square,_NYC_2005.jpg"
+ },
+ "tsout": {
+  "file": "Times Square from outside Toys R Us 1.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Andy C",
+  "page": "https://commons.wikimedia.org/wiki/File:Times_Square_from_outside_Toys_R_Us_1.JPG"
+ },
+ "esb": {
+  "file": "Empire State Building @ Toys R Us (926874562).jpg",
+  "license": "CC BY 2.0",
+  "author": "Rob Young from United Kingdom",
+  "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_@_Toys_R_Us_(926874562).jpg"
+ },
+ "ts18": {
+  "file": "Toys \"R\" Us store in Times Square.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "A.sostika",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_store_in_Times_Square.jpg"
+ },
+ "ts18b": {
+  "file": "42nd St Bway 7th Av td 22 - Goodbye Toys \"R\" Us.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tdorante10",
+  "page": "https://commons.wikimedia.org/wiki/File:42nd_St_Bway_7th_Av_td_22_-_Goodbye_Toys_\"R\"_Us.jpg"
+ },
+ "ts21": {
+  "file": "Toys \"R\" Us at Times Square-20210829.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Shwangtianyuan",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_at_Times_Square-20210829.jpg"
+ },
+ "miami": {
+  "file": "Toys R Us, South Miami, FL.jpg",
+  "license": "CC BY 2.0",
+  "author": "Phillip Pessar",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us,_South_Miami,_FL.jpg"
+ },
+ "vald": {
+  "file": "Toys R Us, Valdosta.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Michael Rivera",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Valdosta.JPG"
+ },
+ "hial": {
+  "file": "Toys R Us Hialeah Florida Closing Sale (26581532387).jpg",
+  "license": "CC BY 2.0",
+  "author": "Phillip Pessar from Miami, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Hialeah_Florida_Closing_Sale_(26581532387).jpg"
+ },
+ "mode": {
+  "file": "Toys R Us Modesto Closing.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "TaurusEmerald",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Modesto_Closing.jpg"
+ },
+ "flor": {
+  "file": "Toys R Us in Florida.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Otisfrog",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_in_Florida.JPG"
+ },
+ "moms": {
+  "file": "Toys R Us Reserved Parking for Expectant Moms Sign (14635916057).jpg",
+  "license": "CC BY 2.0",
+  "author": "Mike Mozart from Funny YouTube, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Reserved_Parking_for_Expectant_Moms_Sign_(14635916057).jpg"
+ },
+ "colu": {
+  "file": "Toys \"R\" Us going out of business (41835792004).jpg",
+  "license": "CC0",
+  "author": "Dan Keck from Ohio",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_going_out_of_business_(41835792004).jpg"
+ },
+ "wins": {
+  "file": "Abandoned Toys R Us in Winston-Salem, NC.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Breawycker",
+  "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Toys_R_Us_in_Winston-Salem,_NC.jpg"
+ },
+ "wate": {
+  "file": "Toys R Us, Waterbury, CT.jpg",
+  "license": "CC BY 4.0",
+  "author": "JJBers",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Waterbury,_CT.jpg"
+ },
+ "manc": {
+  "file": "Toys R Us, Manchester, CT.jpg",
+  "license": "CC BY 4.0",
+  "author": "JJBers",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Manchester,_CT.jpg"
+ },
+ "whar": {
+  "file": "Toys R Us (West Hartford, Connecticut) (26397112529).jpg",
+  "license": "CC BY 2.0",
+  "author": "JJBers from Willimantic, Connecticut, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_(West_Hartford,_Connecticut)_(26397112529).jpg"
+ },
+ "dubl": {
+  "file": "Toys R Us Dublin, OH 1 (33198500990).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Mike Kalasnik from Unionville, CT, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Dublin,_OH_1_(33198500990).jpg"
+ },
+ "miff": {
+  "file": "Toys R Us West Mifflin, PA (33198501100).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Mike Kalasnik from Unionville, CT, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_West_Mifflin,_PA_(33198501100).jpg"
+ },
+ "cant": {
+  "file": "Former Toys “R” Us; Canton OH.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Larry Hachucka",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_Toys_“R”_Us;_Canton_OH.jpg"
+ },
+ "bens": {
+  "file": "Abandoned Toys \"R\" Us-Babies \"R\" Us, Bensonhurst, Brooklyn, NY.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "NewYorker1999",
+  "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Toys_\"R\"_Us-Babies_\"R\"_Us,_Bensonhurst,_Brooklyn,_NY.jpg"
+ },
+ "bab1": {
+  "file": "Gateway Bklyn South 26 - Babies \"R\" Us.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tdorante10",
+  "page": "https://commons.wikimedia.org/wiki/File:Gateway_Bklyn_South_26_-_Babies_\"R\"_Us.jpg"
+ },
+ "bab2": {
+  "file": "Canon camera in Babies \"R\" Us.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Delicje",
+  "page": "https://commons.wikimedia.org/wiki/File:Canon_camera_in_Babies_\"R\"_Us.jpg"
+ },
+ "king": {
+  "file": "Closing Toys R Us in Kingstowne.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Ser_Amantio_di_Nicolao",
+  "page": "https://commons.wikimedia.org/wiki/File:Closing_Toys_R_Us_in_Kingstowne.jpg"
+ },
+ "monr": {
+  "file": "Abandoned Toys ‘R’ Us in Monroe LA 02.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Timothy Holdiness",
+  "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Toys_‘R’_Us_in_Monroe_LA_02.jpg"
+ },
+ "macp": {
+  "file": "Toys R Us department in Macy's Center City Philadelphia.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Keizers",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_department_in_Macy's_Center_City_Philadelphia.jpg"
+ },
+ "macs": {
+  "file": "Toys R Us - December 2022 - Sarah Stierch.jpg",
+  "license": "CC BY 4.0",
+  "author": "Missvain",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_-_December_2022_-_Sarah_Stierch.jpg"
+ },
+ "denv": {
+  "file": "Toys \"R\" Us store at Denver Premium Outlets 2026-06-26.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Xnatedawgx",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_store_at_Denver_Premium_Outlets_2026-06-26.jpg"
+ },
+ "dfw": {
+  "file": "Toys \"R\" Us store at Dallas Fort Worth International Airport.jpg",
+  "license": "CC0",
+  "author": "Roc0ast3r",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_store_at_Dallas_Fort_Worth_International_Airport.jpg"
+ },
+ "whi1": {
+  "file": "Toys R Us Store in Whitby, March 9 2026 (01).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dillan Payne",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Store_in_Whitby,_March_9_2026_(01).jpg"
+ },
+ "whi2": {
+  "file": "Toys R Us Store in Whitby, August 22 2026 (01).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dillan Payne",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Store_in_Whitby,_August_22_2026_(01).jpg"
+ },
+ "akit": {
+  "file": "Toys R Us Akita.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "掬茶",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_Akita.jpg"
+ },
+ "yok1": {
+  "file": "NEX Yokosuka Toys R Us Grand Opening (10031594).jpg",
+  "license": "Public domain",
+  "author": "U.S. Navy photo by Petty Officer 2nd Class Quinton Lee",
+  "page": "https://commons.wikimedia.org/wiki/File:NEX_Yokosuka_Toys_R_Us_Grand_Opening_(10031594).jpg"
+ },
+ "yok2": {
+  "file": "NEX Yokosuka Toys R Us Grand Opening (10031600).jpg",
+  "license": "Public domain",
+  "author": "U.S. Navy photo by Petty Officer 2nd Class Quinton Lee",
+  "page": "https://commons.wikimedia.org/wiki/File:NEX_Yokosuka_Toys_R_Us_Grand_Opening_(10031600).jpg"
+ },
+ "kaiz": {
+  "file": "DCM Kaizuka shop & Toys\"R\"Us Kaizuka shop.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tokumeigakarinoaoshima",
+  "page": "https://commons.wikimedia.org/wiki/File:DCM_Kaizuka_shop_&_Toys\"R\"Us_Kaizuka_shop.jpg"
+ },
+ "singa": {
+  "file": "Toys R Us sg.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Terence Ong",
+  "page": "https://commons.wikimedia.org/wiki/File:Toys_R_Us_sg.JPG"
+ },
+ "krav": {
+  "file": "Henry Kravis 2016.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Christopher Michel",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Kravis_2016.jpg"
+ },
+ "bran": {
+  "file": "David Brandon.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Cbl62",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Brandon.JPG"
+ },
+ "mc1": {
+  "file": "Toy department display at R. H. Macy and Company 8d23925v.jpg",
+  "license": "Public domain",
+  "author": "Marjory Collins",
+  "page": "https://commons.wikimedia.org/wiki/File:Toy_department_display_at_R._H._Macy_and_Company_8d23925v.jpg"
+ },
+ "mc2": {
+  "file": "Toy department display at R. H. Macy and Company 8d23926v.jpg",
+  "license": "Public domain",
+  "author": "Marjory Collins",
+  "page": "https://commons.wikimedia.org/wiki/File:Toy_department_display_at_R._H._Macy_and_Company_8d23926v.jpg"
+ },
+ "mc3": {
+  "file": "Trying a hobby horse in the toy department at R. H. Macy 8d23929v.jpg",
+  "license": "Public domain",
+  "author": "Marjory Collins",
+  "page": "https://commons.wikimedia.org/wiki/File:Trying_a_hobby_horse_in_the_toy_department_at_R._H._Macy_8d23929v.jpg"
+ },
+ "rich": {
+  "file": "Richmond Federal Appeals Court and skyline VA1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Acroterion",
+  "page": "https://commons.wikimedia.org/wiki/File:Richmond_Federal_Appeals_Court_and_skyline_VA1.jpg"
+ },
+ "amz00": {
+  "file": "Amazon summer party 2000.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_summer_party_2000.jpg"
+ }
+}

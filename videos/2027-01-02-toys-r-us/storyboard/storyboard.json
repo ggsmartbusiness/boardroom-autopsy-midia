@@ -1,0 +1,93 @@
+{
+ "titulo": "<título>",
+ "quadro": "Longo semanal",
+ "trilha": [
+  "covert-affair",
+  "investigations",
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  {
+   "bloco": "c1",
+   "em": "<pergunta central>"
+  }
+ ],
+ "fecho": 1.2,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "<foto forte>",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "gancho": "<*palavra* do gancho>",
+   "bloco": "c1"
+  },
+  {
+   "em": "<auge>",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "rotulo": "<rótulo>"
+   },
+   "transicao": "zoom",
+   "fundo": "<foto>"
+  },
+  {
+   "em": "<queda>",
+   "tipo": "anima",
+   "modelo": "linha",
+   "dados": {
+    "titulo": "<título>",
+    "pontos": [
+     [
+      2000,
+      10
+     ],
+     [
+      2010,
+      2
+     ]
+    ],
+    "fonte": "Source: <fonte>"
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "<pergunta central>",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "<a *pergunta*?>"
+   },
+   "transicao": "flash"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Chapter 1",
+    "titulo": "<título>"
+   },
+   "transicao": "zoom",
+   "som": "impacto",
+   "bloco": "c2"
+  },
+  {
+   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "<foto>",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "legenda": [
+    "<ano>",
+    "<lugar>"
+   ]
+  }
+ ],
+ "tipo": "longo"
+}

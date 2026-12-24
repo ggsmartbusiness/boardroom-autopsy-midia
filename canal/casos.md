@@ -15,7 +15,7 @@ Casos recentes: confirmar na web o estado atual da empresa antes de escrever (po
 | 007 | BlackBerry | O celular dos presidentes que riu do iPhone | Tech that died | clássico |
 | 008 | Builder.ai | A startup de "IA" apoiada pela Microsoft que quebrou (2025) | Frauds | recente |
 | 009 | Toys"R"Us | Morta por uma compra alavancada | Retail wrecks | clássico |
-| 010 | Spirit Airlines | A aérea low-cost que entrou em falência duas vezes | Fallen giants | recente |
+| 010 | Spirit Airlines | A aérea low-cost que entrou em falência duas vezes e parou de voar em 02/05/2026 | Fallen giants | recente |
 | 011 | Theranos | US$ 9 bi com um exame de sangue que não existia | Frauds | clássico |
 | 012 | Joann | 82 anos de tecido e linha, todas as lojas fechadas (2025) | Retail wrecks | recente |
 | 013 | WeWork | De US$ 47 bi à falência | Startup implosions | clássico |

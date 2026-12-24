@@ -1,0 +1,405 @@
+{
+ "titulo": "Blockbuster, then vs now",
+ "tipo": "short",
+ "quadro": "Then vs Now",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "But here is the strange"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "ancs",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.72,
+    0.5
+   ],
+   "gancho": "9,000 stores. *Now one.*"
+  },
+  {
+   "em": "Now it has one",
+   "tipo": "foto",
+   "imagem": "bend1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "gancho": "9,000 stores. *Now one.*"
+  },
+  {
+   "em": "Then: it's 2004",
+   "tipo": "foto",
+   "imagem": "fair",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true,
+   "legenda": [
+    "THEN",
+    "2004"
+   ]
+  },
+  {
+   "em": "takes in around",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "sales in a year",
+    "em": "six billion"
+   },
+   "transicao": "zoom",
+   "fundo": "anc1"
+  },
+  {
+   "em": "Now: there's a",
+   "tipo": "foto",
+   "imagem": "bext",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "NOW",
+    "Bend, Oregon"
+   ]
+  },
+  {
+   "em": "and it isn't run",
+   "tipo": "foto",
+   "imagem": "bend5",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "em": "It's a locally",
+   "tipo": "foto",
+   "imagem": "lawn",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "Then: forget to",
+   "tipo": "foto",
+   "imagem": "anc2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "THEN",
+    "Late fees"
+   ]
+  },
+  {
+   "em": "In the year 2000, Blockbuster",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Late fees, 2000",
+    "valor": 800,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "collected in one year",
+    "cor": "red",
+    "em": "eight hundred million"
+   },
+   "transicao": "zoom",
+   "fundo": "anc3"
+  },
+  {
+   "em": "Now: people travel",
+   "tipo": "foto",
+   "imagem": "bend6",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "legenda": [
+    "NOW",
+    "A tourist stop"
+   ]
+  },
+  {
+   "em": "just to walk",
+   "tipo": "foto",
+   "imagem": "bint",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "buy a T-shirt",
+   "tipo": "foto",
+   "imagem": "bend3",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "and take a picture",
+   "tipo": "foto",
+   "imagem": "bend4",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "em": "Then: a small",
+   "tipo": "foto",
+   "imagem": "rand",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "legenda": [
+    "THEN",
+    "Netflix, 2000"
+   ]
+  },
+  {
+   "em": "offered to sell",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Asking price",
+     "valor": "$50M",
+     "nota": "Netflix, 2000"
+    },
+    "b": {
+     "rotulo": "Answer",
+     "valor": "No",
+     "nota": "from Blockbuster",
+     "em": "Blockbuster said"
+    }
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "Now: Netflix has",
+   "tipo": "foto",
+   "imagem": "nf2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "legenda": [
+    "NOW",
+    "Los Gatos, California"
+   ]
+  },
+  {
+   "em": "three hundred and twenty-five",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 325,
+    "sufixo": "M+",
+    "rotulo": "paid memberships",
+    "em": "three hundred and twenty-five"
+   },
+   "transicao": "zoom",
+   "fundo": "nflx"
+  },
+  {
+   "em": "and it took in",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 45,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "Netflix revenue, 2025",
+    "em": "forty-five billion"
+   },
+   "transicao": "corte",
+   "fundo": "nf2"
+  },
+  {
+   "em": "In 2020, the last",
+   "tipo": "foto",
+   "imagem": "bint",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "legenda": [
+    "September 2020",
+    "Listed on Airbnb"
+   ]
+  },
+  {
+   "em": "for three nights",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 4,
+    "prefixo": "$",
+    "rotulo": "a night, for three nights",
+    "em": "four dollars"
+   },
+   "transicao": "zoom",
+   "fundo": "bint"
+  },
+  {
+   "em": "But here is the",
+   "tipo": "foto",
+   "imagem": "bend1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.4
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Netflix stopped mailing",
+   "tipo": "foto",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "September 2023",
+    "Last DVDs mailed"
+   ]
+  },
+  {
+   "em": "Redbox, with its",
+   "tipo": "foto",
+   "imagem": "red3",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "shut down in",
+   "tipo": "foto",
+   "imagem": "red4",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "2024",
+    "Redbox closing notice"
+   ]
+  },
+  {
+   "em": "And that store",
+   "tipo": "foto",
+   "imagem": "bend2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "em": "is still renting",
+   "tipo": "foto",
+   "imagem": "bint",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "em": "The giant is",
+   "tipo": "foto",
+   "imagem": "closed",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "and so are the discs",
+   "tipo": "foto",
+   "imagem": "red5",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "One small shop",
+   "tipo": "foto",
+   "imagem": "bend6",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bext",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  }
+ ]
+}

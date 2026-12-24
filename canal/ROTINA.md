@@ -43,6 +43,8 @@ Vídeos já agendados não são refeitos.
   Desde 23/12 à noite o motor v2 já limita em 0.7 e grava a 320k (testado nos 3 áudios do Red Lobster: pico de -2,6 dB ou menos); a receita acima fica só para emergência. No longo o AAC ainda estalou em 5 pontos (+0,6 dB com o mix limpo): resolvido com `-aac_pns 0 -aac_tns 0`, já no motor; na emergência, usar também essas duas opções. O longo de 21 min levou ~45 min da voz pronta até o MP4.
   (2) A 1ª cena do short deve ser `foto` com `gancho`: uma `anima` abre com o texto ainda invisível no 1º quadro.
 
+- **Aprendido em 24/12:** (1) só subir o short depois de olhar `renders/quadros_*.jpg`; rosto em `geral` no 9x16 pede `foco` no centro do rosto. (2) Deixar em `imagens/credits.json` só as fotos usadas: com todas, a descrição passa do limite de 5.000 bytes do YouTube.
+
 ## Regras do canal (não negociáveis)
 - **Só entra o que dá para provar** (pedido da pessoa, 23/12): todo fato com fonte, acusação sempre atribuída e com a negativa, nada de suposição sobre intenção; aspas na tela só com o texto literal confirmado (senão, "summary"); rosto de pessoa comum nunca em cena de acusação.
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
