@@ -1,93 +1,8122 @@
 {
- "titulo": "<título>",
+ "titulo": "What Happened to Toys R Us? (It Wasn't Just Amazon)",
+ "tipo": "longo",
  "quadro": "Longo semanal",
  "trilha": [
   "covert-affair",
   "investigations",
-  "rising-tide-faster"
+  "rising-tide-faster",
+  "immersed"
  ],
  "viradas": [
   {
-   "bloco": "c1",
-   "em": "<pergunta central>"
+   "bloco": "c4",
+   "em": "It was Walmart"
+  },
+  {
+   "bloco": "c6",
+   "em": "And buyers came"
+  },
+  {
+   "bloco": "c7",
+   "em": "Now the real numbers"
+  },
+  {
+   "bloco": "c9",
+   "em": "On September eighteenth"
+  },
+  {
+   "bloco": "c10",
+   "em": "On March fourteenth"
+  },
+  {
+   "bloco": "end",
+   "em": "So here's our verdict"
   }
  ],
+ "pausas": {
+  "c1": 0.35,
+  "c2": 0.35,
+  "c3": 0.35,
+  "c4": 0.35,
+  "c5": 0.35,
+  "c6": 0.35,
+  "c7": 0.35,
+  "c8": 0.35,
+  "c9": 0.35,
+  "c10": 0.35,
+  "c11": 0.35,
+  "end": 0.35
+ },
  "fecho": 1.2,
  "cenas": [
   {
-   "em": "inicio",
    "tipo": "foto",
-   "imagem": "<foto forte>",
-   "quadro": "medio",
-   "camera": "soco",
+   "imagem": "whar",
+   "gancho": "Amazon *paid them* $51 million",
+   "quadro": "geral",
+   "camera": "aproxima",
    "transicao": "corte",
-   "gancho": "<*palavra* do gancho>",
-   "bloco": "c1"
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "h0",
+   "em": "inicio"
   },
   {
-   "em": "<auge>",
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "h0",
+   "em": "That's right. Amazon paid"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pater",
+   "legenda": [
+    "2009",
+    "After years in court"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "h0",
+   "em": "It was in 2009"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "h0",
+   "em": "and the toy store came"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Bankrupt*",
+    "rotulo": "2017"
+   },
+   "fundo": "cl1",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "h0",
+   "em": "But eight years later"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "miami",
+   "legenda": [
+    "2018",
+    "South Miami, Florida"
+   ],
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.42
+   ],
+   "bloco": "h0",
+   "em": "And less than a year"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "its big American"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "monr",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "h0",
+   "em": "So what happened"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "h0",
+   "em": "Ask around"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Amazon?",
+    "rotulo": "the answer most people give"
+   },
+   "fundo": "abox2",
+   "transicao": "zoom",
+   "bloco": "h0",
+   "em": "Amazon. And Amazon is"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "so is Walmart"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "h0",
+   "em": "But there's another number"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "In a single year"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 400,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "interest in a single year",
+    "cor": "red",
+    "em": "four hundred"
+   },
+   "fundo": "d1",
+   "transicao": "deslizar",
+   "bloco": "h0",
+   "em": "Toys R Us was paying"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*$1 million+* a day",
+    "rotulo": "just in interest"
+   },
+   "fundo": "d80",
+   "transicao": "corte",
+   "bloco": "h0",
+   "em": "That's more than a million"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl7",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "before it bought"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl6",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "or fixed one broken"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "h0",
+   "em": "Where did that bill"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "Who signed it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl5",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "And who was left holding"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Case #009",
+    "itens": [
+     {
+      "texto": "Ten objects"
+     },
+     {
+      "texto": "One verdict"
+     }
+    ]
+   },
+   "fundo": "yok1",
+   "transicao": "cortina",
+   "bloco": "h0",
+   "em": "We're going to open"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "objects. A crib"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05a",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.4
+   ],
+   "bloco": "h0",
+   "em": "A backwards letter"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "detalhe",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "h0",
+   "em": "A pair of scissors"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "h0",
+   "em": "A Barbie"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "A contract"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whl1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "A Ferris wheel"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "wheel. A bill"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "domi",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "bloco": "h0",
+   "em": "A domino"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl3",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "h0",
+   "em": "An empty shelf"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "h0",
+   "em": "And one envelope"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hial",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "bloco": "h0",
+   "em": "Each one is a piece"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "And the last piece"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "denv",
+   "legenda": [
+    "2026",
+    "Denver Premium Outlets"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "because this past Christmas"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "denv",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "h0",
+   "em": "you could walk"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 1 of 10",
+    "titulo": "The crib"
+   },
+   "fundo": "crib",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c1",
+   "em": "The first object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "capb",
+   "legenda": [
+    "1948",
+    "Washington, D.C."
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c1",
+   "em": "In 1948"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc3",
+   "legenda": [
+    "1940s",
+    "Department store, New York"
+   ],
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ],
+   "bloco": "c1",
+   "em": "opened a store"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Children's *Bargain Town*",
+    "rotulo": "Charles Lazarus's first store, 1948"
+   },
+   "fundo": "crib2",
+   "transicao": "zoom",
+   "bloco": "c1",
+   "em": "He called it Children's"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "and it sold baby"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nurs",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c1",
+   "em": "The timing was good"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nurs",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c1",
+   "em": "families were growing"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "and all those babies"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "c1",
+   "em": "But think about how"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Bought *once*",
+    "rotulo": "and then they're done"
+   },
+   "fundo": "crib",
+   "transicao": "corte",
+   "bloco": "c1",
+   "em": "Parents buy one"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib2",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "When the next baby"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc1",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "Lazarus noticed"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "kept coming back"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "bloco": "c1",
+   "em": "They were asking"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dept",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "Toys break"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dept",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "Children get bored"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c1",
+   "em": "And there's a birthday"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "So during the nineteen-fifties"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "1957",
+    "rotulo": "the first store with only toys",
+    "em": "1957"
+   },
+   "fundo": "wool",
+   "transicao": "flash",
+   "bloco": "c1",
+   "em": "and in 1957 he"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "rock",
+   "legenda": [
+    "Rockville, Maryland",
+    "A local ad from the 1950s"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "It was in Rockville"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "c1",
+   "em": "And he gave it a name"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hial",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "bloco": "c1",
+   "em": "Toys R Us, with the R"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 2 of 10",
+    "titulo": "The backwards R"
+   },
+   "fundo": "ts05a",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c1",
+   "em": "That's our second"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "eaton",
+   "legenda": [
+    "1938",
+    "A toy department, Montreal"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "Think about what"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "eaton",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "It was often a small"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc2",
+   "legenda": [
+    "1940s",
+    "Macy's toy department"
+   ],
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "or a corner"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sup1",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "Lazarus built something"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "There were carts"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "long aisles and"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c1",
+   "em": "and the idea was"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Every toy. *Every day.*",
+    "rotulo": "the promise"
+   },
+   "fundo": "singa",
+   "transicao": "zoom",
+   "bloco": "c1",
+   "em": "Whatever toy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c1",
+   "em": "And it would have it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c1",
+   "em": "That was the promise"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c1",
+   "em": "Keep it in mind"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "bloco": "c1",
+   "em": "it's exactly the promise"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c1",
+   "em": "But first, the young"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "It had to survive *its own parent*"
+   },
+   "fundo": "cl5",
+   "transicao": "corte",
+   "bloco": "c1",
+   "em": "It had to survive its"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "c1",
+   "em": "And this is a part"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c1",
+   "em": "Toys R Us had already"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "1974",
+      "texto": "The first bankruptcy"
+     },
+     {
+      "ano": "2017",
+      "texto": "The famous one",
+      "em": "the famous"
+     }
+    ]
+   },
+   "fundo": "rich",
+   "transicao": "zoom",
+   "bloco": "c1",
+   "em": "long before the famous"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "1966",
+    "titulo": "The parent company"
+   },
+   "fundo": "mc1",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c2",
+   "em": "In 1966"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c2",
+   "em": "sold his toy stores"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 7.5,
+    "prefixo": "$",
+    "sufixo": "M",
+    "casas": 1,
+    "rotulo": "cash, for the toy stores",
+    "em": "seven and a half"
+   },
+   "fundo": "d1",
+   "transicao": "deslizar",
+   "bloco": "c2",
+   "em": "for seven and a half"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Discount *department stores*",
+    "rotulo": "Interstate's main business"
+   },
+   "fundo": "eaton",
+   "transicao": "corte",
+   "bloco": "c2",
+   "em": "Interstate ran"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c2",
+   "em": "Lazarus stayed on"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dept",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "and he kept running"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Toy stores",
+     "valor": "Growing",
+     "nota": "the healthy part"
+    },
+    "b": {
+     "rotulo": "Interstate's other stores",
+     "valor": "Struggling",
+     "nota": "the discount chain",
+     "em": "For the rest"
+    }
+   },
+   "fundo": "eaton",
+   "transicao": "zoom",
+   "bloco": "c2",
+   "em": "For the toy stores, things"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "legenda": [
+    "1974",
+    "Interstate goes bankrupt"
+   ],
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c2",
+   "em": "In 1974, Interstate"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 51,
+    "rotulo": "Toys R Us stores, 1974",
+    "em": "fifty-one"
+   },
+   "fundo": "flor",
+   "transicao": "corte",
+   "bloco": "c2",
+   "em": "At that moment"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c2",
+   "em": "Now, imagine that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c2",
+   "em": "You have a failing"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c2",
+   "em": "with one healthy part"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c2",
+   "em": "What do you do"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Protect *the healthy part*"
+   },
+   "fundo": "yok2",
+   "transicao": "zoom",
+   "bloco": "c2",
+   "em": "You protect"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "While the case went on"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cant",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c2",
+   "em": "The discount stores"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wate",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c2",
+   "em": "And in 1978, what came"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc2",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "was a very different"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Out of bankruptcy, 1978",
+    "itens": [
+     {
+      "texto": "63 toy stores"
+     },
+     {
+      "texto": "10 department stores",
+      "em": "ten traditional"
+     }
+    ]
+   },
+   "fundo": "wool",
+   "transicao": "deslizar",
+   "bloco": "c2",
+   "em": "It had sixty-three"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c2",
+   "em": "and a new name for"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hial",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "bloco": "c2",
+   "em": "Toys R Us, Incorporated"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Charles Lazarus, *CEO*",
+    "rotulo": "president and chief executive, 1978"
+   },
+   "fundo": "geo65",
+   "transicao": "corte",
+   "bloco": "c2",
+   "em": "Charles Lazarus was"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "c2",
+   "em": "So here's a small lesson"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Bankruptcy isn't always *the end*"
+   },
+   "fundo": "rich",
+   "transicao": "zoom",
+   "bloco": "c2",
+   "em": "A bankruptcy isn't"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "In the nineteen-seventies, it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cant",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c2",
+   "em": "The sick part came"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c2",
+   "em": "and the healthy part lived"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl3",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c2",
+   "em": "The question is"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "and who gets to decide"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "miff",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c2",
+   "em": "After 1978"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.3,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "sales, 1983",
+    "em": "one point three"
+   },
+   "fundo": "yok2",
+   "transicao": "zoom",
+   "bloco": "c2",
+   "em": "In 1983"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "singa",
+   "legenda": [
+    "Singapore",
+    "Among the first stores abroad, 1984"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "In 1984, it opened"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whi1",
+   "legenda": [
+    "Canada",
+    "Whitby, Ontario (2026 photo)"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "in Canada and"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "1984",
+      "texto": "Canada and Singapore"
+     },
+     {
+      "ano": "1985",
+      "texto": "Five stores in the UK",
+      "em": "five in the"
+     }
+    ]
+   },
+   "fundo": "singa",
+   "transicao": "deslizar",
+   "bloco": "c2",
+   "em": "A year later, it opened"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "king",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "One analyst later"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*#1* in American toys",
+    "rotulo": "for at least fifteen years, one analyst estimated"
+   },
+   "fundo": "ts05d",
+   "transicao": "flash",
+   "bloco": "c2",
+   "em": "that it had been"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kaiz",
+   "legenda": [
+    "Japan",
+    "A Toys R Us near Osaka"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c2",
+   "em": "But its most famous"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "And the man holding"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c2",
+   "em": "was the President"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 3 of 10",
+    "titulo": "The scissors"
+   },
+   "fundo": "kash",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c3",
+   "em": "The third object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "legenda": [
+    "January 7, 1992",
+    "Kashihara, Japan"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "On January seventh"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "akit",
+   "legenda": [
+    "Japan",
+    "Toys R Us in Akita"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "in Kashihara, a city"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "akit",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "It was for a toy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "And the guest"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "George H. W. *Bush*",
+    "rotulo": "President of the United States"
+   },
+   "fundo": "whs",
+   "transicao": "zoom",
+   "bloco": "c3",
+   "em": "the President of the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "That's a real photograph"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "But why would a"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whs",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "He explained it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kaiz",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "He said it was"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A *first* for Japan",
+    "rotulo": "a large American discount store, in Bush's words that day (summary)"
+   },
+   "fundo": "akit",
+   "transicao": "deslizar",
+   "bloco": "c3",
+   "em": "that a large American"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "detalhe",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "Toys R Us had done"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kaiz",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "that already knew"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mcj",
+   "legenda": [
+    "The partner",
+    "McDonald's Japan"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.6
+   ],
+   "bloco": "c3",
+   "em": "McDonald's Japan"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kaiz",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "and its first store"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cap",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c3",
+   "em": "So this wasn't only"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "It was about trade"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "biggest economies"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whs",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "and the example"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "akit",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "was a toy store"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05d",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "bloco": "c3",
+   "em": "If you wanted to choose"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "when Toys R Us looked"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What it had",
+    "itens": [
+     {
+      "texto": "The stores"
+     },
+     {
+      "texto": "The name",
+      "em": "it had the name"
+     },
+     {
+      "texto": "The giraffe",
+      "em": "and it had a cartoon"
+     }
+    ]
+   },
+   "fundo": "whar",
+   "transicao": "corte",
+   "bloco": "c3",
+   "em": "It had the stores"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok1",
+   "legenda": [
+    "Geoffrey",
+    "The giraffe"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "called Geoffrey"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "c3",
+   "em": "Two years later"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*1994*",
+    "rotulo": "Charles Lazarus steps down as CEO"
+   },
+   "fundo": "wool",
+   "transicao": "deslizar",
+   "bloco": "c3",
+   "em": "Charles Lazarus stepped"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc3",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ],
+   "bloco": "c3",
+   "em": "He'd built the company"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 40,
+    "sufixo": "+",
+    "rotulo": "years building it",
+    "em": "four decades"
+   },
+   "fundo": "geo65",
+   "transicao": "corte",
+   "bloco": "c3",
+   "em": "over more than four"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "But the company he left"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "quadro": "detalhe",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "that was hard to see"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "singa",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c3",
+   "em": "For years, its great"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "It had more toys"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "zoom",
+   "cor": true,
+   "bloco": "c3",
+   "em": "But what happens when"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Only the *best-sellers*",
+    "rotulo": "and cheaper than you can sell them"
+   },
+   "fundo": "wmt",
+   "transicao": "flash",
+   "bloco": "c3",
+   "em": "What happens when they"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c3",
+   "em": "and they're willing"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c3",
+   "em": "for less than you can"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 4 of 10",
+    "titulo": "The Barbie"
+   },
+   "fundo": "bar1",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c4",
+   "em": "The fourth object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar1",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c4",
+   "em": "She stands here"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "bar3",
+   "legenda": [
+    "1964",
+    "A Barbie designer at work"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.35
+   ],
+   "bloco": "c4",
+   "em": "that every store wants"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "because everybody asks"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sams",
+   "legenda": [
+    "The 1990s",
+    "The warehouse clubs"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "deslizar",
+   "cor": true,
+   "bloco": "c4",
+   "em": "And in the nineties"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cost",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "The warehouse club"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cost",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "Places where you paid"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "and got low prices"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar2",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "Including toys"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ftc",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "bloco": "c4",
+   "em": "And according to"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ftc2",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "Toys R Us did something"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ftc2",
+   "legenda": [
+    "1996",
+    "Federal Trade Commission"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "In 1996, the Federal"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c4",
+   "em": "It said that Toys R Us"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The *giant buyer*",
+    "rotulo": "the FTC's complaint, 1996 (summary)"
+   },
+   "fundo": "ftc",
+   "transicao": "corte",
+   "bloco": "c4",
+   "em": "used its power as"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sams",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "to get toy manufacturers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar1",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c4",
+   "em": "the same toys they"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "matt",
+   "legenda": [
+    "Mattel",
+    "El Segundo, California"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "bloco": "c4",
+   "em": "Mattel, the company"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "matt2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "was one of the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ftc",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "flash",
+   "cor": true,
+   "bloco": "c4",
+   "em": "In 1998, the Commission"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "ORDERED TO STOP",
+    "rotulo": "FTC ruling, 1998"
+   },
+   "fundo": "ftc2",
+   "transicao": "corte",
+   "bloco": "c4",
+   "em": "and it ordered"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c4",
+   "em": "Toys R Us said that it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cost",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "because the clubs"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsout",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "on its advertising"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c4",
+   "em": "It appealed"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "1996",
+      "texto": "FTC complaint"
+     },
+     {
+      "ano": "1998",
+      "texto": "FTC rules against it"
+     },
+     {
+      "ano": "2000",
+      "texto": "Appeals court upholds",
+      "em": "a federal court of appeals"
+     }
+    ]
+   },
+   "fundo": "ftc",
+   "transicao": "deslizar",
+   "bloco": "c4",
+   "em": "and in the year 2000"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sams",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "c4",
+   "em": "So look at the calendar"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cost",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "While the company was"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "a much bigger rival"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "It was Walmart"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm1",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "A store like Walmart"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "It sells food"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "clothes, tires"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "So before Christmas"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Sold at a *loss*?",
+    "rotulo": "the full cart makes up for it"
+   },
+   "fundo": "wmt",
+   "transicao": "corte",
+   "bloco": "c4",
+   "em": "for almost nothing"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cost",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "because the parent"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "leaves with a full cart"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c4",
+   "em": "For a store that only"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "singa",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c4",
+   "em": "there's no shampoo"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "In 1997, according"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c4",
+   "em": "Toys R Us still led"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Toys R Us",
+     "valor": "18.3%",
+     "nota": "of the US toy market"
+    },
+    "b": {
+     "rotulo": "Walmart",
+     "valor": "16.3%",
+     "nota": "1997",
+     "em": "Walmart had sixteen"
+    }
+   },
+   "fundo": "wmt",
+   "transicao": "zoom",
+   "bloco": "c4",
+   "em": "with eighteen point"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm2",
+   "legenda": [
+    "Virginia, 2003",
+    "A Walmart Supercenter going up"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "But one year later"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Walmart",
+     "valor": "17.4%",
+     "nota": "1998",
+     "em": "seventeen point"
+    },
+    "b": {
+     "rotulo": "Toys R Us",
+     "valor": "16.8%",
+     "nota": "1998",
+     "em": "and Toys R Us had sixteen"
+    }
+   },
+   "fundo": "wm1",
+   "transicao": "flash",
+   "bloco": "c4",
+   "em": "Walmart had seventeen"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wate",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c4",
+   "em": "It was the first time"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c4",
+   "em": "that Toys R Us wasn't"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "1998",
+    "rotulo": "the year it lost first place",
+    "cor": "red",
+    "em": "1998. Amazon"
+   },
+   "fundo": "manc",
+   "transicao": "cortina",
+   "bloco": "c4",
+   "em": "Now notice the date"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "amz00",
+   "legenda": [
+    "Amazon staff",
+    "Summer party, 2000"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c4",
+   "em": "Amazon was four"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "c4",
+   "em": "and it had only just"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bezo",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "bloco": "c4",
+   "em": "So the company that took"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "wasn't Amazon at all"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm1",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "c4",
+   "em": "It was a store with"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c4",
+   "em": "just like its own"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "c4",
+   "em": "But the internet"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "c4",
+   "em": "and Toys R Us was about"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c4",
+   "em": "in the history of"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 5 of 10",
+    "titulo": "The contract"
+   },
+   "fundo": "sign",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c5",
+   "em": "The fifth object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "It starts with a very"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "legenda": [
+    "1999",
+    "Toysrus.com is new"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "In 1999, Toysrus.com"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "zoom",
+   "cor": true,
+   "bloco": "c5",
+   "em": "It was too many"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "December 21, 1999",
+    "rotulo": "four days before Christmas"
+   },
+   "fundo": "yok1",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "c5",
+   "em": "On December twenty-first"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "telling them that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dept",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "If you have children"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib2",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "you know what that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ftc",
+   "legenda": [
+    "July 2000",
+    "Federal Trade Commission"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "The following July"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.5,
+    "prefixo": "$",
+    "sufixo": "M",
+    "casas": 1,
+    "rotulo": "paid in total by seven online retailers",
+    "em": "one and a half"
+   },
+   "fundo": "ftc2",
+   "transicao": "deslizar",
+   "bloco": "c5",
+   "em": "that seven online"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "truck",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.7
+   ],
+   "bloco": "c5",
+   "em": "over that season's"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "Toysrus.com was one"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "c5",
+   "em": "After that Christmas"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "truck",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.7
+   ],
+   "bloco": "c5",
+   "em": "who knew how to ship"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A *ten-year* partnership",
+    "rotulo": "Toys R Us + Amazon, August 2000"
+   },
+   "fundo": "sign",
+   "transicao": "zoom",
+   "som": "impacto",
+   "bloco": "c5",
+   "em": "And in August 2000"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "amz00",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c5",
+   "em": "Listen to that again"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05d",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "bloco": "c5",
+   "em": "one of the biggest"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox2",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "c5",
+   "em": "handed its website"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "If you typed in"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c5",
+   "em": "you were sent to"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Toys R Us",
+     "valor": "The toys",
+     "nota": "chose and bought them"
+    },
+    "b": {
+     "rotulo": "Amazon",
+     "valor": "The site",
+     "nota": "and shipped the boxes",
+     "em": "Amazon ran"
+    }
+   },
+   "fundo": "abox",
+   "transicao": "corte",
+   "bloco": "c5",
+   "em": "Toys R Us chose"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c5",
+   "em": "In return, Toys R Us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "in several categories"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bezo",
+   "legenda": [
+    "Jeff Bezos",
+    "Amazon founder, 2005"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "bloco": "c5",
+   "em": "At the time, it made"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c5",
+   "em": "One side knew toys"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "c5",
+   "em": "and the other side"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "c5",
+   "em": "But then Amazon let"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bens",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "and Toys R Us said"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "2004: *it sued*"
+   },
+   "fundo": "pater",
+   "transicao": "corte",
+   "som": "impacto",
+   "bloco": "c5",
+   "em": "In 2004, it sued"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh2",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c5",
+   "em": "It said that thousands"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "c5",
+   "em": "were being sold by"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "on the very same"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bezo",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "bloco": "c5",
+   "em": "Amazon answered that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "hadn't kept enough"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c5",
+   "em": "and it filed a claim"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pater",
+   "legenda": [
+    "2006",
+    "New Jersey"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "In 2006, a judge"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c5",
+   "em": "sided with the toy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "pater",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "The appeals went on"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 51,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "Amazon pays Toys R Us, June 2009",
+    "em": "fifty-one"
+   },
+   "fundo": "abox",
+   "transicao": "flash",
+   "bloco": "c5",
+   "em": "And in June 2009"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "c5",
+   "em": "That's the payment"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c5",
+   "em": "So Toys R Us won"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*What* did it win?"
+   },
+   "fundo": "cl4",
+   "transicao": "zoom",
+   "bloco": "c5",
+   "em": "But what did it win"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "c5",
+   "em": "It had spent the first"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c5",
+   "em": "sending its own"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl6",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c5",
+   "em": "When the partnership"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "it had to run its own"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bezo",
+   "legenda": [
+    "July 2006",
+    "Amazon opens its own toy store"
+   ],
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "bloco": "c5",
+   "em": "And in July 2006"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "c5",
+   "em": "against its old"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "king",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "Years later, an analyst"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Below par",
+    "fonte": "Neil Saunders, GlobalData, on the website (summary)",
+    "destaque": "Below par"
+   },
+   "fundo": "cl4",
+   "transicao": "deslizar",
+   "bloco": "c5",
+   "em": "described the Toys R Us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "c5",
+   "em": "So yes, Amazon hurt"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "2006",
+    "rotulo": "hold on to that year",
+    "em": "2006, when"
+   },
+   "fundo": "manc",
+   "transicao": "zoom",
+   "bloco": "c5",
+   "em": "But hold on to that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c5",
+   "em": "Because by then"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c5",
+   "em": "It had new owners"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 6 of 10",
+    "titulo": "The Ferris wheel"
+   },
+   "fundo": "whl1",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c6",
+   "em": "The sixth object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05b",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "It was sixty feet"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05d",
+   "legenda": [
+    "November 2001",
+    "Times Square, New York"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "bloco": "c6",
+   "em": "In November 2001"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsout",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c6",
+   "em": "opened a flagship"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 110000,
+    "rotulo": "square feet of toys"
+   },
+   "fundo": "ts05a",
+   "transicao": "deslizar",
+   "bloco": "c6",
+   "em": "A hundred and ten"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "whl2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "There was the wheel"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "there was a life-size"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "esb",
+   "legenda": [
+    "Times Square store",
+    "A toy-brick Empire State"
+   ],
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "and there was a moving"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whl1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "If you were a kid"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05a",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "maybe you remember"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "This was one answer"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Walmart",
+     "valor": "Cheaper",
+     "nota": "always"
+    },
+    "b": {
+     "rotulo": "Toys R Us",
+     "valor": "More fun",
+     "nota": "was the answer",
+     "em": "then you have"
+    }
+   },
+   "fundo": "whl1",
+   "transicao": "zoom",
+   "bloco": "c6",
+   "em": "If they can always"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05a",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "But a Ferris wheel"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "miff",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "doesn't fix hundreds"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bab1",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c6",
+   "em": "in ordinary parking"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c6",
+   "em": "In the fiscal year"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 11.1,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "sales, fiscal 2004",
+    "em": "eleven point one"
+   },
+   "fundo": "wate",
+   "transicao": "corte",
+   "bloco": "c6",
+   "em": "the company sold eleven"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bab2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "bloco": "c6",
+   "em": "of toys, baby products"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "That's an enormous"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*-2%*",
+    "rotulo": "against the year before"
+   },
+   "fundo": "wate",
+   "transicao": "zoom",
+   "bloco": "c6",
+   "em": "It was also two percent"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c6",
+   "em": "The company was already"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "It had started what's"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Strategic *review*",
+    "rotulo": "meaning: everything is on the table"
+   },
+   "fundo": "sign",
+   "transicao": "corte",
+   "bloco": "c6",
+   "em": "which is a polite"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "And buyers came"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "legenda": [
+    "March 17, 2005",
+    "The deal is signed"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c6",
+   "em": "On March seventeenth"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 26.75,
+    "prefixo": "$",
+    "casas": 2,
+    "rotulo": "a share: the offer",
+    "em": "twenty-six"
+   },
+   "fundo": "nyse",
+   "transicao": "deslizar",
+   "bloco": "c6",
+   "em": "agreed to be sold"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "When the review began",
+     "valor": "$12",
+     "nota": "a share, about"
+    },
+    "b": {
+     "rotulo": "The offer",
+     "valor": "$26.75",
+     "nota": "a share"
+    }
+   },
+   "fundo": "nyse",
+   "transicao": "corte",
+   "bloco": "c6",
+   "em": "When the review began"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "So put yourself"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c6",
+   "em": "Somebody is offering"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c6",
+   "em": "What would you say"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 98,
+    "sufixo": "%",
+    "rotulo": "of the shares that voted said yes",
+    "em": "ninety-eight"
+   },
+   "fundo": "nyse2",
+   "transicao": "zoom",
+   "bloco": "c6",
+   "em": "About ninety-eight"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6.6,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "plus the existing debt",
+    "olho": "The price",
+    "em": "six point six"
+   },
+   "fundo": "wst",
+   "transicao": "flash",
+   "bloco": "c6",
+   "em": "The price was six"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "plus the debt that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c6",
+   "em": "And the buyers were"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The three buyers",
+    "itens": [
+     {
+      "texto": "Bain Capital"
+     },
+     {
+      "texto": "KKR",
+      "em": "KKR, two"
+     },
+     {
+      "texto": "Vornado",
+      "em": "And Vornado"
+     }
+    ]
+   },
+   "fundo": "nyse",
+   "transicao": "corte",
+   "bloco": "c6",
+   "em": "Bain Capital and KKR"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsq",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c6",
+   "em": "a real estate company"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*A third* each",
+    "rotulo": "equal parts"
+   },
+   "fundo": "wst2",
+   "transicao": "zoom",
+   "bloco": "c6",
+   "em": "They each took an"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "krav",
+   "legenda": [
+    "Henry Kravis",
+    "KKR co-founder (2016 photo)"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "They beat another"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "krav",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.4
+   ],
+   "bloco": "c6",
+   "em": "that wanted the company"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "July 21, 2005: *sold*"
+   },
+   "fundo": "hial",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "c6",
+   "em": "and on July twenty-first"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c6",
+   "em": "For the old shareholders"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "and it's a happy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c6",
+   "em": "For the store, that's"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 7 of 10",
+    "titulo": "The bill"
+   },
+   "fundo": "d1",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c7",
+   "em": "The seventh object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "And to understand"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "you need to know how"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Leveraged *buyout*"
+   },
+   "fundo": "wst",
+   "transicao": "zoom",
+   "bloco": "c7",
+   "em": "It's called a leveraged"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lemo",
+   "legenda": [
+    "A made-up example",
+    "Our own numbers"
+   ],
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.18
+   ],
+   "bloco": "c7",
+   "em": "Let's use a made-up"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lemo",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.18
+   ],
+   "bloco": "c7",
+   "em": "Say you want to buy"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Your money",
+     "valor": "$20"
+    },
+    "b": {
+     "rotulo": "Borrowed",
+     "valor": "$80",
+     "em": "You borrow"
+    }
+   },
+   "fundo": "lemo",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "You put in twenty"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mode",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c7",
+   "em": "That's normal"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "But here's the part"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A house: *you* owe the bank"
+   },
+   "fundo": "mode",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "When you buy a house"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The debt lands on *the stand*",
+    "rotulo": "not only on the buyer"
+   },
+   "fundo": "lemo",
+   "transicao": "flash",
+   "bloco": "c7",
+   "em": "In a leveraged buyout"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lemo",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.18
+   ],
+   "bloco": "c7",
+   "em": "It's the stand"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lemo",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.18
+   ],
+   "bloco": "c7",
+   "em": "one cup at a"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c7",
+   "em": "Now the real numbers"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.3,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "the buyers' own money, press reports",
+    "em": "one point three"
+   },
+   "fundo": "wst2",
+   "transicao": "deslizar",
+   "bloco": "c7",
+   "em": "the three buyers put"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "Most of the rest"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c7",
+   "em": "In the summer of 2004"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 2.3,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "long-term debt, before the sale",
+    "cor": "green",
+    "em": "two point three"
+   },
+   "fundo": "vald",
+   "transicao": "zoom",
+   "bloco": "c7",
+   "em": "showed about two point"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hial",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "bloco": "c7",
+   "em": "Twelve years after"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "casas": 1,
+    "titulo": "The debt",
+    "itens": [
+     {
+      "rotulo": "Before the sale, 2004",
+      "valor": 2.3,
+      "cor": "green"
+     },
+     {
+      "rotulo": "At bankruptcy, about",
+      "valor": 5,
+      "cor": "red",
+      "em": "about five billion"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "B",
+    "fonte": "Company filing; press reports"
+   },
+   "fundo": "d80",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "press reports put its"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c7",
+   "em": "Same name"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "singa",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c7",
+   "em": "Same shelves"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "c7",
+   "em": "Same giraffe"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*2x* the debt, and more"
+   },
+   "fundo": "cl5",
+   "transicao": "flash",
+   "bloco": "c7",
+   "em": "But by those figures"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "So what does that cost"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c7",
+   "em": "The company told us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wate",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c7",
+   "em": "In fiscal 2010"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 521,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "interest, fiscal 2010",
+    "cor": "red"
+   },
+   "fundo": "d1",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "five hundred and twenty-one"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 442,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "interest, fiscal 2011",
+    "cor": "red",
+    "em": "four hundred and forty"
+   },
+   "fundo": "d1",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "The next year, four"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "casas": 0,
+    "titulo": "Interest, per year",
+    "itens": [
+     {
+      "rotulo": "2010",
+      "valor": 521,
+      "cor": "red"
+     },
+     {
+      "rotulo": "2011",
+      "valor": 442,
+      "cor": "red"
+     },
+     {
+      "rotulo": "2012",
+      "valor": 480,
+      "cor": "red"
+     },
+     {
+      "rotulo": "2013",
+      "valor": 524,
+      "cor": "red",
+      "em": "Then five hundred and twenty-four"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Company annual reports, fiscal years"
+   },
+   "fundo": "d80",
+   "transicao": "deslizar",
+   "bloco": "c7",
+   "em": "Then four hundred and eighty"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "Add up those"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.97,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 2,
+    "rotulo": "in interest, in four years",
+    "cor": "red",
+    "em": "almost two"
+   },
+   "fundo": "d80",
+   "transicao": "flash",
+   "bloco": "c7",
+   "em": "it's almost two"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "None of that money"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl6",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "painted a wall"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts18",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "or paid a cashier"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl3",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "c7",
+   "em": "And look at what"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "close",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "In fiscal 2011, the"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Fiscal 2011",
+     "valor": "$149M",
+     "nota": "earned"
+    },
+    "b": {
+     "rotulo": "Fiscal 2012",
+     "valor": "$38M",
+     "nota": "earned",
+     "em": "thirty-eight"
+    }
+   },
+   "fundo": "wate",
+   "transicao": "zoom",
+   "bloco": "c7",
+   "em": "a hundred and forty-nine"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bab1",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c7",
+   "em": "So this wasn't a store"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 11.8,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "sales, fiscal 2015",
+    "em": "eleven point eight"
+   },
+   "fundo": "king",
+   "transicao": "corte",
+   "bloco": "c7",
+   "em": "In fiscal 2015"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c7",
+   "em": "That's more than"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c7",
+   "em": "The customers were"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Sales",
+     "valor": "$11.8B",
+     "nota": "fiscal 2015"
+    },
+    "b": {
+     "rotulo": "Interest",
+     "valor": "$429M",
+     "nota": "fiscal 2015",
+     "em": "four hundred and twenty-nine"
+    }
+   },
+   "fundo": "d1",
+   "transicao": "deslizar",
+   "bloco": "c7",
+   "em": "But that same year"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "krav",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.4
+   ],
+   "bloco": "c7",
+   "em": "The owners had a plan"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c7",
+   "em": "Make the company"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c7",
+   "em": "then sell it to the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "legenda": [
+    "May 2010",
+    "Back to the stock market?"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c7",
+   "em": "In May 2010"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 800,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "the hoped-for share sale",
+    "em": "eight hundred"
+   },
+   "fundo": "nyse",
+   "transicao": "zoom",
+   "bloco": "c7",
+   "em": "and it hoped to raise"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c7",
+   "em": "But the market wasn't"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "WITHDRAWN",
+    "rotulo": "March 2013"
+   },
+   "fundo": "nyse2",
+   "transicao": "flash",
+   "bloco": "c7",
+   "em": "In March 2013"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "The exit door"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl5",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c7",
+   "em": "and everybody was"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsq",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "cortina",
+   "cor": true,
+   "bloco": "c8",
+   "em": "Meanwhile, the world"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nurs",
+   "legenda": [
+    "2007",
+    "A record year for babies (archive photo)"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "In the United States"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 4.3,
+    "sufixo": "M",
+    "casas": 1,
+    "rotulo": "babies born in the US, 2007",
+    "em": "four point three"
+   },
+   "fundo": "crib2",
+   "transicao": "deslizar",
+   "bloco": "c8",
+   "em": "More than four point"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c8",
+   "em": "Then came the financial"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "and the number started"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "moms",
+   "legenda": [
+    "Reserved parking",
+    "Babies R Us"
+   ],
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c8",
+   "em": "For a company with one"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bab1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c8",
+   "em": "and another one called"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bab2",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "bloco": "c8",
+   "em": "that's not a detail"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "In the fiscal year"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "-$1B+",
+    "rotulo": "net loss, fiscal 2013",
+    "cor": "red",
+    "em": "one billion"
+   },
+   "fundo": "cl8",
+   "transicao": "flash",
+   "bloco": "c8",
+   "em": "the company lost a"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cant",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "Part of that was"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 378,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "accounting charge",
+    "em": "seventy-eight"
+   },
+   "fundo": "sign",
+   "transicao": "corte",
+   "bloco": "c8",
+   "em": "three hundred and seventy-eight"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bens",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "because some of its"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bran",
+   "legenda": [
+    "David Brandon",
+    "CEO from 2015 (2012 photo)"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.31
+   ],
+   "bloco": "c8",
+   "em": "In 2015, a new"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dom",
+   "legenda": [
+    "Domino's Pizza",
+    "His former company"
+   ],
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "c8",
+   "em": "who had run Domino's"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts05d",
+   "legenda": [
+    "2015",
+    "Times Square"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "bloco": "c8",
+   "em": "At the end of that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsout",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "The company said that it"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "December 30, 2015",
+    "rotulo": "the wheel stops turning"
+   },
+   "fundo": "whl2",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "c8",
+   "em": "The Ferris wheel stopped"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whl1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c8",
+   "em": "turning on December"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "A year later came"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "c8",
+   "em": "and the big stores"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "miff",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c8",
+   "em": "Toys R Us decided"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "It protected its"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Race to the bottom",
+    "fonte": "David Brandon, on the price war",
+    "destaque": "Race to the bottom",
+    "literal": true
+   },
+   "fundo": "wmt",
+   "transicao": "deslizar",
+   "bloco": "c8",
+   "em": "and Brandon called"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wate",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c8",
+   "em": "For fiscal 2016"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Same-store sales",
+     "valor": "-1.4%",
+     "nota": "fiscal 2016",
+     "em": "one point four"
+    },
+    "b": {
+     "rotulo": "Net loss",
+     "valor": "$36M",
+     "nota": "fiscal 2016",
+     "em": "thirty-six"
+    }
+   },
+   "fundo": "wate",
+   "transicao": "corte",
+   "bloco": "c8",
+   "em": "fell one point four"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dubl",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "Think about that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "If you cut your"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl2",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "you lose money on"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Two bad choices",
+    "itens": [
+     {
+      "texto": "Cut prices: lose on every toy"
+     },
+     {
+      "texto": "Don't cut: lose the customer",
+      "em": "the customer goes"
+     }
+    ]
+   },
+   "fundo": "wm1",
+   "transicao": "zoom",
+   "bloco": "c8",
+   "em": "If you don't cut"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c8",
+   "em": "A company with money"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "aisle",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "while it fixes its"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c8",
+   "em": "and its website"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "But this company had"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "to its lenders"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c8",
+   "em": "whether Christmas was"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whart",
+   "legenda": [
+    "Daniel Raff",
+    "Wharton School"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c8",
+   "em": "Daniel Raff"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whart",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "bloco": "c8",
+   "em": "put it this way"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c8",
+   "em": "The central line of"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "The central line: leveraged buyouts, and loading debt onto operating companies.",
+    "fonte": "Daniel Raff, Wharton (paraphrased)",
+    "destaque": "leveraged buyouts"
+   },
+   "fundo": "whart",
+   "transicao": "zoom",
+   "bloco": "c8",
+   "em": "was about leveraged"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c8",
+   "em": "And there was a date"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 400,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "due in 2018",
+    "cor": "red"
+   },
+   "fundo": "d80",
+   "transicao": "flash",
+   "bloco": "c8",
+   "em": "four hundred million dollars, was"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "So in the summer"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c8",
+   "em": "was working with lawyers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c8",
+   "em": "But it didn't stay"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 8 of 10",
+    "titulo": "The domino"
+   },
+   "fundo": "domi",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c9",
+   "em": "The eighth object"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "legenda": [
+    "September 6, 2017",
+    "CNBC breaks the story"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c9",
+   "em": "On September sixth"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c9",
+   "em": "reported that Toys R Us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "domi",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "bloco": "c9",
+   "em": "Now put yourself"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "You run a small toy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "truck",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.7
+   ],
+   "bloco": "c9",
+   "em": "You've just filled"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Paid in *60 days*",
+    "rotulo": "the usual terms, about"
+   },
+   "fundo": "truck",
+   "transicao": "zoom",
+   "bloco": "c9",
+   "em": "and the store usually"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c9",
+   "em": "Then you see the news"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Do you send *the truck*?"
+   },
+   "fundo": "truck",
+   "transicao": "corte",
+   "som": "impacto",
+   "bloco": "c9",
+   "em": "Do you send"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bran",
+   "legenda": [
+    "David Brandon",
+    "Chief executive"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.31
+   ],
+   "bloco": "c9",
+   "em": "According to Brandon"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 40,
+    "prefixo": "almost ",
+    "sufixo": "%",
+    "rotulo": "of suppliers wanted cash up front",
+    "em": "forty percent"
+   },
+   "fundo": "cbox",
+   "transicao": "flash",
+   "bloco": "c9",
+   "em": "almost forty percent"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "were refusing to ship"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "A dangerous game of dominoes",
+    "fonte": "David Brandon, court filing, September 2017",
+    "destaque": "dominoes",
+    "literal": true
+   },
+   "fundo": "domi",
+   "transicao": "deslizar",
+   "bloco": "c9",
+   "em": "In court papers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c9",
+   "em": "He said that the new"
+  },
+  {
    "tipo": "anima",
    "modelo": "numero",
    "dados": {
     "valor": 1,
-    "rotulo": "<rótulo>"
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "cash it didn't have",
+    "cor": "red",
+    "em": "one billion"
    },
-   "transicao": "zoom",
-   "fundo": "<foto>"
+   "fundo": "d80",
+   "transicao": "corte",
+   "bloco": "c9",
+   "em": "about one billion"
   },
   {
-   "em": "<queda>",
-   "tipo": "anima",
-   "modelo": "linha",
-   "dados": {
-    "titulo": "<título>",
-    "pontos": [
-     [
-      2000,
-      10
-     ],
-     [
-      2010,
-      2
-     ]
-    ],
-    "fonte": "Source: <fonte>"
-   },
-   "transicao": "cortina"
+   "tipo": "foto",
+   "imagem": "cl7",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "right when it needed"
   },
   {
-   "em": "<pergunta central>",
+   "tipo": "foto",
+   "imagem": "domi",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "bloco": "c9",
+   "em": "So notice what"
+  },
+  {
    "tipo": "anima",
    "modelo": "impacto",
    "dados": {
-    "texto": "<a *pergunta*?>"
+    "texto": "The *fear* helped cause it",
+    "rotulo": "if Brandon is right"
    },
-   "transicao": "flash"
+   "fundo": "domi",
+   "transicao": "zoom",
+   "bloco": "c9",
+   "em": "the fear of a"
   },
   {
-   "em": "<frase>",
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "helped to cause"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "legenda": [
+    "September 18, 2017",
+    "Richmond, Virginia"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c9",
+   "em": "On September eighteenth"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 12,
+    "sufixo": " days",
+    "rotulo": "from the report to the filing"
+   },
+   "fundo": "rich",
+   "transicao": "corte",
+   "bloco": "c9",
+   "em": "twelve days after"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c9",
+   "em": "for Chapter 11"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*$5 billion* in debt",
+    "rotulo": "about, press reports"
+   },
+   "fundo": "hial",
+   "transicao": "deslizar",
+   "bloco": "c9",
+   "em": "It had about five"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c9",
+   "em": "It got around three"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A new *era*?",
+    "rotulo": "how Brandon described the filing"
+   },
+   "fundo": "denv",
+   "transicao": "zoom",
+   "bloco": "c9",
+   "em": "and Brandon called it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whar",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.42
+   ],
+   "bloco": "c9",
+   "em": "The stores would stay"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "singa",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "c9",
+   "em": "The shelves would"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.4
+   ],
+   "bloco": "c9",
+   "em": "And at first, that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "It's what happened"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cant",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "Cut out the sick"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c9",
+   "em": "save the healthy"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "legenda": [
+    "December 2017",
+    "The bonus plan"
+   ],
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c9",
+   "em": "In December, the judge"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 17,
+    "rotulo": "executives in the bonus plan",
+    "em": "seventeen"
+   },
+   "fundo": "rich",
+   "transicao": "corte",
+   "bloco": "c9",
+   "em": "bonuses for seventeen"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 14,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "if the target was met, about",
+    "em": "fourteen million"
+   },
+   "fundo": "d1",
+   "transicao": "zoom",
+   "bloco": "c9",
+   "em": "It was about fourteen"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Target met",
+     "valor": "$14M",
+     "nota": "about"
+    },
+    "b": {
+     "rotulo": "Even better",
+     "valor": "$21M",
+     "nota": "at most",
+     "em": "twenty-one"
+    }
+   },
+   "fundo": "d1",
+   "transicao": "corte",
+   "bloco": "c9",
+   "em": "and up to twenty-one"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c9",
+   "em": "Some of those"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 8.2,
+    "prefixo": "$",
+    "sufixo": "M",
+    "casas": 1,
+    "rotulo": "retention payments, before the filing"
+   },
+   "fundo": "sign",
+   "transicao": "flash",
+   "bloco": "c9",
+   "em": "eight point two"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "capb",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c9",
+   "em": "A lawyer for the"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Defied *logic*",
+    "rotulo": "the government watchdog's objection"
+   },
+   "fundo": "rich",
+   "transicao": "corte",
+   "bloco": "c9",
+   "em": "and said that the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wool",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "The company said that the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "eaton",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "would motivate its"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c9",
+   "em": "The judge agreed"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Fair and reasonable",
+    "fonte": "The judge, December 2017",
+    "destaque": "Fair and reasonable",
+    "literal": true
+   },
+   "fundo": "rich",
+   "transicao": "deslizar",
+   "bloco": "c9",
+   "em": "and called the plan"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "eaton",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c9",
+   "em": "The company was betting"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "c9",
+   "em": "on one more"
+  },
+  {
    "tipo": "anima",
    "modelo": "titulo",
    "dados": {
-    "olho": "Chapter 1",
-    "titulo": "<título>"
+    "olho": "Object 9 of 10",
+    "titulo": "The empty shelf"
    },
-   "transicao": "zoom",
+   "fundo": "cl3",
+   "transicao": "cortina",
    "som": "impacto",
-   "bloco": "c2"
+   "bloco": "c10",
+   "em": "The ninth object"
   },
   {
-   "em": "<frase>",
    "tipo": "foto",
-   "imagem": "<foto>",
+   "imagem": "cl5",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "That Christmas didn't"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bran",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.31
+   ],
+   "bloco": "c10",
+   "em": "Brandon later described"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c10",
+   "em": "According to figures"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 81,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "US stores, holiday quarter 2017",
+    "cor": "red",
+    "em": "eighty-one"
+   },
+   "fundo": "cl7",
+   "transicao": "zoom",
+   "bloco": "c10",
+   "em": "made about eighty-one"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "by a common measure"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "casas": 0,
+    "titulo": "US stores, holiday quarter",
+    "itens": [
+     {
+      "rotulo": "A year earlier",
+      "valor": 347,
+      "cor": "green",
+      "em": "three hundred and forty-seven"
+     },
+     {
+      "rotulo": "Christmas 2017",
+      "valor": 81,
+      "cor": "red"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Axios; earnings before interest and taxes"
+   },
+   "fundo": "cl7",
+   "transicao": "corte",
+   "bloco": "c10",
+   "em": "A year earlier, it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mode",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c10",
+   "em": "In January 2018"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 180,
+    "rotulo": "stores to close, about",
+    "em": "hundred and eighty"
+   },
+   "fundo": "mode",
+   "transicao": "flash",
+   "bloco": "c10",
+   "em": "it would close about"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl1",
    "quadro": "geral",
    "camera": "aproxima",
-   "transicao": "deslizar",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "But by March"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c10",
+   "em": "and there was no deal"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bran",
    "legenda": [
-    "<ano>",
-    "<lugar>"
-   ]
+    "March 14, 2018",
+    "The announcement"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.31
+   ],
+   "bloco": "c10",
+   "em": "On March fourteenth"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "king",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c10",
+   "em": "that the American"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 735,
+    "rotulo": "US stores on the closing list",
+    "cor": "red",
+    "em": "seven hundred and thirty-five"
+   },
+   "fundo": "hial",
+   "transicao": "deslizar",
+   "bloco": "c10",
+   "em": "The court filing"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "c10",
+   "em": "Eight days later"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Charles Lazarus",
+    "rotulo": "1923 - 2018"
+   },
+   "fundo": "geo65",
+   "transicao": "dissolver",
+   "bloco": "c10",
+   "em": "Charles Lazarus died"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mc3",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ],
+   "bloco": "c10",
+   "em": "He was ninety-four"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "tempo",
+   "dados": {
+    "itens": [
+     {
+      "ano": "1974",
+      "texto": "The first bankruptcy",
+      "em": "the first bankruptcy"
+     },
+     {
+      "ano": "2018",
+      "texto": "The last one",
+      "em": "and the last one"
+     }
+    ]
+   },
+   "fundo": "wool",
+   "transicao": "corte",
+   "bloco": "c10",
+   "em": "He'd lived long"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hial",
+   "legenda": [
+    "Hialeah, Florida",
+    "Closing sale, 2018"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "bloco": "c10",
+   "em": "If you went into"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "c10",
+   "em": "you may remember"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mode",
+   "legenda": [
+    "Modesto, California",
+    "Closing sale, 2018"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c10",
+   "em": "Many of the photos"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl1",
+   "legenda": [
+    "Store closing",
+    "Photos: Talor Berthelson"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "were taken during"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts18b",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "Closing signs on"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl8",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "and shelves with"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "June 29, 2018",
+    "rotulo": "the last stores close"
+   },
+   "fundo": "colu",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "c10",
+   "em": "On the last Friday"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "colu",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.4
+   ],
+   "bloco": "c10",
+   "em": "the last stores closed"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "domi",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "bloco": "c10",
+   "em": "And the dominoes kept"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 136,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "owed to Mattel, about",
+    "cor": "red",
+    "em": "a hundred and thirty-six"
+   },
+   "fundo": "matt",
+   "transicao": "zoom",
+   "bloco": "c10",
+   "em": "it owed Mattel about"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "casas": 0,
+    "titulo": "Owed to toy makers",
+    "itens": [
+     {
+      "rotulo": "Mattel",
+      "valor": 136,
+      "cor": "red"
+     },
+     {
+      "rotulo": "Hasbro",
+      "valor": 59,
+      "cor": "gold"
+     },
+     {
+      "rotulo": "Lego",
+      "valor": 32,
+      "cor": "green",
+      "em": "and Lego thirty-two"
+     }
+    ],
+    "prefixo": "$",
+    "sufixo": "M",
+    "fonte": "Bankruptcy filings, about"
+   },
+   "fundo": "lego2",
+   "transicao": "corte",
+   "bloco": "c10",
+   "em": "It owed Hasbro"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "matt",
+   "legenda": [
+    "Mattel",
+    "Net loss of $500M+ in 2018"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "bloco": "c10",
+   "em": "In 2018, Mattel lost"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "matt2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "It had other problems"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bar1",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "bloco": "c10",
+   "em": "that losing Toys R Us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "hasp",
+   "legenda": [
+    "Hasbro",
+    "Pawtucket, Rhode Island"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c10",
+   "em": "Hasbro's sales fell"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "legs",
+   "legenda": [
+    "Lego",
+    "London store"
+   ],
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "Lego still managed"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cbox",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "bloco": "c10",
+   "em": "For smaller suppliers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "legenda": [
+    "2020",
+    "The creditors' lawsuit"
+   ],
+   "quadro": "close",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "c10",
+   "em": "In 2020, a trust"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bran",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.31
+   ],
+   "bloco": "c10",
+   "em": "sued Brandon"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 800,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "claimed losses of suppliers and creditors",
+    "em": "eight hundred"
+   },
+   "fundo": "cbox",
+   "transicao": "flash",
+   "bloco": "c10",
+   "em": "It claimed that suppliers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "bens",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c10",
+   "em": "and that the directors"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl2",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "bloco": "c10",
+   "em": "about the company's"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "DENIED",
+    "rotulo": "by the directors"
+   },
+   "fundo": "sign",
+   "transicao": "corte",
+   "bloco": "c10",
+   "em": "The directors denied"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "citacao",
+   "dados": {
+    "texto": "Baseless",
+    "fonte": "The directors' lawyer, on the lawsuit",
+    "destaque": "Baseless",
+    "literal": true
+   },
+   "fundo": "rich",
+   "transicao": "zoom",
+   "bloco": "c10",
+   "em": "Their lawyer called"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c10",
+   "em": "and said that they"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "rich",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "bloco": "c10",
+   "em": "The case ended"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Settled in *2022*",
+    "rotulo": "the terms are confidential"
+   },
+   "fundo": "sign",
+   "transicao": "deslizar",
+   "bloco": "c10",
+   "em": "and the terms are"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Object 10 of 10",
+    "titulo": "The envelope"
+   },
+   "fundo": "env",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "c11",
+   "em": "The tenth object"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 30000,
+    "rotulo": "jobs lost, about",
+    "cor": "red",
+    "em": "thirty thousand"
+   },
+   "fundo": "cl5",
+   "transicao": "zoom",
+   "bloco": "c11",
+   "em": "Around thirty thousand"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts18",
+   "legenda": [
+    "Times Square, 2018",
+    "Closing sale"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "Some of them had"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts18b",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "And they found out"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*No* severance pay"
+   },
+   "fundo": "cl1",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "c11",
+   "em": "no severance pay"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "That's the money that"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl6",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "when your job"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cap",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "According to a member"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "the company told them"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "capb",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c11",
+   "em": "that its financial"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "colu",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.4
+   ],
+   "bloco": "c11",
+   "em": "So they did something"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What the workers did",
+    "itens": [
+     {
+      "texto": "Organized"
+     },
+     {
+      "texto": "Protested",
+      "em": "they protested"
+     },
+     {
+      "texto": "Went after the owners",
+      "em": "and they went after"
+     }
+    ]
+   },
+   "fundo": "miami",
+   "transicao": "corte",
+   "bloco": "c11",
+   "em": "They organized"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "And that brings us"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c11",
+   "em": "What happened to them"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wst2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "bloco": "c11",
+   "em": "They lost, too"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse2",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "bloco": "c11",
+   "em": "By the time of"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "$0",
+    "rotulo": "what KKR and Vornado said it was worth",
+    "cor": "red",
+    "em": "down to zero"
+   },
+   "fundo": "nyse2",
+   "transicao": "deslizar",
+   "bloco": "c11",
+   "em": "had already written"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "krav",
+   "legenda": [
+    "KKR",
+    "Henry Kravis, co-founder (2016 photo)"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.4
+   ],
+   "bloco": "c11",
+   "em": "But over the years"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 470,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "fees and interest payments, Bloomberg",
+    "em": "four hundred and seventy"
+   },
+   "fundo": "d1",
+   "transicao": "flash",
+   "bloco": "c11",
+   "em": "the three owners had"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "in fees and interest"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Put in",
+     "valor": "$1.3B",
+     "nota": "gone"
+    },
+    "b": {
+     "rotulo": "Collected",
+     "valor": "$470M+",
+     "nota": "fees and interest, over the years",
+     "em": "and part of it"
+    }
+   },
+   "fundo": "wst",
+   "transicao": "corte",
+   "bloco": "c11",
+   "em": "So the one point"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "legenda": [
+    "November 2018",
+    "A fund for the workers"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "In November 2018"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Bain",
+     "valor": "$10M"
+    },
+    "b": {
+     "rotulo": "KKR",
+     "valor": "$10M"
+    }
+   },
+   "fundo": "env",
+   "transicao": "zoom",
+   "bloco": "c11",
+   "em": "Twenty million dollars"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "capb",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "c11",
+   "em": "The law didn't require"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c11",
+   "em": "and the firms said"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "tsq",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "Vornado, the third"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "close",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "c11",
+   "em": "wasn't part of"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "Depending on the case"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Lowest",
+     "valor": "$200",
+     "em": "two hundred dollars"
+    },
+    "b": {
+     "rotulo": "Highest",
+     "valor": "$12,800",
+     "nota": "about",
+     "em": "to about twelve"
+    }
+   },
+   "fundo": "env",
+   "transicao": "flash",
+   "bloco": "c11",
+   "em": "could receive from"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "ts18",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "The workers said they"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 55,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "more, still being asked for",
+    "em": "fifty-five"
+   },
+   "fundo": "cl3",
+   "transicao": "deslizar",
+   "bloco": "c11",
+   "em": "and they kept asking"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "env",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "c11",
+   "em": "So, that's the envelope"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib2",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "For some families"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "c11",
+   "em": "It just wasn't"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "The verdict",
+    "titulo": "Ten objects on the table"
+   },
+   "fundo": "hial",
+   "transicao": "cortina",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "So what really happened"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "Let's put the ten"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "abox",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "bloco": "end",
+   "em": "Amazon hurt it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "It went from partner"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "awh2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "and it sold online"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Lost first place in *1998*",
+    "rotulo": "to Walmart"
+   },
+   "fundo": "wm1",
+   "transicao": "zoom",
+   "bloco": "end",
+   "em": "But Toys R Us had already"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wm3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "Walmart hurt it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "wmt",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "by selling the same"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 11.8,
+    "prefixo": "$",
+    "sufixo": "B",
+    "casas": 1,
+    "rotulo": "still selling, fiscal 2015",
+    "em": "almost twelve"
+   },
+   "fundo": "king",
+   "transicao": "corte",
+   "bloco": "end",
+   "em": "But in 2015"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "The falling number"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl4",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "The old website"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "domi",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "And that leak"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "manc",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "But to deal with"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What it needed",
+    "itens": [
+     {
+      "texto": "Time"
+     },
+     {
+      "texto": "Money",
+      "em": "and money"
+     }
+    ]
+   },
+   "fundo": "cl5",
+   "transicao": "zoom",
+   "bloco": "end",
+   "em": "Time, and money"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d80",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "And year after year"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "d1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "went to interest"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Our opinion",
+    "titulo": "The verdict"
+   },
+   "fundo": "rich",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "So here's our verdict"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Rivals made the fight *hard*"
+   },
+   "fundo": "wm3",
+   "transicao": "corte",
+   "bloco": "end",
+   "em": "Amazon and Walmart made"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The debt made it *harder to fight back*",
+    "rotulo": "our verdict"
+   },
+   "fundo": "d1",
+   "transicao": "zoom",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "The debt made it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "nyse",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "Not everybody agrees"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "krav",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "that private equity"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cant",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "for stores that were"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*You* decide"
+   },
+   "fundo": "cl1",
+   "transicao": "corte",
+   "bloco": "end",
+   "em": "You've seen"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "flor",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "And now, that strange"
+  },
+  {
+   "tipo": "retrato",
+   "imagem": "geo65",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "end",
+   "em": "In 2018, the lenders"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "gav",
+   "quadro": "close",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.92
+   ],
+   "bloco": "end",
+   "em": "at an auction"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "AUCTION CANCELED",
+    "rotulo": "2018"
+   },
+   "fundo": "geo65",
+   "transicao": "flash",
+   "bloco": "end",
+   "em": "Then they canceled"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "They thought the name"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dfw",
+   "quadro": "medio",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "Two small stores"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "cl3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "and closed in early"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mac1",
+   "legenda": [
+    "2021",
+    "A new owner, WHP Global"
+   ],
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "bloco": "end",
+   "em": "That same year"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "mac1",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "a company called WHP"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "macp",
+   "legenda": [
+    "Macy's",
+    "Philadelphia"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "bloco": "end",
+   "em": "and the toys came back"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "macs",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "bloco": "end",
+   "em": "in corners of"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "denv",
+   "legenda": [
+    "2026",
+    "Denver"
+   ],
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "And in November 2026"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 160,
+    "sufixo": "+",
+    "rotulo": "US stores open, says the company",
+    "em": "hundred and sixty"
+   },
+   "fundo": "denv",
+   "transicao": "zoom",
+   "bloco": "end",
+   "em": "more than a hundred"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "dfw",
+   "legenda": [
+    "Dallas airport",
+    "A small new store"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "They're much smaller"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "denv",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "and according to press"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "sign",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "are on leases"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whi1",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "And the news isn't"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "February 2026",
+    "rotulo": "Canada asks for court protection"
+   },
+   "fundo": "whi1",
+   "transicao": "corte",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "In February 2026"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whi2",
+   "legenda": [
+    "Whitby, Ontario",
+    "August 2026"
+   ],
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "asked a court for"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whi2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "By June, the court"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whi1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "among three buyers"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kash",
+   "legenda": [
+    "Japan, 1992",
+    "The ribbon"
+   ],
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "And in Japan"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "akit",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "the company went to"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "kaiz",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "and signed a deal"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "donq",
+   "legenda": [
+    "Don Quijote",
+    "Naha, Okinawa"
+   ],
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "bloco": "end",
+   "em": "to the owner of the"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "legi",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.35
+   ],
+   "bloco": "end",
+   "em": "So the giraffe"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*The giant* isn't"
+   },
+   "fundo": "wins",
+   "transicao": "flash",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "The giant isn't"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "yok2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "If you remember"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "lego2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "tell us which toy"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Next Saturday",
+    "titulo": "Case #010"
+   },
+   "fundo": "spi",
+   "transicao": "cortina",
+   "bloco": "end",
+   "em": "Next Saturday, we open"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "spi",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "that made flying"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "spi2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "bloco": "end",
+   "em": "then filed for"
+  },
+  {
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "May 2026",
+    "rotulo": "it stopped flying for good"
+   },
+   "fundo": "spi3",
+   "transicao": "corte",
+   "som": "impacto",
+   "bloco": "end",
+   "em": "In May 2026, it"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "spi3",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.55
+   ],
+   "bloco": "end",
+   "em": "Spirit Airlines"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "spi",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "bloco": "end",
+   "em": "That's case number"
+  },
+  {
+   "tipo": "foto",
+   "imagem": "whl1",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "bloco": "end",
+   "em": "Subscribe, so"
   }
- ],
- "tipo": "longo"
+ ]
 }
