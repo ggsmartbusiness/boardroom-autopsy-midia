@@ -423,7 +423,7 @@
    "transicao": "corte",
    "cor": true,
    "bloco": "h0",
-   "em": "wheel. A bill"
+   "em": "A bill. A domino"
   },
   {
    "tipo": "foto",
@@ -2413,7 +2413,7 @@
    "fundo": "ftc",
    "transicao": "deslizar",
    "bloco": "c4",
-   "em": "and in the year 2000"
+   "em": "in the year 2000"
   },
   {
    "tipo": "foto",
@@ -3472,7 +3472,7 @@
     0.5
    ],
    "bloco": "c5",
-   "em": "against its old"
+   "em": "of its own, against"
   },
   {
    "tipo": "foto",

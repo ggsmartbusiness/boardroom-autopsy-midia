@@ -1,0 +1,120 @@
+# Credits: What Happened to Toys R Us?
+
+Photos are shown cropped, color-graded and with motion.
+
+Photos (Wikimedia Commons, free licenses):
+- Toys "R" Us Store Closing 01.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_01.jpg
+- Toys "R" Us Store Closing 02.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_02.jpg
+- Toys "R" Us Store Closing 03.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_03.jpg
+- Toys "R" Us Store Closing 04.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_04.jpg
+- Toys "R" Us Store Closing 05.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_05.jpg
+- Toys "R" Us Store Closing 06.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_06.jpg
+- Toys "R" Us Store Closing 07.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_07.jpg
+- Toys "R" Us Store Closing 08.jpg by Talor Berthelson (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Store_Closing_08.jpg
+- George H. W. Bush at the Grand Opening Ceremony of Toys R Us Kashihara, Nara, Japan 19920107.jpg by 外務省大臣官房儀典官室 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:George_H._W._Bush_at_the_Grand_Opening_Ceremony_of_Toys_R_Us_Kashihara,_Nara,_Japan_19920107.jpg
+- Geoffrey the Giraffe (1965).jpg by Toys “R” Us (Public domain) https://commons.wikimedia.org/wiki/File:Geoffrey_the_Giraffe_(1965).jpg
+- Toys "R" Us Times Square 2005 A.jpg by Joris van Rooden (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Times_Square_2005_A.jpg
+- Toys "R" Us Times Square 2005 B.jpg by Joris van Rooden (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_Times_Square_2005_B.jpg
+- Toys 'R' Us Ferris Wheel (2120024404).jpg by Mack Male from Edmonton, AB, Canada (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Toys_'R'_Us_Ferris_Wheel_(2120024404).jpg
+- Toys-R-Us Ferris Wheel (8502427998).jpg by Eden, Janine and Jim from New York City (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys-R-Us_Ferris_Wheel_(8502427998).jpg
+- Toys'R'Us store in Time Square, NYC 2005.jpg by No machine-readable author provided. Mdanser assumed (based on copyright claims). (Public domain) https://commons.wikimedia.org/wiki/File:Toys'R'Us_store_in_Time_Square,_NYC_2005.jpg
+- Times Square from outside Toys R Us 1.JPG by Andy C (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Times_Square_from_outside_Toys_R_Us_1.JPG
+- Empire State Building @ Toys R Us (926874562).jpg by Rob Young from United Kingdom (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Empire_State_Building_@_Toys_R_Us_(926874562).jpg
+- Toys "R" Us store in Times Square.jpg by A.sostika (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_store_in_Times_Square.jpg
+- 42nd St Bway 7th Av td 22 - Goodbye Toys "R" Us.jpg by Tdorante10 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:42nd_St_Bway_7th_Av_td_22_-_Goodbye_Toys_"R"_Us.jpg
+- Toys R Us, South Miami, FL.jpg by Phillip Pessar (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us,_South_Miami,_FL.jpg
+- Toys R Us, Valdosta.JPG by Michael Rivera (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Valdosta.JPG
+- Toys R Us Hialeah Florida Closing Sale (26581532387).jpg by Phillip Pessar from Miami, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Hialeah_Florida_Closing_Sale_(26581532387).jpg
+- Toys R Us Modesto Closing.jpg by TaurusEmerald (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Modesto_Closing.jpg
+- Toys R Us in Florida.JPG by Otisfrog (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_in_Florida.JPG
+- Toys R Us Reserved Parking for Expectant Moms Sign (14635916057).jpg by Mike Mozart from Funny YouTube, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Reserved_Parking_for_Expectant_Moms_Sign_(14635916057).jpg
+- Toys "R" Us going out of business (41835792004).jpg by Dan Keck from Ohio (CC0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_going_out_of_business_(41835792004).jpg
+- Abandoned Toys R Us in Winston-Salem, NC.jpg by Breawycker (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Abandoned_Toys_R_Us_in_Winston-Salem,_NC.jpg
+- Toys R Us, Waterbury, CT.jpg by JJBers (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Waterbury,_CT.jpg
+- Toys R Us, Manchester, CT.jpg by JJBers (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Manchester,_CT.jpg
+- Toys R Us (West Hartford, Connecticut) (26397112529).jpg by JJBers from Willimantic, Connecticut, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_(West_Hartford,_Connecticut)_(26397112529).jpg
+- Toys R Us Dublin, OH 1 (33198500990).jpg by Mike Kalasnik from Unionville, CT, USA (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Dublin,_OH_1_(33198500990).jpg
+- Toys R Us West Mifflin, PA (33198501100).jpg by Mike Kalasnik from Unionville, CT, USA (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_West_Mifflin,_PA_(33198501100).jpg
+- Former Toys “R” Us; Canton OH.jpg by Larry Hachucka (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Former_Toys_“R”_Us;_Canton_OH.jpg
+- Abandoned Toys "R" Us-Babies "R" Us, Bensonhurst, Brooklyn, NY.jpg by NewYorker1999 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Abandoned_Toys_"R"_Us-Babies_"R"_Us,_Bensonhurst,_Brooklyn,_NY.jpg
+- Gateway Bklyn South 26 - Babies "R" Us.jpg by Tdorante10 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Gateway_Bklyn_South_26_-_Babies_"R"_Us.jpg
+- Canon camera in Babies "R" Us.jpg by Delicje (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Canon_camera_in_Babies_"R"_Us.jpg
+- Closing Toys R Us in Kingstowne.jpg by Ser_Amantio_di_Nicolao (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Closing_Toys_R_Us_in_Kingstowne.jpg
+- Abandoned Toys ‘R’ Us in Monroe LA 02.jpg by Timothy Holdiness (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Abandoned_Toys_‘R’_Us_in_Monroe_LA_02.jpg
+- Toys R Us department in Macy's Center City Philadelphia.jpg by Keizers (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_department_in_Macy's_Center_City_Philadelphia.jpg
+- Toys R Us - December 2022 - Sarah Stierch.jpg by Missvain (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_-_December_2022_-_Sarah_Stierch.jpg
+- Toys "R" Us store at Denver Premium Outlets 2026-06-26.jpg by Xnatedawgx (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_store_at_Denver_Premium_Outlets_2026-06-26.jpg
+- Toys "R" Us store at Dallas Fort Worth International Airport.jpg by Roc0ast3r (CC0) https://commons.wikimedia.org/wiki/File:Toys_"R"_Us_store_at_Dallas_Fort_Worth_International_Airport.jpg
+- Toys R Us Store in Whitby, March 9 2026 (01).jpg by Dillan Payne (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Store_in_Whitby,_March_9_2026_(01).jpg
+- Toys R Us Store in Whitby, August 22 2026 (01).jpg by Dillan Payne (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Store_in_Whitby,_August_22_2026_(01).jpg
+- Toys R Us Akita.jpg by 掬茶 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_Akita.jpg
+- NEX Yokosuka Toys R Us Grand Opening (10031594).jpg by U.S. Navy photo by Petty Officer 2nd Class Quinton Lee (Public domain) https://commons.wikimedia.org/wiki/File:NEX_Yokosuka_Toys_R_Us_Grand_Opening_(10031594).jpg
+- NEX Yokosuka Toys R Us Grand Opening (10031600).jpg by U.S. Navy photo by Petty Officer 2nd Class Quinton Lee (Public domain) https://commons.wikimedia.org/wiki/File:NEX_Yokosuka_Toys_R_Us_Grand_Opening_(10031600).jpg
+- DCM Kaizuka shop & Toys"R"Us Kaizuka shop.jpg by Tokumeigakarinoaoshima (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:DCM_Kaizuka_shop_&_Toys"R"Us_Kaizuka_shop.jpg
+- Toys R Us sg.JPG by Terence Ong (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Toys_R_Us_sg.JPG
+- Henry Kravis 2016.jpg by Christopher Michel (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Henry_Kravis_2016.jpg
+- David Brandon.JPG by Cbl62 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:David_Brandon.JPG
+- Toy department display at R. H. Macy and Company 8d23925v.jpg by Marjory Collins (Public domain) https://commons.wikimedia.org/wiki/File:Toy_department_display_at_R._H._Macy_and_Company_8d23925v.jpg
+- Toy department display at R. H. Macy and Company 8d23926v.jpg by Marjory Collins (Public domain) https://commons.wikimedia.org/wiki/File:Toy_department_display_at_R._H._Macy_and_Company_8d23926v.jpg
+- Trying a hobby horse in the toy department at R. H. Macy 8d23929v.jpg by Marjory Collins (Public domain) https://commons.wikimedia.org/wiki/File:Trying_a_hobby_horse_in_the_toy_department_at_R._H._Macy_8d23929v.jpg
+- Richmond Federal Appeals Court and skyline VA1.jpg by Acroterion (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Richmond_Federal_Appeals_Court_and_skyline_VA1.jpg
+- Amazon summer party 2000.jpg by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Amazon_summer_party_2000.jpg
+- Walmart Supercenter, Yucca Valley.jpg by YosemiteYamper (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Walmart_Supercenter,_Yucca_Valley.jpg
+- Construction of Walmart Supercenter in Waynesboro, Virginia 01.jpg by Ben Schumin (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Construction_of_Walmart_Supercenter_in_Waynesboro,_Virginia_01.jpg
+- Toys & Games Section Walmart Vegreville 2021.jpg by Rowanswiki (CC0) https://commons.wikimedia.org/wiki/File:Toys_&_Games_Section_Walmart_Vegreville_2021.jpg
+- Walmart (14635744438).jpg by Mike Mozart from Funny YouTube, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Walmart_(14635744438).jpg
+- Sam's Club (13140876243).jpg by Mike Mozart from Funny YouTube, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sam's_Club_(13140876243).jpg
+- Checkouts at 1st Floor, Costco Neihu Warehouse 20161229.jpg by 玄史生 (CC0) https://commons.wikimedia.org/wiki/File:Checkouts_at_1st_Floor,_Costco_Neihu_Warehouse_20161229.jpg
+- Barbie Doll Display at Barbie Expo Les Cours Mont-Royal.jpg by Librarygurl (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Barbie_Doll_Display_at_Barbie_Expo_Les_Cours_Mont-Royal.jpg
+- Barbie display Expo Barbie Montreal Les Cours Mont-Royal.jpg by Librarygurl (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Barbie_display_Expo_Barbie_Montreal_Les_Cours_Mont-Royal.jpg
+- Charlotte Johnson with 1965 Barbie doll.jpg by Nelson Tiffany, Los Angeles Times (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Charlotte_Johnson_with_1965_Barbie_doll.jpg
+- Amazon Box.JPG by David (Public domain) https://commons.wikimedia.org/wiki/File:Amazon_Box.JPG
+- Amazon Box (Picture 1).JPG by Matthew Paul Argall (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Amazon_Box_(Picture_1).JPG
+- Amazon warehouse, Garner.jpg by Indy beetle (CC0) https://commons.wikimedia.org/wiki/File:Amazon_warehouse,_Garner.jpg
+- Amazon Fulfillment Warehouse, Baton Rouge Louisiana April 2025.jpg by Paul Lowry (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Warehouse,_Baton_Rouge_Louisiana_April_2025.jpg
+- Jeff Bezos 2005.jpg by James Duncan Davidson from Portland, USA (Public domain) https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg
+- Baby Crib (49935766018).jpg by Ajay Suresh from New York, NY, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Baby_Crib_(49935766018).jpg
+- Baby bed 2010.jpg by קרלוס הגדול (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Baby_bed_2010.jpg
+- Department Store Toy Display (6231610667).jpg by Galt Museum &amp; Archives on The Commons (No restrictions) https://commons.wikimedia.org/wiki/File:Department_Store_Toy_Display_(6231610667).jpg
+- Display. Christmas Display at Woolworth's BAnQ P48S1P06790.jpg by Conrad Poirier (Public domain) https://commons.wikimedia.org/wiki/File:Display._Christmas_Display_at_Woolworth's_BAnQ_P48S1P06790.jpg
+- EatonMontrealChristmasShoppers.JPG by Conrad Poirier (Public domain) https://commons.wikimedia.org/wiki/File:EatonMontrealChristmasShoppers.JPG
+- Hot Shoppes Char-Broiler Restaurant in Congressional Shopping Plaza on Rockville Pike.png by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Hot_Shoppes_Char-Broiler_Restaurant_in_Congressional_Shopping_Plaza_on_Rockville_Pike.png
+- Times-square-night-signs.jpg by Dtobias (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Times-square-night-signs.jpg
+- Wall-Street-Sign-New-York.jpg by Acediscovery (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Wall-Street-Sign-New-York.jpg
+- Wall Street Sign - with Stop Sign - Circa 2000.jpg by Thermidor2 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_-_with_Stop_Sign_-_Circa_2000.jpg
+- New York Stock Exchange August 2017 02.jpg by Arild Vågen (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg
+- New York Stock Exchange Entrance.jpg by Balon Greyjoy (CC0) https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Entrance.jpg
+- Mattelheadquarters.jpg by Coolcaesar at English Wikipedia (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Mattelheadquarters.jpg
+- Aerial Mattel Headquarters El Segundo May 2012.JPG by Jelson25 (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Aerial_Mattel_Headquarters_El_Segundo_May_2012.JPG
+- Mr Potato Head at Hasbro Pawtucket headquarters.jpg by Kenneth C. Zirkel (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Mr_Potato_Head_at_Hasbro_Pawtucket_headquarters.jpg
+- Lego Color Bricks.jpg by Alan Chia (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg
+- Lego bricks.jpg by Benjamin D. Esham (bdesham) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg
+- Docks Bruxsel - LEGO Giraffe (2024-10-19).jpg by Le Sharkoïste (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Docks_Bruxsel_-_LEGO_Giraffe_(2024-10-19).jpg
+- 2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg by Gunnar Klack (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg
+- ApexBuildingHighsmith.jpg by Carol M. Highsmith (born 1946) (Public domain) https://commons.wikimedia.org/wiki/File:ApexBuildingHighsmith.jpg
+- Don Quijote Kokusaidori Store 20250503184136.jpg by TurnOnTheNight (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Don_Quijote_Kokusaidori_Store_20250503184136.jpg
+- Dominoes falling.jpg by Kurt:S (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Dominoes_falling.jpg
+- UPenn - The Wharton School of Business (53589301752).jpg by ajay_suresh (CC BY 2.0) https://commons.wikimedia.org/wiki/File:UPenn_-_The_Wharton_School_of_Business_(53589301752).jpg
+- Macy's Department store Herald Square (8403806690).jpg by Ian Gratton from Sutton-n-Craven, North Yorkshire, England (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Macy's_Department_store_Herald_Square_(8403806690).jpg
+- Large Cardboard Moving Box Taped Closed (32067345357).jpg by HireAHelper (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Large_Cardboard_Moving_Box_Taped_Closed_(32067345357).jpg
+- Spirit A320 N611NK BWI MD1.jpg by Acroterion; (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Spirit_A320_N611NK_BWI_MD1.jpg
+- N508NK Spirit Airlines Airbus A319-132 (cn 2567).jpg by Tomás Del Coro (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:N508NK_Spirit_Airlines_Airbus_A319-132_(cn_2567).jpg
+- Disused Spirit Airlines check-in counter at DTW Evans Terminal, four days after closure.jpg by 42-BRT (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Disused_Spirit_Airlines_check-in_counter_at_DTW_Evans_Terminal,_four_days_after_closure.jpg
+- Lemonade Stand (6664771423).jpg by Prayitno / Thank you for (12 millions +) view from Los Angeles, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Lemonade_Stand_(6664771423).jpg
+- Legal Contract & Signature - Warm Tones.jpg by Blogtrepreneur (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_&_Signature_-_Warm_Tones.jpg
+- Bergs Supermarket, Vegetables (6355363571).jpg by OSU Special Collections &amp; Archives : Commons (No restrictions) https://commons.wikimedia.org/wiki/File:Bergs_Supermarket,_Vegetables_(6355363571).jpg
+- Five nurses each holding a baby..JPG by [United States? : s.n., 19--]. (Public domain) https://commons.wikimedia.org/wiki/File:Five_nurses_each_holding_a_baby..JPG
+- Capitol at Dusk.JPG by Martin Falbisoner (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk.JPG
+- Air Force gavel.JPG by U.S. Air Force photo/Airman 1st Class Grace Lee (Public domain) https://commons.wikimedia.org/wiki/File:Air_Force_gavel.JPG
+- Passaic County Court House - Paterson, New Jersey.jpg by Farragutful (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Passaic_County_Court_House_-_Paterson,_New_Jersey.jpg
+- Lego Store, Leicester Square - geograph.org.uk - 5224356.jpg by Oast House Archive (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Lego_Store,_Leicester_Square_-_geograph.org.uk_-_5224356.jpg
+- 1 dollar bill.jpg by Pictures of Money (CC BY 2.0) https://commons.wikimedia.org/wiki/File:1_dollar_bill.jpg
+- 80 1 dollar bills in a homemade banknote strap.jpg by BrayLockBoy (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:80_1_dollar_bills_in_a_homemade_banknote_strap.jpg
+- 2008-07-24 International truck docked at Duke Hospital South 1.jpg by Ildar Sagdejev (Specious) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:2008-07-24_International_truck_docked_at_Duke_Hospital_South_1.jpg
+- McDonald's R14 Inage.jpg by Misei sen (CC BY 4.0) https://commons.wikimedia.org/wiki/File:McDonald's_R14_Inage.jpg
+- Manila envelopes.png by Mattsjc (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Manila_envelopes.png
+- Aisle in L Intermarche supermarket in Quebec City.jpg by Wilfredo Rodríguez (Wilfredor) (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg
+- Domino's Andersons Bay, 9 Dec 2025.jpg by Andykatib (CC0) https://commons.wikimedia.org/wiki/File:Domino's_Andersons_Bay,_9_Dec_2025.jpg
+- Capitol Building Full View.jpg by Noclip (Public domain) https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg
+- North Façade White House.JPG by Nishkid64 (Public domain) https://commons.wikimedia.org/wiki/File:North_Façade_White_House.JPG
+Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: Covert Affair, Investigations, Rising Tide (faster), Immersed

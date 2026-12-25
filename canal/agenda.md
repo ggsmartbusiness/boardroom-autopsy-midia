@@ -16,7 +16,7 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 | 2026-12-26 | #008 Builder.ai (longo) + shorts do #004 Red Lobster | y6fYgSsm-Vg (videos/2026-12-26-builder-ai, 21:02) | kTpRcYtJ6xw (Fatal Decision) | 6W_qg1Riqbs (By the Numbers) | N60fN1hBIY8 (Myth vs Fact) |
 | 2026-12-27 | shorts do #002 Blockbuster | — | iiGqKTZDPvk (Who Killed It?) | p-7WCSp3t4g (What Would You Do?) | 4n9QPqU9ckI (Then vs Now) |
 | 2026-12-28 | shorts do #006 23andMe | — | vSS0ax5zt2c (Fatal Decision) | bNZ41CVLtTU (By the Numbers) | ZMjrt-8fzT0 (Myth vs Fact) |
-| 2027-01-02 | #009 Toys R Us (longo) | roteiro v2 aprovado em 24/12 por agentes revisores, a pedido da pessoa; storyboard pronto (582 cenas, 16:9) aguardando o ok da pessoa desde 24/12; depois do ok: voz, checar, render (fotos fora do git: rebaixar pelos títulos em imagens/credits.json) | | | |
+| 2027-01-02 | #009 Toys R Us (longo) | roteiro v2 aprovado em 24/12 por agentes revisores, a pedido da pessoa; storyboard aprovado em 25/12; voz gravada (22:53, cópia em /mnt/project-files/boardroom-autopsy/c009-toys-r-us/audios), capa e meta prontas; aguardando o ok da pessoa em 3 ajustes de tempo (cenas 27, 174 e 252) para renderizar (fotos fora do git: rebaixar pelos títulos em imagens/credits.json) | | | |
 
 Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
 Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.
