@@ -1,0 +1,208 @@
+1
+00:00:00,170 --> 00:00:01,410
+Does a drug company
+
+2
+00:00:01,510 --> 00:00:03,510
+own 23andMe's DNA data?
+
+3
+00:00:03,870 --> 00:00:05,690
+Let's separate the myth from the facts.
+
+4
+00:00:06,130 --> 00:00:07,350
+In March 2025,
+
+5
+00:00:07,350 --> 00:00:09,230
+23andMe filed for bankruptcy,
+
+6
+00:00:09,310 --> 00:00:10,340
+holding genetic data
+
+7
+00:00:10,340 --> 00:00:12,670
+from about fifteen million customers.
+
+8
+00:00:13,090 --> 00:00:14,520
+In May, a drug maker called
+
+9
+00:00:14,520 --> 00:00:16,150
+Regeneron won the auction,
+
+10
+00:00:16,150 --> 00:00:17,530
+with two hundred and fifty-six
+
+11
+00:00:17,530 --> 00:00:18,450
+million dollars.
+
+12
+00:00:18,870 --> 00:00:20,070
+It promised to respect
+
+13
+00:00:20,070 --> 00:00:21,630
+the existing privacy policy.
+
+14
+00:00:21,970 --> 00:00:23,770
+But the story didn't end there.
+
+15
+00:00:24,090 --> 00:00:25,750
+In June, the bidding opened again,
+
+16
+00:00:25,990 --> 00:00:27,600
+and a nonprofit offered three
+
+17
+00:00:27,600 --> 00:00:28,830
+hundred and five million.
+
+18
+00:00:29,070 --> 00:00:30,550
+Its leader was Anne Wojcicki,
+
+19
+00:00:30,610 --> 00:00:32,290
+the co-founder of 23andMe.
+
+20
+00:00:32,650 --> 00:00:34,190
+The court approved that sale,
+
+21
+00:00:34,250 --> 00:00:35,450
+and it closed in July.
+
+22
+00:00:35,910 --> 00:00:37,130
+So, myth number one:
+
+23
+00:00:37,330 --> 00:00:38,890
+Regeneron got the DNA.
+
+24
+00:00:39,270 --> 00:00:39,770
+Fact:
+
+25
+00:00:39,830 --> 00:00:40,450
+it lost.
+
+26
+00:00:40,730 --> 00:00:42,100
+The data went to a nonprofit
+
+27
+00:00:42,100 --> 00:00:43,050
+led by the founder.
+
+28
+00:00:43,410 --> 00:00:44,270
+Myth number two:
+
+29
+00:00:44,510 --> 00:00:45,880
+the federal medical privacy
+
+30
+00:00:45,880 --> 00:00:47,250
+law protects your results.
+
+31
+00:00:47,650 --> 00:00:48,150
+Fact:
+
+32
+00:00:48,290 --> 00:00:49,570
+that law covers doctors,
+
+33
+00:00:49,570 --> 00:00:50,990
+hospitals and insurers.
+
+34
+00:00:51,170 --> 00:00:52,900
+It generally doesn't cover a company
+
+35
+00:00:52,900 --> 00:00:54,970
+that sells tests directly to you.
+
+36
+00:00:55,390 --> 00:00:57,450
+What you have is mostly state law,
+
+37
+00:00:57,610 --> 00:00:59,110
+and the company's own promises.
+
+38
+00:00:59,550 --> 00:01:00,430
+Myth number three:
+
+39
+00:01:00,710 --> 00:01:02,110
+23andMe is gone.
+
+40
+00:01:02,430 --> 00:01:02,930
+Fact:
+
+41
+00:01:03,150 --> 00:01:04,390
+it still sells kits,
+
+42
+00:01:04,590 --> 00:01:05,710
+and customers can still
+
+43
+00:01:05,710 --> 00:01:07,050
+ask to delete their data.
+
+44
+00:01:07,410 --> 00:01:09,370
+But the first myth has a grain of truth.
+
+45
+00:01:09,790 --> 00:01:10,930
+Back in 2018,
+
+46
+00:01:10,930 --> 00:01:13,210
+the drug giant GlaxoSmithKline invested
+
+47
+00:01:13,210 --> 00:01:15,750
+three hundred million dollars in 23andMe.
+
+48
+00:01:16,150 --> 00:01:16,790
+In return,
+
+49
+00:01:17,050 --> 00:01:18,650
+it got to search for new medicines,
+
+50
+00:01:18,750 --> 00:01:19,960
+using data from customers
+
+51
+00:01:19,960 --> 00:01:21,310
+who had agreed to research.
+
+52
+00:01:21,610 --> 00:01:23,090
+The full case is on the channel.
+

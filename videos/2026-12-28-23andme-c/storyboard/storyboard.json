@@ -1,0 +1,429 @@
+{
+ "titulo": "Does a drug company own 23andMe's DNA data?",
+ "tipo": "short",
+ "quadro": "Myth vs Fact",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "But the first myth"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "chip",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.45
+   ],
+   "gancho": "Who owns *your DNA* data?"
+  },
+  {
+   "em": "Let's separate",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "23andMe",
+    "titulo": "Myth vs Fact"
+   },
+   "transicao": "zoom",
+   "fundo": "kary"
+  },
+  {
+   "em": "In March 2025",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "March 2025",
+    "Bankruptcy, St. Louis"
+   ]
+  },
+  {
+   "em": "holding genetic",
+   "tipo": "foto",
+   "imagem": "srv",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "from about fifteen",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 15,
+    "prefixo": "",
+    "sufixo": "M",
+    "rotulo": "customers, about",
+    "em": "fifteen million"
+   },
+   "transicao": "zoom",
+   "fundo": "kit13"
+  },
+  {
+   "em": "In May, a drug",
+   "tipo": "foto",
+   "imagem": "regb",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.88,
+    0.5
+   ],
+   "legenda": [
+    "May 2025",
+    "Regeneron"
+   ]
+  },
+  {
+   "em": "with two hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 256,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "Regeneron's bid",
+    "em": "two hundred"
+   },
+   "transicao": "zoom",
+   "fundo": "regb"
+  },
+  {
+   "em": "It promised to",
+   "tipo": "foto",
+   "imagem": "regr",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "But the story didn't",
+   "tipo": "foto",
+   "imagem": "court2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "In June, the bidding",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "legenda": [
+    "June 2025",
+    "Bidding reopens"
+   ]
+  },
+  {
+   "em": "and a nonprofit",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Regeneron",
+     "valor": "$256M",
+     "nota": "drug maker"
+    },
+    "b": {
+     "rotulo": "TTAM",
+     "valor": "$305M",
+     "nota": "nonprofit",
+     "em": "three hundred and five"
+    }
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "Its leader was",
+   "tipo": "foto",
+   "imagem": "wj17",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.47,
+    0.35
+   ],
+   "legenda": [
+    "Anne Wojcicki",
+    "Co-founder, 23andMe"
+   ]
+  },
+  {
+   "em": "The court approved",
+   "tipo": "foto",
+   "imagem": "court2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "July 14, 2025",
+    "Sale closed"
+   ]
+  },
+  {
+   "em": "So, myth number",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #1",
+    "titulo": "Regeneron got the DNA"
+   },
+   "transicao": "flash",
+   "fundo": "regb"
+  },
+  {
+   "em": "Fact: it lost",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "FACT: it went to a *nonprofit*"
+   },
+   "transicao": "zoom",
+   "fundo": "kary",
+   "som": "impacto"
+  },
+  {
+   "em": "led by the founder",
+   "tipo": "foto",
+   "imagem": "wj17b",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ]
+  },
+  {
+   "em": "Myth number two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #2",
+    "titulo": "Medical privacy law protects it"
+   },
+   "transicao": "flash",
+   "fundo": "chip"
+  },
+  {
+   "em": "Fact: that law",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "HIPAA covers",
+    "itens": [
+     {
+      "texto": "Doctors",
+      "em": "covers doctors"
+     },
+     {
+      "texto": "Hospitals",
+      "em": "hospitals and"
+     },
+     {
+      "texto": "Insurers",
+      "em": "and insurers"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "fundo": "rx"
+  },
+  {
+   "em": "It generally doesn't",
+   "tipo": "foto",
+   "imagem": "kit",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.25,
+    0.6
+   ]
+  },
+  {
+   "em": "that sells tests",
+   "tipo": "foto",
+   "imagem": "send",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "What you have is",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "What you have",
+    "itens": [
+     {
+      "texto": "State laws"
+     },
+     {
+      "texto": "The company's promises",
+      "em": "the company's own"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "hq"
+  },
+  {
+   "em": "Myth number three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #3",
+    "titulo": "23andMe is gone"
+   },
+   "transicao": "flash",
+   "fundo": "hq"
+  },
+  {
+   "em": "Fact: it still",
+   "tipo": "foto",
+   "imagem": "kit13",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "and customers can",
+   "tipo": "foto",
+   "imagem": "tube",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "em": "But the first myth",
+   "tipo": "foto",
+   "imagem": "kary",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Back in 2018",
+   "tipo": "foto",
+   "imagem": "gsk",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.82,
+    0.5
+   ],
+   "legenda": [
+    "July 2018",
+    "GlaxoSmithKline"
+   ]
+  },
+  {
+   "em": "invested three",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 300,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "invested in 23andMe",
+    "em": "three hundred million"
+   },
+   "transicao": "zoom",
+   "fundo": "gsk2"
+  },
+  {
+   "em": "In return, it",
+   "tipo": "foto",
+   "imagem": "wj18",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.57,
+    0.35
+   ]
+  },
+  {
+   "em": "using data from",
+   "tipo": "foto",
+   "imagem": "chip",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.5
+   ]
+  }
+ ]
+}

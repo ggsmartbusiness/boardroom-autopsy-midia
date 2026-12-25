@@ -1,0 +1,7 @@
+titulo: 23andMe's collapse, by the numbers
+tipo: short
+quadro: By the Numbers
+caso: 006 23andMe (short de 28/12/2026)
+
+## s1
+How did 23andMe lose six billion dollars? Watch the numbers, because every one is smaller than the last. Six billion. That's roughly what the company was worth, in dollars, at its peak in 2021. Six hundred and sixty-seven million. That's how many dollars it lost in a single year, the one that ended in March 2024. Three hundred and five million. That was the winning bid in dollars, when the company was sold out of bankruptcy. Fifteen million. That's about how many customers had mailed in their DNA. Six point nine million. That's how many people had data exposed in the breach of 2023. One point nine million. That's how many customers asked the company to delete their data, according to its interim chief executive. Fourteen thousand. That's about how many accounts the hackers actually logged into. A feature that connects relatives opened the door to the rest. Nine hundred and ninety-nine. That was the price of the first kit, in 2007. Seven. That's how many independent directors quit the board on the same day, in September 2024. And the last number is one. For weeks, one person was left on that board, the chief executive. But one is also how many times most people need to test their DNA. And that is the number the business never solved. The full case is on the channel.

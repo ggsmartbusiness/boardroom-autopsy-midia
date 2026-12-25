@@ -32,3 +32,17 @@ Situação atual confirmada na web em 21/12/2026: a venda para a TTAM Research I
 | ~1,9 milhão de pedidos de exclusão (CEO interino Joe Selsavage ao Congresso) | Good Morning America / ABC; GadgetReview |
 | Regeneron US$ 256 mi (maio/2025); TTAM US$ 305 mi; aprovação no fim de junho; fechamento em 14/07/2025 | Global News; GMA; TipRanks (8-K); Washington Times |
 | 27 estados + D.C. contestaram a venda dos dados sem consentimento | Global News; Ground News |
+
+## Shorts de 28/12/2026 (Fatal Decision, By the Numbers, Myth vs Fact), checados em 25/12/2026 por resumos de busca
+| Afirmação | Fonte |
+|---|---|
+| Lemonaid Health: acordo de out/2021 por US$ 400 mi, 25% em dinheiro e 75% em ações | Comunicado da 23andMe (SEC, EX-99.1, out/2021) |
+| Baixa de goodwill de US$ 351,7 mi ligada à Lemonaid; prejuízo de US$ 666,7 mi no ano fiscal encerrado em mar/2024 (53%) | 10-K do ano fiscal de 2024 (SEC) |
+| Queda de pedidos de telessaúde no ano fiscal de 2024 | Resultados da 23andMe (mai/2024) |
+| Lemonaid fora da venda principal (US$ 302,5 mi depois da exclusão; US$ 305 mi na oferta com ela) | Decisão do tribunal E.D. Missouri (caso 25-40976) |
+| Bambumeta Ventures aceita pagar US$ 10 mi pela Lemonaid (acordo de set/2025; o fechamento não foi confirmado em documento oficial, por isso o texto diz "agreed") | Behavioral Health Business (17/09/2025); Bizwomen; 8-K |
+| Cerca de 14 mil contas acessadas direto; o resto pelo DNA Relatives | CNN (05/12/2023); documento à SEC |
+| 7 conselheiros saem em set/2024; 3 novos entram no fim de outubro | CBS News; Global News (nov/2024) |
+| Regeneron vence com US$ 256 mi (mai/2025) e promete seguir a política de privacidade; TTAM oferece US$ 305 mi em junho; fechado em 14/07/2025 | Pharmaphorum; STAT (13/06/2025); decisão do tribunal |
+| A HIPAA cobre médicos, hospitais e seguradoras, não testes vendidos direto ao consumidor; a proteção vem sobretudo de leis estaduais | NPR (24/03/2025); Harvard Gazette; Scientific American |
+| A 23andMe segue vendendo kits em dez/2026 | Comunicados do 23andMe Research Institute (04 e 10/12/2026) |

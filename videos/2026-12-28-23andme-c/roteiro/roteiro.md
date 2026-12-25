@@ -1,0 +1,7 @@
+titulo: Does a drug company own 23andMe's DNA data?
+tipo: short
+quadro: Myth vs Fact
+caso: 006 23andMe (short de 28/12/2026)
+
+## s1
+Does a drug company own 23andMe's DNA data? Let's separate the myth from the facts. In March 2025, 23andMe filed for bankruptcy, holding genetic data from about fifteen million customers. In May, a drug maker called Regeneron won the auction, with two hundred and fifty-six million dollars. It promised to respect the existing privacy policy. But the story didn't end there. In June, the bidding opened again, and a nonprofit offered three hundred and five million. Its leader was Anne Wojcicki, the co-founder of 23andMe. The court approved that sale, and it closed in July. So, myth number one: Regeneron got the DNA. Fact: it lost. The data went to a nonprofit led by the founder. Myth number two: the federal medical privacy law protects your results. Fact: that law covers doctors, hospitals and insurers. It generally doesn't cover a company that sells tests directly to you. What you have is mostly state law, and the company's own promises. Myth number three: 23andMe is gone. Fact: it still sells kits, and customers can still ask to delete their data. But the first myth has a grain of truth. Back in 2018, the drug giant GlaxoSmithKline invested three hundred million dollars in 23andMe. In return, it got to search for new medicines, using data from customers who had agreed to research. The full case is on the channel.

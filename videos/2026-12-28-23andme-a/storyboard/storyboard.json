@@ -1,0 +1,419 @@
+{
+ "titulo": "23andMe's $400 million mistake",
+ "tipo": "short",
+ "quadro": "The Fatal Decision",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "In March 2025"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "gancho": "$400M in. *$10M out.*"
+  },
+  {
+   "em": "In 2021, 23andMe agreed",
+   "tipo": "foto",
+   "imagem": "kit",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.25,
+    0.6
+   ],
+   "gancho": "$400M in. *$10M out.*"
+  },
+  {
+   "em": "to pay four hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 400,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "price agreed for one company",
+    "em": "four hundred million"
+   },
+   "transicao": "zoom",
+   "fundo": "rx"
+  },
+  {
+   "em": "Less than four",
+   "tipo": "foto",
+   "imagem": "court2",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "This is the fatal",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "23andMe",
+    "titulo": "The Fatal Decision"
+   },
+   "transicao": "flash",
+   "fundo": "hq",
+   "som": "impacto"
+  },
+  {
+   "em": "In June 2021",
+   "tipo": "foto",
+   "imagem": "nasd",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "June 2021",
+    "Listed on the Nasdaq"
+   ]
+  },
+  {
+   "em": "But its weakness",
+   "tipo": "foto",
+   "imagem": "kit13",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "Most people only",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "One person. *One test.*"
+   },
+   "transicao": "zoom",
+   "fundo": "kary"
+  },
+  {
+   "em": "So it wants",
+   "tipo": "foto",
+   "imagem": "send",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "In October, it announces",
+   "tipo": "foto",
+   "imagem": "wj21",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "October 2021",
+    "Anne Wojcicki, CEO"
+   ]
+  },
+  {
+   "em": "Lemonaid Health, an",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Lemonaid Health",
+    "itens": [
+     {
+      "texto": "Online doctors",
+      "em": "with doctors"
+     },
+     {
+      "texto": "Online pharmacy",
+      "em": "and a pharmacy"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "tele"
+  },
+  {
+   "em": "The price is",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Cash",
+     "valor": "25%",
+     "nota": "of $400 million",
+     "em": "A quarter in"
+    },
+    "b": {
+     "rotulo": "Stock",
+     "valor": "75%",
+     "nota": "23andMe shares",
+     "em": "the rest in"
+    }
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "The pitch sounds",
+   "tipo": "foto",
+   "imagem": "wj18",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.57,
+    0.35
+   ]
+  },
+  {
+   "em": "Read your DNA",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "The pitch",
+    "itens": [
+     {
+      "texto": "Read your DNA"
+     },
+     {
+      "texto": "Talk to a doctor",
+      "em": "talk to a doctor"
+     },
+     {
+      "texto": "Get your medicine",
+      "em": "get your medicine"
+     }
+    ]
+   },
+   "transicao": "zoom",
+   "fundo": "tube"
+  },
+  {
+   "em": "But 23andMe was already",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.5
+   ]
+  },
+  {
+   "em": "and now it had",
+   "tipo": "foto",
+   "imagem": "rx",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Then telehealth",
+   "tipo": "foto",
+   "imagem": "tele",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "em": "In the year that",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.72
+   ],
+   "legenda": [
+    "Fiscal year 2024",
+    "Ended in March"
+   ]
+  },
+  {
+   "em": "23andMe wrote off",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 350,
+    "prefixo": "$",
+    "sufixo": "M+",
+    "rotulo": "goodwill written off",
+    "em": "three hundred and fifty",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "rx"
+  },
+  {
+   "em": "That was more",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*More than half* of the loss",
+    "rotulo": "fiscal year 2024"
+   },
+   "transicao": "zoom",
+   "fundo": "nasd"
+  },
+  {
+   "em": "In March 2025",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "flash",
+   "cor": true,
+   "legenda": [
+    "March 2025",
+    "Bankruptcy court, St. Louis"
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "A nonprofit led",
+   "tipo": "foto",
+   "imagem": "wj17",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.47,
+    0.35
+   ]
+  },
+  {
+   "em": "bought the DNA",
+   "tipo": "foto",
+   "imagem": "chip",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "em": "Lemonaid was left",
+   "tipo": "foto",
+   "imagem": "rx",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "In September, another",
+   "tipo": "foto",
+   "imagem": "court2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "September 2025",
+    "A new buyer"
+   ]
+  },
+  {
+   "em": "to take it for",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "2021",
+     "valor": "$400M",
+     "nota": "price agreed"
+    },
+    "b": {
+     "rotulo": "2025",
+     "valor": "$10M",
+     "nota": "price agreed",
+     "em": "ten million"
+    }
+   },
+   "transicao": "zoom",
+   "som": "impacto"
+  },
+  {
+   "em": "Our verdict",
+   "tipo": "foto",
+   "imagem": "wj17b",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ]
+  },
+  {
+   "em": "bought a second",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Bought a second. *Never fixed the first.*",
+    "rotulo": "our verdict"
+   },
+   "transicao": "zoom",
+   "fundo": "hq"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "kit",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.25,
+    0.6
+   ]
+  }
+ ]
+}

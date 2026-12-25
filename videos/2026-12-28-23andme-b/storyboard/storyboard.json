@@ -1,0 +1,430 @@
+{
+ "titulo": "23andMe's collapse, by the numbers",
+ "tipo": "short",
+ "quadro": "By the Numbers",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "And the last number"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "kit",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.25,
+    0.7
+   ],
+   "gancho": "$6 billion. *Gone.*"
+  },
+  {
+   "em": "Watch the numbers",
+   "tipo": "foto",
+   "imagem": "nasd",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "gancho": "Every number gets *smaller*"
+  },
+  {
+   "em": "Six billion",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "peak value, 2021",
+    "em": "Six billion",
+    "olho": "Number 1"
+   },
+   "transicao": "zoom",
+   "fundo": "nasd"
+  },
+  {
+   "em": "at its peak",
+   "tipo": "foto",
+   "imagem": "wj18",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.57,
+    0.35
+   ]
+  },
+  {
+   "em": "Six hundred and",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 667,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "net loss in one year",
+    "em": "Six hundred",
+    "cor": "red",
+    "olho": "Number 2"
+   },
+   "transicao": "cortina",
+   "fundo": "hq"
+  },
+  {
+   "em": "the one that ended",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.5
+   ]
+  },
+  {
+   "em": "Three hundred and five",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 305,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "winning bid, 2025",
+    "em": "Three hundred",
+    "olho": "Number 3"
+   },
+   "transicao": "zoom",
+   "fundo": "court2"
+  },
+  {
+   "em": "when the company was",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "St. Louis",
+    "Bankruptcy court"
+   ]
+  },
+  {
+   "em": "Fifteen million",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 15,
+    "prefixo": "",
+    "sufixo": "M",
+    "rotulo": "customers, about",
+    "em": "Fifteen million",
+    "olho": "Number 4"
+   },
+   "transicao": "cortina",
+   "fundo": "kit13"
+  },
+  {
+   "em": "how many customers had",
+   "tipo": "foto",
+   "imagem": "send",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Six point nine",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6.9,
+    "prefixo": "",
+    "sufixo": "M",
+    "rotulo": "people exposed, 2023 breach",
+    "em": "Six point nine",
+    "casas": 1,
+    "cor": "red",
+    "olho": "Number 5"
+   },
+   "transicao": "zoom",
+   "fundo": "srv"
+  },
+  {
+   "em": "had data exposed",
+   "tipo": "foto",
+   "imagem": "srv",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "2023",
+    "The breach"
+   ]
+  },
+  {
+   "em": "One point nine",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.9,
+    "prefixo": "",
+    "sufixo": "M",
+    "rotulo": "asked to delete their data",
+    "em": "One point nine",
+    "casas": 1,
+    "olho": "Number 6"
+   },
+   "transicao": "cortina",
+   "fundo": "tube"
+  },
+  {
+   "em": "asked the company",
+   "tipo": "foto",
+   "imagem": "kary",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "em": "according to its",
+   "tipo": "foto",
+   "imagem": "court2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "Fourteen thousand",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 14000,
+    "prefixo": "",
+    "sufixo": "",
+    "rotulo": "accounts logged into, about",
+    "em": "Fourteen thousand",
+    "cor": "red",
+    "olho": "Number 7"
+   },
+   "transicao": "zoom",
+   "fundo": "cern"
+  },
+  {
+   "em": "accounts the hackers",
+   "tipo": "foto",
+   "imagem": "cern",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "em": "A feature that",
+   "tipo": "foto",
+   "imagem": "kary",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "em": "Nine hundred and",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 999,
+    "prefixo": "$",
+    "sufixo": "",
+    "rotulo": "the first kit, 2007",
+    "em": "Nine hundred",
+    "olho": "Number 8"
+   },
+   "transicao": "cortina",
+   "fundo": "kit13"
+  },
+  {
+   "em": "That was the price",
+   "tipo": "foto",
+   "imagem": "kit13",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "em": "Seven. ",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 7,
+    "prefixo": "",
+    "sufixo": "",
+    "rotulo": "directors quit on the same day",
+    "em": "Seven",
+    "cor": "red",
+    "olho": "Number 9"
+   },
+   "transicao": "zoom",
+   "fundo": "hq"
+  },
+  {
+   "em": "independent directors quit",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.55
+   ],
+   "legenda": [
+    "September 2024",
+    "The boardroom empties"
+   ]
+  },
+  {
+   "em": "in September 2024",
+   "tipo": "foto",
+   "imagem": "wj21",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "And the last number",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "prefixo": "",
+    "sufixo": "",
+    "rotulo": "the last number",
+    "em": "number is one",
+    "olho": "Number 10"
+   },
+   "transicao": "flash",
+   "fundo": "wj17",
+   "som": "impacto"
+  },
+  {
+   "em": "For weeks, one",
+   "tipo": "foto",
+   "imagem": "wj17",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.47,
+    0.4
+   ]
+  },
+  {
+   "em": "the chief executive. But",
+   "tipo": "foto",
+   "imagem": "wj17b",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "legenda": [
+    "Anne Wojcicki",
+    "CEO until March 2025"
+   ]
+  },
+  {
+   "em": "But one is also",
+   "tipo": "foto",
+   "imagem": "tube",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "em": "most people need",
+   "tipo": "foto",
+   "imagem": "kit",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.25,
+    0.6
+   ]
+  },
+  {
+   "em": "And that is the",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "You only test your DNA *once*"
+   },
+   "transicao": "zoom",
+   "fundo": "kary",
+   "som": "impacto"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.5
+   ]
+  }
+ ]
+}
