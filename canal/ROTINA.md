@@ -45,6 +45,8 @@ Vídeos já agendados não são refeitos.
 
 - **Aprendido em 24/12:** (1) só subir o short depois de olhar `renders/quadros_*.jpg`; rosto em `geral` no 9x16 pede `foco` no centro do rosto. (2) Deixar em `imagens/credits.json` só as fotos usadas: com todas, a descrição passa do limite de 5.000 bytes do YouTube.
 
+- **Aprendido em 25/12:** (1) antes de `voz` numa cópia nova do repositório, criar as pastas que o git não guarda: `mkdir -p PASTA/audios/raw PASTA/videos PASTA/legendas PASTA/renders`. (2) Depois da voz, `checar` pode pedir ajuste de tempo; isso muda o storyboard e pede novo ok da pessoa. Mandar os ajustes num card só. (3) Copiar os áudios do longo para `/mnt/project-files/boardroom-autopsy/<caso>/audios`, para não gastar a cota de novo. (4) Nunca usar foto que mostre nome ou remédio de pessoa comum.
+
 ## Regras do canal (não negociáveis)
 - **Só entra o que dá para provar** (pedido da pessoa, 23/12): todo fato com fonte, acusação sempre atribuída e com a negativa, nada de suposição sobre intenção; aspas na tela só com o texto literal confirmado (senão, "summary"); rosto de pessoa comum nunca em cena de acusação.
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
