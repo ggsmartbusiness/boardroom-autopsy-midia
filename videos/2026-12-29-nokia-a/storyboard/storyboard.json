@@ -1,0 +1,467 @@
+{
+ "titulo": "Who really killed the Nokia phone?",
+ "tipo": "short",
+ "quadro": "Who Killed It?",
+ "trilha": [
+  "immersed"
+ ],
+ "viradas": [
+  "So who"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "n95",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "gancho": "Who killed the *Nokia phone?*"
+  },
+  {
+   "em": "There are four",
+   "tipo": "foto",
+   "imagem": "n3310f",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "Four suspects. *One is invisible.*"
+  },
+  {
+   "em": "and one of them",
+   "tipo": "foto",
+   "imagem": "store",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Suspect number one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect 1",
+    "titulo": "Apple"
+   },
+   "transicao": "flash",
+   "fundo": "iph",
+   "som": "impacto"
+  },
+  {
+   "em": "The iPhone was",
+   "tipo": "foto",
+   "imagem": "jobs",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.5
+   ],
+   "legenda": [
+    "January 2007",
+    "San Francisco"
+   ]
+  },
+  {
+   "em": "But at the end",
+   "tipo": "foto",
+   "imagem": "n95b",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "about half of",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "End of 2007",
+    "valor": 50,
+    "prefixo": "~",
+    "sufixo": "%",
+    "rotulo": "of smartphones were Nokias",
+    "em": "about half"
+   },
+   "transicao": "zoom",
+   "fundo": "n95"
+  },
+  {
+   "em": "Suspect number two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect 2",
+    "titulo": "Android"
+   },
+   "transicao": "cortina",
+   "fundo": "andr"
+  },
+  {
+   "em": "Google's system",
+   "tipo": "foto",
+   "imagem": "andr",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "em": "and Samsung",
+   "tipo": "foto",
+   "imagem": "gals",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "HTC and Motorola",
+   "tipo": "foto",
+   "imagem": "desire",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "In 2010, sales",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Android phones, 2010",
+    "valor": 800,
+    "prefixo": "+",
+    "sufixo": "%",
+    "rotulo": "sales growth (Gartner)",
+    "em": "eight hundred"
+   },
+   "transicao": "zoom",
+   "fundo": "g1"
+  },
+  {
+   "em": "Suspect number three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect 3",
+    "titulo": "The boss"
+   },
+   "transicao": "cortina",
+   "fundo": "elop3"
+  },
+  {
+   "em": "Stephen Elop came",
+   "tipo": "foto",
+   "imagem": "elop08",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.33,
+    0.35
+   ],
+   "legenda": [
+    "Stephen Elop",
+    "CEO from September 2010"
+   ]
+  },
+  {
+   "em": "In a famous memo",
+   "tipo": "foto",
+   "imagem": "elop3",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "em": "Nokia was standing",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A *burning* platform",
+    "rotulo": "memo summary, February 2011"
+   },
+   "transicao": "zoom",
+   "fundo": "store",
+   "som": "impacto"
+  },
+  {
+   "em": "Days later",
+   "tipo": "foto",
+   "imagem": "elop",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.46,
+    0.45
+   ],
+   "legenda": [
+    "February 11, 2011",
+    "Nokia picks Microsoft"
+   ]
+  },
+  {
+   "em": "Some employees",
+   "tipo": "foto",
+   "imagem": "old2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.55
+   ]
+  },
+  {
+   "em": "He denied it",
+   "tipo": "foto",
+   "imagem": "elop08",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.33,
+    0.32
+   ]
+  },
+  {
+   "em": "And look at the",
+   "tipo": "foto",
+   "imagem": "n8",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.27,
+    0.45
+   ]
+  },
+  {
+   "em": "Nokia's share of",
+   "tipo": "foto",
+   "imagem": "n6300",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "em": "from about forty",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Nokia's phone market share",
+    "sufixo": "%",
+    "itens": [
+     {
+      "rotulo": "Mid-2008",
+      "valor": 40
+     },
+     {
+      "rotulo": "End of 2010",
+      "valor": 31,
+      "cor": "red",
+      "em": "thirty-one percent"
+     }
+    ],
+    "fonte": "Company estimates via AFP"
+   },
+   "transicao": "corte"
+  },
+  {
+   "em": "So who",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "So *who is left?*"
+   },
+   "transicao": "flash",
+   "fundo": "n1100"
+  },
+  {
+   "em": "Suspect number four: fear",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Suspect 4",
+    "titulo": "Fear"
+   },
+   "transicao": "cortina",
+   "fundo": "old",
+   "som": "impacto"
+  },
+  {
+   "em": "Two researchers",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Vuori and Huy, 2016",
+    "valor": 76,
+    "rotulo": "people interviewed",
+    "em": "seventy-six"
+   },
+   "transicao": "zoom",
+   "fundo": "old2"
+  },
+  {
+   "em": "They found middle",
+   "tipo": "foto",
+   "imagem": "old",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "So the people",
+   "tipo": "foto",
+   "imagem": "old2",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "em": "thought the new",
+   "tipo": "foto",
+   "imagem": "n97b",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "In 2013, Nokia",
+   "tipo": "foto",
+   "imagem": "lumia",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "September 2013",
+    "Sale to Microsoft agreed"
+   ]
+  },
+  {
+   "em": "Our verdict",
+   "tipo": "foto",
+   "imagem": "n1100",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "em": "and the boss made",
+   "tipo": "foto",
+   "imagem": "elop",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "But the deepest",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The deepest wound *came from inside*",
+    "rotulo": "our verdict"
+   },
+   "transicao": "zoom",
+   "fundo": "store"
+  },
+  {
+   "em": "The bad news",
+   "tipo": "foto",
+   "imagem": "n97",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "n3310f",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true
+  }
+ ]
+}

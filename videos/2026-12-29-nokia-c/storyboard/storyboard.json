@@ -1,0 +1,424 @@
+{
+ "titulo": "Nokia, then vs now",
+ "tipo": "short",
+ "quadro": "Then vs Now",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "But here is"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "n6300",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "gancho": "437 million phones. *Then zero.*"
+  },
+  {
+   "em": "phones in one year",
+   "tipo": "foto",
+   "imagem": "store",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "gancho": "437 million phones. *Then zero.*"
+  },
+  {
+   "em": "Today, it makes",
+   "tipo": "foto",
+   "imagem": "n1100",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "em": "So what happened",
+   "tipo": "foto",
+   "imagem": "n3310",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.45
+   ]
+  },
+  {
+   "em": "Then: it's 2007",
+   "tipo": "foto",
+   "imagem": "n95",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "legenda": [
+    "Then: 2007",
+    "The biggest phone maker"
+   ]
+  },
+  {
+   "em": "nearly four in",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Phones sold in 2007",
+    "valor": 38,
+    "prefixo": "~",
+    "sufixo": "%",
+    "rotulo": "were Nokias (Gartner)",
+    "em": "four in every"
+   },
+   "transicao": "zoom",
+   "fundo": "n6300"
+  },
+  {
+   "em": "Now: the company",
+   "tipo": "foto",
+   "imagem": "bell",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.68,
+    0.45
+   ],
+   "legenda": [
+    "Now",
+    "Nokia Bell Labs, New Jersey"
+   ]
+  },
+  {
+   "em": "That's the equipment",
+   "tipo": "foto",
+   "imagem": "tower",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "em": "to move your calls",
+   "tipo": "foto",
+   "imagem": "men",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.65,
+    0.6
+   ]
+  },
+  {
+   "em": "Then: its head",
+   "tipo": "foto",
+   "imagem": "old",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "legenda": [
+    "Then: head office",
+    "Espoo, Finland"
+   ]
+  },
+  {
+   "em": "by the sea",
+   "tipo": "foto",
+   "imagem": "old2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "Now: Nokia works",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Now: head office",
+    "Also in Espoo"
+   ]
+  },
+  {
+   "em": "It sold the glass",
+   "tipo": "foto",
+   "imagem": "old2",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "em": "for a hundred and seventy",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "December 2012",
+    "valor": 170,
+    "prefixo": "€",
+    "sufixo": "M",
+    "rotulo": "sold, then rented back",
+    "em": "a hundred and seventy"
+   },
+   "transicao": "zoom",
+   "fundo": "old"
+  },
+  {
+   "em": "Less than two",
+   "tipo": "foto",
+   "imagem": "elop",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.46,
+    0.45
+   ],
+   "legenda": [
+    "April 2014",
+    "Microsoft takes over"
+   ]
+  },
+  {
+   "em": "Then: Nokia's most",
+   "tipo": "foto",
+   "imagem": "n3310f",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "cortina",
+   "cor": true
+  },
+  {
+   "em": "a game called",
+   "tipo": "foto",
+   "imagem": "snake",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "em": "Now: in 2025",
+   "tipo": "foto",
+   "imagem": "nv2",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.74,
+    0.6
+   ],
+   "legenda": [
+    "Now: October 2025",
+    "Nvidia invests"
+   ]
+  },
+  {
+   "em": "one billion dollars",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "prefixo": "$",
+    "sufixo": "B",
+    "rotulo": "from Nvidia into Nokia",
+    "em": "one billion"
+   },
+   "transicao": "zoom",
+   "fundo": "nv"
+  },
+  {
+   "em": "to work on",
+   "tipo": "foto",
+   "imagem": "jen",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "em": "and future 6G",
+   "tipo": "foto",
+   "imagem": "tower",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "em": "But here is",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Here is the *strange part*"
+   },
+   "transicao": "flash",
+   "fundo": "coll"
+  },
+  {
+   "em": "You can still",
+   "tipo": "foto",
+   "imagem": "n235",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "som": "impacto"
+  },
+  {
+   "em": "It's a basic",
+   "tipo": "foto",
+   "imagem": "n235",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.65
+   ]
+  },
+  {
+   "em": "and it's made",
+   "tipo": "foto",
+   "imagem": "flip",
+   "quadro": "geral",
+   "camera": "desce",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Made by HMD",
+    "Under license"
+   ]
+  },
+  {
+   "em": "In July 2026",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "July 2026",
+    "titulo": "Four new Nokia phones"
+   },
+   "transicao": "zoom",
+   "fundo": "flip"
+  },
+  {
+   "em": "And they have",
+   "tipo": "foto",
+   "imagem": "n235",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "em": "So Nokia never",
+   "tipo": "foto",
+   "imagem": "n3310",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "em": "It sold the part",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Sold",
+     "valor": "Phones",
+     "nota": "the part you knew"
+    },
+    "b": {
+     "rotulo": "Kept",
+     "valor": "Networks",
+     "nota": "the part you rarely see",
+     "em": "and it kept"
+    }
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bell",
+   "quadro": "medio",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.68,
+    0.45
+   ]
+  }
+ ]
+}

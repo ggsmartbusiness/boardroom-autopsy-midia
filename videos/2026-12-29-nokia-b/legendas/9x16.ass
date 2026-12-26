@@ -1,0 +1,243 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,104,&H00E4EDF2,&H00FFFFFF,&H00100D0A,&H96000000,0,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:00.34,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Would{\c&HE4EDF2&} you bet Nokia
+Dialogue: 0,0:00:00.34,0:00:00.48,C,,0,0,0,,{\pos(540,1400)\fs104}Would {\c&H41A4D9&}you{\c&HE4EDF2&} bet Nokia
+Dialogue: 0,0:00:00.48,0:00:00.75,C,,0,0,0,,{\pos(540,1400)\fs104}Would you {\c&H41A4D9&}bet{\c&HE4EDF2&} Nokia
+Dialogue: 0,0:00:00.75,0:00:01.37,C,,0,0,0,,{\pos(540,1400)\fs104}Would you bet {\c&H41A4D9&}Nokia{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.45,0:00:01.71,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}on{\c&HE4EDF2&} Microsoft,
+Dialogue: 0,0:00:01.71,0:00:02.51,C,,0,0,0,,{\pos(540,1400)\fs104}on {\c&H41A4D9&}Microsoft,{\c&HE4EDF2&}
+Dialogue: 0,0:00:02.59,0:00:02.74,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}or{\c&HE4EDF2&} on Google?
+Dialogue: 0,0:00:02.74,0:00:02.87,C,,0,0,0,,{\pos(540,1400)\fs104}or {\c&H41A4D9&}on{\c&HE4EDF2&} Google?
+Dialogue: 0,0:00:02.87,0:00:03.41,C,,0,0,0,,{\pos(540,1400)\fs104}or on {\c&H41A4D9&}Google?{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.81,0:00:04.00,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It's{\c&HE4EDF2&} February 2011,
+Dialogue: 0,0:00:04.00,0:00:04.50,C,,0,0,0,,{\pos(540,1400)\fs104}It's {\c&H41A4D9&}February{\c&HE4EDF2&} 2011,
+Dialogue: 0,0:00:04.50,0:00:05.25,C,,0,0,0,,{\pos(540,1400)\fs104}It's February {\c&H41A4D9&}2011,{\c&HE4EDF2&}
+Dialogue: 0,0:00:05.25,0:00:05.38,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} you run
+Dialogue: 0,0:00:05.38,0:00:05.56,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}you{\c&HE4EDF2&} run
+Dialogue: 0,0:00:05.56,0:00:05.72,C,,0,0,0,,{\pos(540,1400)\fs104}and you {\c&H41A4D9&}run{\c&HE4EDF2&}
+Dialogue: 0,0:00:05.72,0:00:05.87,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} biggest phone
+Dialogue: 0,0:00:05.87,0:00:06.28,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}biggest{\c&HE4EDF2&} phone
+Dialogue: 0,0:00:06.28,0:00:06.54,C,,0,0,0,,{\pos(540,1400)\fs104}the biggest {\c&H41A4D9&}phone{\c&HE4EDF2&}
+Dialogue: 0,0:00:06.54,0:00:06.80,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}maker{\c&HE4EDF2&} in the world.
+Dialogue: 0,0:00:06.80,0:00:06.88,C,,0,0,0,,{\pos(540,1400)\fs104}maker {\c&H41A4D9&}in{\c&HE4EDF2&} the world.
+Dialogue: 0,0:00:06.88,0:00:07.00,C,,0,0,0,,{\pos(540,1400)\fs104}maker in {\c&H41A4D9&}the{\c&HE4EDF2&} world.
+Dialogue: 0,0:00:07.00,0:00:07.51,C,,0,0,0,,{\pos(540,1400)\fs104}maker in the {\c&H41A4D9&}world.{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.59,0:00:07.72,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} your software
+Dialogue: 0,0:00:07.72,0:00:07.90,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}your{\c&HE4EDF2&} software
+Dialogue: 0,0:00:07.90,0:00:08.40,C,,0,0,0,,{\pos(540,1400)\fs104}But your {\c&H41A4D9&}software{\c&HE4EDF2&}
+Dialogue: 0,0:00:08.40,0:00:08.67,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} aging,
+Dialogue: 0,0:00:08.67,0:00:09.07,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}aging,{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.07,0:00:09.18,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} your share
+Dialogue: 0,0:00:09.18,0:00:09.38,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}your{\c&HE4EDF2&} share
+Dialogue: 0,0:00:09.38,0:00:09.60,C,,0,0,0,,{\pos(540,1400)\fs104}and your {\c&H41A4D9&}share{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.60,0:00:09.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}of{\c&HE4EDF2&} the market
+Dialogue: 0,0:00:09.68,0:00:09.78,C,,0,0,0,,{\pos(540,1400)\fs104}of {\c&H41A4D9&}the{\c&HE4EDF2&} market
+Dialogue: 0,0:00:09.78,0:00:10.10,C,,0,0,0,,{\pos(540,1400)\fs104}of the {\c&H41A4D9&}market{\c&HE4EDF2&}
+Dialogue: 0,0:00:10.10,0:00:10.20,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} shrinking.
+Dialogue: 0,0:00:10.20,0:00:10.79,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}shrinking.{\c&HE4EDF2&}
+Dialogue: 0,0:00:11.11,0:00:11.33,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Two{\c&HE4EDF2&} giants want you.
+Dialogue: 0,0:00:11.33,0:00:11.74,C,,0,0,0,,{\pos(540,1400)\fs104}Two {\c&H41A4D9&}giants{\c&HE4EDF2&} want you.
+Dialogue: 0,0:00:11.74,0:00:11.94,C,,0,0,0,,{\pos(540,1400)\fs104}Two giants {\c&H41A4D9&}want{\c&HE4EDF2&} you.
+Dialogue: 0,0:00:11.94,0:00:12.27,C,,0,0,0,,{\pos(540,1400)\fs104}Two giants want {\c&H41A4D9&}you.{\c&HE4EDF2&}
+Dialogue: 0,0:00:12.49,0:00:12.87,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Option{\c&HE4EDF2&} one:
+Dialogue: 0,0:00:12.87,0:00:13.23,C,,0,0,0,,{\pos(540,1400)\fs104}Option {\c&H41A4D9&}one:{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.35,0:00:13.87,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Google.{\c&HE4EDF2&}
+Dialogue: 0,0:00:14.09,0:00:14.48,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Android{\c&HE4EDF2&}
+Dialogue: 0,0:00:14.48,0:00:14.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} growing fast.
+Dialogue: 0,0:00:14.60,0:00:14.92,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}growing{\c&HE4EDF2&} fast.
+Dialogue: 0,0:00:14.92,0:00:15.49,C,,0,0,0,,{\pos(540,1400)\fs104}is growing {\c&H41A4D9&}fast.{\c&HE4EDF2&}
+Dialogue: 0,0:00:15.65,0:00:15.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} danger
+Dialogue: 0,0:00:15.78,0:00:16.08,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}danger{\c&HE4EDF2&}
+Dialogue: 0,0:00:16.08,0:00:16.16,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} that Samsung
+Dialogue: 0,0:00:16.16,0:00:16.32,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}that{\c&HE4EDF2&} Samsung
+Dialogue: 0,0:00:16.32,0:00:16.78,C,,0,0,0,,{\pos(540,1400)\fs104}is that {\c&H41A4D9&}Samsung{\c&HE4EDF2&}
+Dialogue: 0,0:00:16.78,0:00:16.92,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} already
+Dialogue: 0,0:00:16.92,0:00:17.27,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}already{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.27,0:00:17.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}strong{\c&HE4EDF2&} there,
+Dialogue: 0,0:00:17.68,0:00:17.93,C,,0,0,0,,{\pos(540,1400)\fs104}strong {\c&H41A4D9&}there,{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.93,0:00:18.06,C,,0,0,0,,{\pos(540,1400)\fs98\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} you'd be one more
+Dialogue: 0,0:00:18.06,0:00:18.24,C,,0,0,0,,{\pos(540,1400)\fs98}and {\c&H41A4D9&}you'd{\c&HE4EDF2&} be one more
+Dialogue: 0,0:00:18.24,0:00:18.49,C,,0,0,0,,{\pos(540,1400)\fs98}and you'd {\c&H41A4D9&}be{\c&HE4EDF2&} one more
+Dialogue: 0,0:00:18.49,0:00:18.68,C,,0,0,0,,{\pos(540,1400)\fs98}and you'd be {\c&H41A4D9&}one{\c&HE4EDF2&} more
+Dialogue: 0,0:00:18.68,0:00:18.92,C,,0,0,0,,{\pos(540,1400)\fs98}and you'd be one {\c&H41A4D9&}more{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.92,0:00:19.12,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}name{\c&HE4EDF2&} in the crowd.
+Dialogue: 0,0:00:19.12,0:00:19.20,C,,0,0,0,,{\pos(540,1400)\fs104}name {\c&H41A4D9&}in{\c&HE4EDF2&} the crowd.
+Dialogue: 0,0:00:19.20,0:00:19.32,C,,0,0,0,,{\pos(540,1400)\fs104}name in {\c&H41A4D9&}the{\c&HE4EDF2&} crowd.
+Dialogue: 0,0:00:19.32,0:00:19.85,C,,0,0,0,,{\pos(540,1400)\fs104}name in the {\c&H41A4D9&}crowd.{\c&HE4EDF2&}
+Dialogue: 0,0:00:20.27,0:00:20.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Option{\c&HE4EDF2&} two:
+Dialogue: 0,0:00:20.54,0:00:20.89,C,,0,0,0,,{\pos(540,1400)\fs104}Option {\c&H41A4D9&}two:{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.11,0:00:21.89,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Microsoft.{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.13,0:00:22.48,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Windows{\c&HE4EDF2&} Phone is only
+Dialogue: 0,0:00:22.48,0:00:22.74,C,,0,0,0,,{\pos(540,1400)\fs96}Windows {\c&H41A4D9&}Phone{\c&HE4EDF2&} is only
+Dialogue: 0,0:00:22.74,0:00:22.86,C,,0,0,0,,{\pos(540,1400)\fs96}Windows Phone {\c&H41A4D9&}is{\c&HE4EDF2&} only
+Dialogue: 0,0:00:22.86,0:00:23.08,C,,0,0,0,,{\pos(540,1400)\fs96}Windows Phone is {\c&H41A4D9&}only{\c&HE4EDF2&}
+Dialogue: 0,0:00:23.08,0:00:23.19,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} few months old,
+Dialogue: 0,0:00:23.19,0:00:23.42,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}few{\c&HE4EDF2&} months old,
+Dialogue: 0,0:00:23.42,0:00:23.70,C,,0,0,0,,{\pos(540,1400)\fs104}a few {\c&H41A4D9&}months{\c&HE4EDF2&} old,
+Dialogue: 0,0:00:23.70,0:00:23.93,C,,0,0,0,,{\pos(540,1400)\fs104}a few months {\c&H41A4D9&}old,{\c&HE4EDF2&}
+Dialogue: 0,0:00:23.93,0:00:24.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} it's far behind.
+Dialogue: 0,0:00:24.08,0:00:24.27,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}it's{\c&HE4EDF2&} far behind.
+Dialogue: 0,0:00:24.27,0:00:24.56,C,,0,0,0,,{\pos(540,1400)\fs104}and it's {\c&H41A4D9&}far{\c&HE4EDF2&} behind.
+Dialogue: 0,0:00:24.56,0:00:25.15,C,,0,0,0,,{\pos(540,1400)\fs104}and it's far {\c&H41A4D9&}behind.{\c&HE4EDF2&}
+Dialogue: 0,0:00:25.29,0:00:25.49,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} Microsoft needs
+Dialogue: 0,0:00:25.49,0:00:26.00,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}Microsoft{\c&HE4EDF2&} needs
+Dialogue: 0,0:00:26.00,0:00:26.26,C,,0,0,0,,{\pos(540,1400)\fs104}But Microsoft {\c&H41A4D9&}needs{\c&HE4EDF2&}
+Dialogue: 0,0:00:26.26,0:00:26.34,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} big partner,
+Dialogue: 0,0:00:26.34,0:00:26.61,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}big{\c&HE4EDF2&} partner,
+Dialogue: 0,0:00:26.61,0:00:27.15,C,,0,0,0,,{\pos(540,1400)\fs104}a big {\c&H41A4D9&}partner,{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.15,0:00:27.26,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} it's ready
+Dialogue: 0,0:00:27.26,0:00:27.44,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}it's{\c&HE4EDF2&} ready
+Dialogue: 0,0:00:27.44,0:00:27.66,C,,0,0,0,,{\pos(540,1400)\fs104}and it's {\c&H41A4D9&}ready{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.66,0:00:27.76,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}to{\c&HE4EDF2&} pay you billions
+Dialogue: 0,0:00:27.76,0:00:27.98,C,,0,0,0,,{\pos(540,1400)\fs104}to {\c&H41A4D9&}pay{\c&HE4EDF2&} you billions
+Dialogue: 0,0:00:27.98,0:00:28.23,C,,0,0,0,,{\pos(540,1400)\fs104}to pay {\c&H41A4D9&}you{\c&HE4EDF2&} billions
+Dialogue: 0,0:00:28.23,0:00:28.74,C,,0,0,0,,{\pos(540,1400)\fs104}to pay you {\c&H41A4D9&}billions{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.74,0:00:28.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}of{\c&HE4EDF2&} dollars.
+Dialogue: 0,0:00:28.84,0:00:29.43,C,,0,0,0,,{\pos(540,1400)\fs104}of {\c&H41A4D9&}dollars.{\c&HE4EDF2&}
+Dialogue: 0,0:00:29.83,0:00:30.02,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Take{\c&HE4EDF2&} a second.
+Dialogue: 0,0:00:30.02,0:00:30.08,C,,0,0,0,,{\pos(540,1400)\fs104}Take {\c&H41A4D9&}a{\c&HE4EDF2&} second.
+Dialogue: 0,0:00:30.08,0:00:30.53,C,,0,0,0,,{\pos(540,1400)\fs104}Take a {\c&H41A4D9&}second.{\c&HE4EDF2&}
+Dialogue: 0,0:00:30.87,0:00:31.02,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}What{\c&HE4EDF2&} would you do?
+Dialogue: 0,0:00:31.02,0:00:31.25,C,,0,0,0,,{\pos(540,1400)\fs104}What {\c&H41A4D9&}would{\c&HE4EDF2&} you do?
+Dialogue: 0,0:00:31.25,0:00:31.44,C,,0,0,0,,{\pos(540,1400)\fs104}What would {\c&H41A4D9&}you{\c&HE4EDF2&} do?
+Dialogue: 0,0:00:31.44,0:00:31.75,C,,0,0,0,,{\pos(540,1400)\fs104}What would you {\c&H41A4D9&}do?{\c&HE4EDF2&}
+Dialogue: 0,0:00:32.47,0:00:32.68,C,,0,0,0,,{\pos(540,1400)\fs98\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Here's{\c&HE4EDF2&} what Nokia did.
+Dialogue: 0,0:00:32.68,0:00:32.84,C,,0,0,0,,{\pos(540,1400)\fs98}Here's {\c&H41A4D9&}what{\c&HE4EDF2&} Nokia did.
+Dialogue: 0,0:00:32.84,0:00:33.26,C,,0,0,0,,{\pos(540,1400)\fs98}Here's what {\c&H41A4D9&}Nokia{\c&HE4EDF2&} did.
+Dialogue: 0,0:00:33.26,0:00:33.63,C,,0,0,0,,{\pos(540,1400)\fs98}Here's what Nokia {\c&H41A4D9&}did.{\c&HE4EDF2&}
+Dialogue: 0,0:00:34.11,0:00:34.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}On{\c&HE4EDF2&} February 11,
+Dialogue: 0,0:00:34.22,0:00:34.79,C,,0,0,0,,{\pos(540,1400)\fs104}On {\c&H41A4D9&}February{\c&HE4EDF2&} 11,
+Dialogue: 0,0:00:34.79,0:00:35.27,C,,0,0,0,,{\pos(540,1400)\fs104}On February {\c&H41A4D9&}11,{\c&HE4EDF2&}
+Dialogue: 0,0:00:35.27,0:00:35.38,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}it{\c&HE4EDF2&} picked Microsoft.
+Dialogue: 0,0:00:35.38,0:00:35.67,C,,0,0,0,,{\pos(540,1400)\fs104}it {\c&H41A4D9&}picked{\c&HE4EDF2&} Microsoft.
+Dialogue: 0,0:00:35.67,0:00:36.45,C,,0,0,0,,{\pos(540,1400)\fs104}it picked {\c&H41A4D9&}Microsoft.{\c&HE4EDF2&}
+Dialogue: 0,0:00:36.91,0:00:37.15,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}That{\c&HE4EDF2&} same day,
+Dialogue: 0,0:00:37.15,0:00:37.44,C,,0,0,0,,{\pos(540,1400)\fs104}That {\c&H41A4D9&}same{\c&HE4EDF2&} day,
+Dialogue: 0,0:00:37.44,0:00:37.75,C,,0,0,0,,{\pos(540,1400)\fs104}That same {\c&H41A4D9&}day,{\c&HE4EDF2&}
+Dialogue: 0,0:00:37.75,0:00:37.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}its{\c&HE4EDF2&} shares fell about
+Dialogue: 0,0:00:37.94,0:00:38.30,C,,0,0,0,,{\pos(540,1400)\fs104}its {\c&H41A4D9&}shares{\c&HE4EDF2&} fell about
+Dialogue: 0,0:00:38.30,0:00:38.54,C,,0,0,0,,{\pos(540,1400)\fs104}its shares {\c&H41A4D9&}fell{\c&HE4EDF2&} about
+Dialogue: 0,0:00:38.54,0:00:38.81,C,,0,0,0,,{\pos(540,1400)\fs104}its shares fell {\c&H41A4D9&}about{\c&HE4EDF2&}
+Dialogue: 0,0:00:38.81,0:00:39.43,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}fourteen{\c&HE4EDF2&} percent.
+Dialogue: 0,0:00:39.43,0:00:40.07,C,,0,0,0,,{\pos(540,1400)\fs104}fourteen {\c&H41A4D9&}percent.{\c&HE4EDF2&}
+Dialogue: 0,0:00:40.75,0:00:40.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} chief executive,
+Dialogue: 0,0:00:40.86,0:00:41.06,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}chief{\c&HE4EDF2&} executive,
+Dialogue: 0,0:00:41.06,0:00:41.69,C,,0,0,0,,{\pos(540,1400)\fs104}The chief {\c&H41A4D9&}executive,{\c&HE4EDF2&}
+Dialogue: 0,0:00:41.69,0:00:42.06,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Stephen{\c&HE4EDF2&} Elop,
+Dialogue: 0,0:00:42.06,0:00:42.55,C,,0,0,0,,{\pos(540,1400)\fs104}Stephen {\c&H41A4D9&}Elop,{\c&HE4EDF2&}
+Dialogue: 0,0:00:42.61,0:00:42.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}later{\c&HE4EDF2&} said
+Dialogue: 0,0:00:42.86,0:00:43.00,C,,0,0,0,,{\pos(540,1400)\fs104}later {\c&H41A4D9&}said{\c&HE4EDF2&}
+Dialogue: 0,0:00:43.00,0:00:43.27,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}that{\c&HE4EDF2&} Android would
+Dialogue: 0,0:00:43.27,0:00:43.72,C,,0,0,0,,{\pos(540,1400)\fs104}that {\c&H41A4D9&}Android{\c&HE4EDF2&} would
+Dialogue: 0,0:00:43.72,0:00:43.86,C,,0,0,0,,{\pos(540,1400)\fs104}that Android {\c&H41A4D9&}would{\c&HE4EDF2&}
+Dialogue: 0,0:00:43.86,0:00:44.00,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}have{\c&HE4EDF2&} put Nokia
+Dialogue: 0,0:00:44.00,0:00:44.19,C,,0,0,0,,{\pos(540,1400)\fs104}have {\c&H41A4D9&}put{\c&HE4EDF2&} Nokia
+Dialogue: 0,0:00:44.19,0:00:44.67,C,,0,0,0,,{\pos(540,1400)\fs104}have put {\c&H41A4D9&}Nokia{\c&HE4EDF2&}
+Dialogue: 0,0:00:44.67,0:00:44.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}on{\c&HE4EDF2&} a collision course
+Dialogue: 0,0:00:44.78,0:00:44.88,C,,0,0,0,,{\pos(540,1400)\fs104}on {\c&H41A4D9&}a{\c&HE4EDF2&} collision course
+Dialogue: 0,0:00:44.88,0:00:45.38,C,,0,0,0,,{\pos(540,1400)\fs104}on a {\c&H41A4D9&}collision{\c&HE4EDF2&} course
+Dialogue: 0,0:00:45.38,0:00:45.66,C,,0,0,0,,{\pos(540,1400)\fs104}on a collision {\c&H41A4D9&}course{\c&HE4EDF2&}
+Dialogue: 0,0:00:45.66,0:00:45.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}with{\c&HE4EDF2&} Samsung.
+Dialogue: 0,0:00:45.84,0:00:46.51,C,,0,0,0,,{\pos(540,1400)\fs104}with {\c&H41A4D9&}Samsung.{\c&HE4EDF2&}
+Dialogue: 0,0:00:46.63,0:00:46.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}And{\c&HE4EDF2&} on that point,
+Dialogue: 0,0:00:46.78,0:00:46.88,C,,0,0,0,,{\pos(540,1400)\fs104}And {\c&H41A4D9&}on{\c&HE4EDF2&} that point,
+Dialogue: 0,0:00:46.88,0:00:47.06,C,,0,0,0,,{\pos(540,1400)\fs104}And on {\c&H41A4D9&}that{\c&HE4EDF2&} point,
+Dialogue: 0,0:00:47.06,0:00:47.49,C,,0,0,0,,{\pos(540,1400)\fs104}And on that {\c&H41A4D9&}point,{\c&HE4EDF2&}
+Dialogue: 0,0:00:47.55,0:00:47.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} numbers
+Dialogue: 0,0:00:47.68,0:00:47.94,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}numbers{\c&HE4EDF2&}
+Dialogue: 0,0:00:47.94,0:00:48.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}are{\c&HE4EDF2&} on his side.
+Dialogue: 0,0:00:48.08,0:00:48.18,C,,0,0,0,,{\pos(540,1400)\fs104}are {\c&H41A4D9&}on{\c&HE4EDF2&} his side.
+Dialogue: 0,0:00:48.18,0:00:48.30,C,,0,0,0,,{\pos(540,1400)\fs104}are on {\c&H41A4D9&}his{\c&HE4EDF2&} side.
+Dialogue: 0,0:00:48.30,0:00:48.77,C,,0,0,0,,{\pos(540,1400)\fs104}are on his {\c&H41A4D9&}side.{\c&HE4EDF2&}
+Dialogue: 0,0:00:48.97,0:00:49.12,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}By{\c&HE4EDF2&} the fall of 2013,
+Dialogue: 0,0:00:49.12,0:00:49.24,C,,0,0,0,,{\pos(540,1400)\fs104}By {\c&H41A4D9&}the{\c&HE4EDF2&} fall of 2013,
+Dialogue: 0,0:00:49.24,0:00:49.52,C,,0,0,0,,{\pos(540,1400)\fs104}By the {\c&H41A4D9&}fall{\c&HE4EDF2&} of 2013,
+Dialogue: 0,0:00:49.52,0:00:49.64,C,,0,0,0,,{\pos(540,1400)\fs104}By the fall {\c&H41A4D9&}of{\c&HE4EDF2&} 2013,
+Dialogue: 0,0:00:49.64,0:00:50.49,C,,0,0,0,,{\pos(540,1400)\fs104}By the fall of {\c&H41A4D9&}2013,{\c&HE4EDF2&}
+Dialogue: 0,0:00:50.57,0:00:50.98,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Samsung{\c&HE4EDF2&} was selling
+Dialogue: 0,0:00:50.98,0:00:51.10,C,,0,0,0,,{\pos(540,1400)\fs104}Samsung {\c&H41A4D9&}was{\c&HE4EDF2&} selling
+Dialogue: 0,0:00:51.10,0:00:51.38,C,,0,0,0,,{\pos(540,1400)\fs104}Samsung was {\c&H41A4D9&}selling{\c&HE4EDF2&}
+Dialogue: 0,0:00:51.38,0:00:51.52,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}more{\c&HE4EDF2&} than twice
+Dialogue: 0,0:00:51.52,0:00:51.71,C,,0,0,0,,{\pos(540,1400)\fs104}more {\c&H41A4D9&}than{\c&HE4EDF2&} twice
+Dialogue: 0,0:00:51.71,0:00:52.14,C,,0,0,0,,{\pos(540,1400)\fs104}more than {\c&H41A4D9&}twice{\c&HE4EDF2&}
+Dialogue: 0,0:00:52.14,0:00:52.28,C,,0,0,0,,{\pos(540,1400)\fs100\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}as{\c&HE4EDF2&} many smartphones
+Dialogue: 0,0:00:52.28,0:00:52.50,C,,0,0,0,,{\pos(540,1400)\fs100}as {\c&H41A4D9&}many{\c&HE4EDF2&} smartphones
+Dialogue: 0,0:00:52.50,0:00:53.02,C,,0,0,0,,{\pos(540,1400)\fs100}as many {\c&H41A4D9&}smartphones{\c&HE4EDF2&}
+Dialogue: 0,0:00:53.02,0:00:53.27,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}as{\c&HE4EDF2&} Apple.
+Dialogue: 0,0:00:53.27,0:00:53.73,C,,0,0,0,,{\pos(540,1400)\fs104}as {\c&H41A4D9&}Apple.{\c&HE4EDF2&}
+Dialogue: 0,0:00:54.21,0:00:54.38,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} look at the other
+Dialogue: 0,0:00:54.38,0:00:54.54,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}look{\c&HE4EDF2&} at the other
+Dialogue: 0,0:00:54.54,0:00:54.62,C,,0,0,0,,{\pos(540,1400)\fs104}But look {\c&H41A4D9&}at{\c&HE4EDF2&} the other
+Dialogue: 0,0:00:54.62,0:00:54.78,C,,0,0,0,,{\pos(540,1400)\fs104}But look at {\c&H41A4D9&}the{\c&HE4EDF2&} other
+Dialogue: 0,0:00:54.78,0:00:54.96,C,,0,0,0,,{\pos(540,1400)\fs104}But look at the {\c&H41A4D9&}other{\c&HE4EDF2&}
+Dialogue: 0,0:00:54.96,0:00:55.14,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}side{\c&HE4EDF2&} of the bet.
+Dialogue: 0,0:00:55.14,0:00:55.22,C,,0,0,0,,{\pos(540,1400)\fs104}side {\c&H41A4D9&}of{\c&HE4EDF2&} the bet.
+Dialogue: 0,0:00:55.22,0:00:55.32,C,,0,0,0,,{\pos(540,1400)\fs104}side of {\c&H41A4D9&}the{\c&HE4EDF2&} bet.
+Dialogue: 0,0:00:55.32,0:00:55.73,C,,0,0,0,,{\pos(540,1400)\fs104}side of the {\c&H41A4D9&}bet.{\c&HE4EDF2&}
+Dialogue: 0,0:00:55.89,0:00:55.98,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} that same quarter,
+Dialogue: 0,0:00:55.98,0:00:56.16,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}that{\c&HE4EDF2&} same quarter,
+Dialogue: 0,0:00:56.16,0:00:56.42,C,,0,0,0,,{\pos(540,1400)\fs104}In that {\c&H41A4D9&}same{\c&HE4EDF2&} quarter,
+Dialogue: 0,0:00:56.42,0:00:56.93,C,,0,0,0,,{\pos(540,1400)\fs104}In that same {\c&H41A4D9&}quarter,{\c&HE4EDF2&}
+Dialogue: 0,0:00:57.09,0:00:57.50,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Android{\c&HE4EDF2&} ran on about
+Dialogue: 0,0:00:57.50,0:00:57.74,C,,0,0,0,,{\pos(540,1400)\fs104}Android {\c&H41A4D9&}ran{\c&HE4EDF2&} on about
+Dialogue: 0,0:00:57.74,0:00:57.84,C,,0,0,0,,{\pos(540,1400)\fs104}Android ran {\c&H41A4D9&}on{\c&HE4EDF2&} about
+Dialogue: 0,0:00:57.84,0:00:58.17,C,,0,0,0,,{\pos(540,1400)\fs104}Android ran on {\c&H41A4D9&}about{\c&HE4EDF2&}
+Dialogue: 0,0:00:58.17,0:00:58.72,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}eighty-two{\c&HE4EDF2&} percent
+Dialogue: 0,0:00:58.72,0:00:59.04,C,,0,0,0,,{\pos(540,1400)\fs104}eighty-two {\c&H41A4D9&}percent{\c&HE4EDF2&}
+Dialogue: 0,0:00:59.04,0:00:59.12,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}of{\c&HE4EDF2&} the smartphones
+Dialogue: 0,0:00:59.12,0:00:59.24,C,,0,0,0,,{\pos(540,1400)\fs104}of {\c&H41A4D9&}the{\c&HE4EDF2&} smartphones
+Dialogue: 0,0:00:59.24,0:00:59.74,C,,0,0,0,,{\pos(540,1400)\fs104}of the {\c&H41A4D9&}smartphones{\c&HE4EDF2&}
+Dialogue: 0,0:00:59.74,0:01:00.02,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}sold{\c&HE4EDF2&} in the world.
+Dialogue: 0,0:01:00.02,0:01:00.10,C,,0,0,0,,{\pos(540,1400)\fs104}sold {\c&H41A4D9&}in{\c&HE4EDF2&} the world.
+Dialogue: 0,0:01:00.10,0:01:00.22,C,,0,0,0,,{\pos(540,1400)\fs104}sold in {\c&H41A4D9&}the{\c&HE4EDF2&} world.
+Dialogue: 0,0:01:00.22,0:01:00.75,C,,0,0,0,,{\pos(540,1400)\fs104}sold in the {\c&H41A4D9&}world.{\c&HE4EDF2&}
+Dialogue: 0,0:01:01.07,0:01:01.38,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Windows{\c&HE4EDF2&} Phone?
+Dialogue: 0,0:01:01.38,0:01:01.83,C,,0,0,0,,{\pos(540,1400)\fs104}Windows {\c&H41A4D9&}Phone?{\c&HE4EDF2&}
+Dialogue: 0,0:01:02.05,0:01:02.24,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Less{\c&HE4EDF2&} than
+Dialogue: 0,0:01:02.24,0:01:02.53,C,,0,0,0,,{\pos(540,1400)\fs104}Less {\c&H41A4D9&}than{\c&HE4EDF2&}
+Dialogue: 0,0:01:02.53,0:01:02.82,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}four{\c&HE4EDF2&} percent.
+Dialogue: 0,0:01:02.82,0:01:03.37,C,,0,0,0,,{\pos(540,1400)\fs104}four {\c&H41A4D9&}percent.{\c&HE4EDF2&}
+Dialogue: 0,0:01:03.67,0:01:03.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}And{\c&HE4EDF2&} by then,
+Dialogue: 0,0:01:03.78,0:01:03.92,C,,0,0,0,,{\pos(540,1400)\fs104}And {\c&H41A4D9&}by{\c&HE4EDF2&} then,
+Dialogue: 0,0:01:03.92,0:01:04.29,C,,0,0,0,,{\pos(540,1400)\fs104}And by {\c&H41A4D9&}then,{\c&HE4EDF2&}
+Dialogue: 0,0:01:04.45,0:01:04.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Nokia{\c&HE4EDF2&} had already
+Dialogue: 0,0:01:04.84,0:01:05.03,C,,0,0,0,,{\pos(540,1400)\fs104}Nokia {\c&H41A4D9&}had{\c&HE4EDF2&} already
+Dialogue: 0,0:01:05.03,0:01:05.40,C,,0,0,0,,{\pos(540,1400)\fs104}Nokia had {\c&H41A4D9&}already{\c&HE4EDF2&}
+Dialogue: 0,0:01:05.40,0:01:05.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}agreed{\c&HE4EDF2&} to sell
+Dialogue: 0,0:01:05.68,0:01:05.78,C,,0,0,0,,{\pos(540,1400)\fs104}agreed {\c&H41A4D9&}to{\c&HE4EDF2&} sell
+Dialogue: 0,0:01:05.78,0:01:06.04,C,,0,0,0,,{\pos(540,1400)\fs104}agreed to {\c&H41A4D9&}sell{\c&HE4EDF2&}
+Dialogue: 0,0:01:06.04,0:01:06.18,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}its{\c&HE4EDF2&} phone business.
+Dialogue: 0,0:01:06.18,0:01:06.42,C,,0,0,0,,{\pos(540,1400)\fs104}its {\c&H41A4D9&}phone{\c&HE4EDF2&} business.
+Dialogue: 0,0:01:06.42,0:01:06.97,C,,0,0,0,,{\pos(540,1400)\fs104}its phone {\c&H41A4D9&}business.{\c&HE4EDF2&}
+Dialogue: 0,0:01:07.31,0:01:07.44,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}To{\c&HE4EDF2&} Microsoft.
+Dialogue: 0,0:01:07.44,0:01:08.17,C,,0,0,0,,{\pos(540,1400)\fs104}To {\c&H41A4D9&}Microsoft.{\c&HE4EDF2&}
+Dialogue: 0,0:01:08.61,0:01:08.88,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Nobody{\c&HE4EDF2&} can prove
+Dialogue: 0,0:01:08.88,0:01:09.04,C,,0,0,0,,{\pos(540,1400)\fs104}Nobody {\c&H41A4D9&}can{\c&HE4EDF2&} prove
+Dialogue: 0,0:01:09.04,0:01:09.26,C,,0,0,0,,{\pos(540,1400)\fs104}Nobody can {\c&H41A4D9&}prove{\c&HE4EDF2&}
+Dialogue: 0,0:01:09.26,0:01:09.51,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}that{\c&HE4EDF2&} Android would
+Dialogue: 0,0:01:09.51,0:01:09.86,C,,0,0,0,,{\pos(540,1400)\fs104}that {\c&H41A4D9&}Android{\c&HE4EDF2&} would
+Dialogue: 0,0:01:09.86,0:01:10.02,C,,0,0,0,,{\pos(540,1400)\fs104}that Android {\c&H41A4D9&}would{\c&HE4EDF2&}
+Dialogue: 0,0:01:10.02,0:01:10.14,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}have{\c&HE4EDF2&} saved it.
+Dialogue: 0,0:01:10.14,0:01:10.44,C,,0,0,0,,{\pos(540,1400)\fs104}have {\c&H41A4D9&}saved{\c&HE4EDF2&} it.
+Dialogue: 0,0:01:10.44,0:01:10.71,C,,0,0,0,,{\pos(540,1400)\fs104}have saved {\c&H41A4D9&}it.{\c&HE4EDF2&}
+Dialogue: 0,0:01:11.13,0:01:11.51,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So,{\c&HE4EDF2&} which one would
+Dialogue: 0,0:01:11.51,0:01:11.74,C,,0,0,0,,{\pos(540,1400)\fs104}So, {\c&H41A4D9&}which{\c&HE4EDF2&} one would
+Dialogue: 0,0:01:11.74,0:01:11.84,C,,0,0,0,,{\pos(540,1400)\fs104}So, which {\c&H41A4D9&}one{\c&HE4EDF2&} would
+Dialogue: 0,0:01:11.84,0:01:12.06,C,,0,0,0,,{\pos(540,1400)\fs104}So, which one {\c&H41A4D9&}would{\c&HE4EDF2&}
+Dialogue: 0,0:01:12.06,0:01:12.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}you{\c&HE4EDF2&} have picked?
+Dialogue: 0,0:01:12.22,0:01:12.36,C,,0,0,0,,{\pos(540,1400)\fs104}you {\c&H41A4D9&}have{\c&HE4EDF2&} picked?
+Dialogue: 0,0:01:12.36,0:01:12.77,C,,0,0,0,,{\pos(540,1400)\fs104}you have {\c&H41A4D9&}picked?{\c&HE4EDF2&}
+Dialogue: 0,0:01:13.11,0:01:13.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} full case
+Dialogue: 0,0:01:13.22,0:01:13.38,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}full{\c&HE4EDF2&} case
+Dialogue: 0,0:01:13.38,0:01:13.68,C,,0,0,0,,{\pos(540,1400)\fs104}The full {\c&H41A4D9&}case{\c&HE4EDF2&}
+Dialogue: 0,0:01:13.68,0:01:13.80,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} on the channel.
+Dialogue: 0,0:01:13.80,0:01:13.90,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}on{\c&HE4EDF2&} the channel.
+Dialogue: 0,0:01:13.90,0:01:14.00,C,,0,0,0,,{\pos(540,1400)\fs104}is on {\c&H41A4D9&}the{\c&HE4EDF2&} channel.
+Dialogue: 0,0:01:14.00,0:01:14.49,C,,0,0,0,,{\pos(540,1400)\fs104}is on the {\c&H41A4D9&}channel.{\c&HE4EDF2&}

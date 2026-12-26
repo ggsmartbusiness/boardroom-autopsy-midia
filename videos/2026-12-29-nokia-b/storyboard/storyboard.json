@@ -1,0 +1,443 @@
+{
+ "titulo": "Microsoft or Google: what would you do with Nokia?",
+ "tipo": "short",
+ "quadro": "What Would You Do?",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "On February 11"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "elop",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.46,
+    0.45
+   ],
+   "gancho": "Microsoft *or* Google?"
+  },
+  {
+   "em": "or on Google",
+   "tipo": "foto",
+   "imagem": "gplex",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "gancho": "Microsoft *or* Google?"
+  },
+  {
+   "em": "It's February 2011",
+   "tipo": "foto",
+   "imagem": "old",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "legenda": [
+    "February 2011",
+    "You run Nokia"
+   ]
+  },
+  {
+   "em": "and you run",
+   "tipo": "foto",
+   "imagem": "store",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "But your software",
+   "tipo": "foto",
+   "imagem": "n8",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.27,
+    0.45
+   ]
+  },
+  {
+   "em": "and your share",
+   "tipo": "foto",
+   "imagem": "n97",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "em": "Two giants want",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Two giants *want you*"
+   },
+   "transicao": "flash",
+   "fundo": "old2"
+  },
+  {
+   "em": "Option one",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Option 1: Google",
+    "itens": [
+     {
+      "texto": "Android"
+     },
+     {
+      "texto": "Growing fast",
+      "em": "growing fast"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "andr"
+  },
+  {
+   "em": "The danger is",
+   "tipo": "foto",
+   "imagem": "gals2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "and you'd be",
+   "tipo": "foto",
+   "imagem": "desire",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Option two",
+   "tipo": "anima",
+   "modelo": "lista",
+   "dados": {
+    "titulo": "Option 2: Microsoft",
+    "itens": [
+     {
+      "texto": "Windows Phone"
+     },
+     {
+      "texto": "Only months old",
+      "em": "only a few months"
+     },
+     {
+      "texto": "Far behind",
+      "em": "it's far behind"
+     }
+    ]
+   },
+   "transicao": "cortina",
+   "fundo": "wp7b"
+  },
+  {
+   "em": "But Microsoft needs",
+   "tipo": "foto",
+   "imagem": "msft",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "em": "ready to pay",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*Billions* of dollars",
+    "rotulo": "per Nokia and Microsoft"
+   },
+   "transicao": "zoom",
+   "fundo": "msair"
+  },
+  {
+   "em": "Take a second",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "What would *you* do?"
+   },
+   "transicao": "flash",
+   "fundo": "n95b"
+  },
+  {
+   "em": "Here's what Nokia",
+   "tipo": "foto",
+   "imagem": "elop3",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "em": "On February 11",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "February 11, 2011",
+    "titulo": "Nokia picks Microsoft"
+   },
+   "transicao": "flash",
+   "fundo": "wp7b",
+   "som": "impacto"
+  },
+  {
+   "em": "That same day",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "olho": "Nokia shares, same day",
+    "valor": 14,
+    "prefixo": "-",
+    "sufixo": "%",
+    "rotulo": "in one day",
+    "em": "fourteen percent",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "old"
+  },
+  {
+   "em": "The chief executive",
+   "tipo": "foto",
+   "imagem": "elop08",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.33,
+    0.35
+   ],
+   "legenda": [
+    "Stephen Elop",
+    "Nokia CEO"
+   ]
+  },
+  {
+   "em": "later said that",
+   "tipo": "foto",
+   "imagem": "andr",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "em": "on a collision",
+   "tipo": "foto",
+   "imagem": "gals",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "And on that point",
+   "tipo": "foto",
+   "imagem": "elop08",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.33,
+    0.32
+   ]
+  },
+  {
+   "em": "By the fall of",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Samsung",
+     "valor": "2x+",
+     "nota": "smartphones sold"
+    },
+    "b": {
+     "rotulo": "Apple",
+     "valor": "1x",
+     "nota": "fall of 2013",
+     "em": "smartphones as Apple"
+    }
+   },
+   "transicao": "zoom",
+   "fundo": "gals2"
+  },
+  {
+   "em": "But look at",
+   "tipo": "foto",
+   "imagem": "lum800",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "em": "In that same quarter",
+   "tipo": "foto",
+   "imagem": "g1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "eighty-two percent",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "Smartphones sold, Q3 2013",
+    "sufixo": "%",
+    "casas": 1,
+    "itens": [
+     {
+      "rotulo": "Android",
+      "valor": 81.9
+     },
+     {
+      "rotulo": "Windows Phone",
+      "valor": 3.6,
+      "cor": "red",
+      "em": "Windows Phone? Less"
+     }
+    ],
+    "fonte": "Gartner"
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "And by then",
+   "tipo": "foto",
+   "imagem": "lumia",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "September 2013",
+    "Sale agreed"
+   ]
+  },
+  {
+   "em": "To Microsoft",
+   "tipo": "foto",
+   "imagem": "msft",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.7
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Nobody can prove",
+   "tipo": "foto",
+   "imagem": "g1ev",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "em": "So, which one",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Which one would *you* pick?"
+   },
+   "transicao": "zoom",
+   "fundo": "elop"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "lumpock",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

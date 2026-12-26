@@ -29,3 +29,17 @@
 | Marca Nokia licenciada para a HMD em celulares após o negócio com a Microsoft | amplamente noticiado |
 
 Situação atual (conferida em 18/12/2026): a Nokia segue ativa como empresa de redes; o vídeo não fala de ações nem dá recomendação.
+
+## Shorts de 29/12/2026 (Who Killed It?, What Would You Do?, Then vs Now), checados em 26/12/2026
+| Afirmação | Fonte |
+|---|---|
+| Vendas de celulares Android cresceram 888,8% em 2010 (Gartner), com HTC, Samsung e Motorola | TechCrunch 09/02/2011; betanews |
+| 76 entrevistas; gerentes médios com medo de levar más notícias; topo achava o software mais perto de pronto | Vuori e Huy (ASQ 2016), INSEAD; Globe and Mail |
+| Ação da Nokia caiu ~14% no dia do acordo (11/02/2011); Google também cortejou a Nokia | AP via Washington Times e phys.org |
+| Microsoft pagaria à Nokia valores "na casa dos bilhões" | PCWorld; Redmondmag 21/04/2011 |
+| Elop: Android colocaria a Nokia em rota de colisão com a Samsung | Trusted Reviews |
+| 3º tri de 2013: Android 81,9%, Windows Phone 3,6%; Samsung com mais de 2,5x os smartphones da Apple | Gartner via GSMArena, Engadget, betanews |
+| 437,1 mi de celulares em 2007; 37,8% do mercado no ano (Gartner) | Computerwoche; imprensa sobre a Gartner |
+| Sede de vidro vendida por € 170 mi e alugada de volta (dez/2012); Microsoft assume em abr/2014; Nokia vai para Karaportti, também em Espoo | TechCrunch; 6-K (SEC); Wikipedia "Nokia House" |
+| Nvidia: US$ 1 bi, IA e 6G; ações entregues em nov/2025 | Relatório da Nokia (SEC) |
+| HMD lançou 4 celulares básicos Nokia em jul/2026, com botão de assistente de IA; licença até mar/2029 em alguns países | Digital Trends; The Gadgeteer; 6-K da Nokia (SEC) |

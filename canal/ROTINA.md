@@ -47,6 +47,8 @@ Vídeos já agendados não são refeitos.
 
 - **Aprendido em 25/12:** (1) antes de `voz` numa cópia nova do repositório, criar as pastas que o git não guarda: `mkdir -p PASTA/audios/raw PASTA/videos PASTA/legendas PASTA/renders`. (2) Depois da voz, `checar` pode pedir ajuste de tempo; isso muda o storyboard e pede novo ok da pessoa. Mandar os ajustes num card só. (3) Copiar os áudios do longo para `/mnt/project-files/boardroom-autopsy/<caso>/audios`, para não gastar a cota de novo. (4) Nunca usar foto que mostre nome ou remédio de pessoa comum.
 
+- **Aprendido em 26/12:** quadros já usados por longo: #001, #002, #004 e #006 estão com os 6 quadros completos; #003 Nokia também, com os de 29/12. Para dias pares (quadros 1, 2, 3) só resta o #008 Builder.ai; para dias ímpares (4, 5, 6) restam #005 Enron, #007 BlackBerry e #008. Plano: 30/12 Builder.ai, 31/12 Enron, 01/01 BlackBerry.
+
 ## Regras do canal (não negociáveis)
 - **Só entra o que dá para provar** (pedido da pessoa, 23/12): todo fato com fonte, acusação sempre atribuída e com a negativa, nada de suposição sobre intenção; aspas na tela só com o texto literal confirmado (senão, "summary"); rosto de pessoa comum nunca em cena de acusação.
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.
