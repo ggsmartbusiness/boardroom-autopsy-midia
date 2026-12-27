@@ -1,0 +1,473 @@
+{
+ "titulo": "Builder.ai, by the numbers",
+ "tipo": "short",
+ "quadro": "By the Numbers",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "And the last pair"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "calc",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "gancho": "$180M in sales. *Then $45M.*"
+  },
+  {
+   "em": "Then they were",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ],
+   "gancho": "$180M in sales. *Then $45M.*"
+  },
+  {
+   "em": "In this case",
+   "tipo": "foto",
+   "imagem": "bo6",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "em": "Pair one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Pair 1",
+    "titulo": "2023 sales"
+   },
+   "transicao": "cortina",
+   "fundo": "calc"
+  },
+  {
+   "em": "The company's own figure",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 180,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "2023 sales, company figure",
+    "em": "a hundred and eighty"
+   },
+   "transicao": "zoom",
+   "fundo": "bo12"
+  },
+  {
+   "em": "After a review",
+   "tipo": "foto",
+   "imagem": "brk",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "legenda": [
+    "Source",
+    "Financial Times"
+   ]
+  },
+  {
+   "em": "it was cut to",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Before review",
+     "valor": "$180M",
+     "nota": "2023 sales"
+    },
+    "b": {
+     "rotulo": "After review",
+     "valor": "$45M",
+     "nota": "2023 sales, about",
+     "em": "forty-five"
+    }
+   },
+   "transicao": "zoom",
+   "som": "impacto"
+  },
+  {
+   "em": "Pair two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Pair 2",
+    "titulo": "2024 sales"
+   },
+   "transicao": "cortina",
+   "fundo": "moeda"
+  },
+  {
+   "em": "The forecast given",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "two hundred and twenty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 220,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "2024 forecast",
+    "em": "two hundred and twenty"
+   },
+   "transicao": "zoom",
+   "fundo": "moeda"
+  },
+  {
+   "em": "according to Bloomberg",
+   "tipo": "foto",
+   "imagem": "blo",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "legenda": [
+    "Source",
+    "Bloomberg"
+   ]
+  },
+  {
+   "em": "The actual figure",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 50,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "2024 actual, about",
+    "em": "about fifty",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "calc",
+   "som": "impacto"
+  },
+  {
+   "em": "Pair three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Pair 3",
+    "titulo": "The robot"
+   },
+   "transicao": "cortina",
+   "fundo": "code"
+  },
+  {
+   "em": "Former staff said",
+   "tipo": "foto",
+   "imagem": "leg",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "was meant to handle",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 80,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "of a project, the plan",
+    "em": "eighty percent"
+   },
+   "transicao": "zoom",
+   "fundo": "code"
+  },
+  {
+   "em": "But they also said",
+   "tipo": "foto",
+   "imagem": "tecl",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "people did the",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*People* did most of the work",
+    "rotulo": "former staff, Rest of World"
+   },
+   "transicao": "zoom",
+   "fundo": "tecl"
+  },
+  {
+   "em": "Pair four",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Pair 4",
+    "titulo": "The loan"
+   },
+   "transicao": "cortina",
+   "fundo": "sig"
+  },
+  {
+   "em": "In October 2024",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "October 2024",
+    "$50 million borrowed"
+   ]
+  },
+  {
+   "em": "The next year",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "2024",
+     "valor": "$50M",
+     "nota": "borrowed"
+    },
+    "b": {
+     "rotulo": "2025",
+     "valor": "$37M",
+     "nota": "taken back, about",
+     "em": "thirty-seven"
+    }
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "Pair five",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Pair 5",
+    "titulo": "The calendar"
+   },
+   "transicao": "cortina",
+   "fundo": "wsj"
+  },
+  {
+   "em": "The first public",
+   "tipo": "foto",
+   "imagem": "wsj",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "August 2019",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "em": "The end came",
+   "tipo": "foto",
+   "imagem": "bo14",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "em": "That's six years",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 6,
+    "prefixo": "",
+    "sufixo": " years",
+    "rotulo": "from first doubts to the end",
+    "em": "six years"
+   },
+   "transicao": "zoom",
+   "fundo": "bo6"
+  },
+  {
+   "em": "And the last pair",
+   "tipo": "foto",
+   "imagem": "cofre",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Money raised",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 450,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "raised, about",
+    "em": "four hundred and fifty"
+   },
+   "transicao": "zoom",
+   "fundo": "moeda"
+  },
+  {
+   "em": "Assets listed in",
+   "tipo": "foto",
+   "imagem": "wil",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Wilmington, Delaware",
+    "Chapter 7, June 2025"
+   ]
+  },
+  {
+   "em": "less than ten",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Raised",
+     "valor": "$450M",
+     "nota": "about"
+    },
+    "b": {
+     "rotulo": "Assets listed",
+     "valor": "Under $10M",
+     "nota": "bankruptcy filing",
+     "em": "ten million"
+    }
+   },
+   "transicao": "zoom",
+   "som": "impacto"
+  },
+  {
+   "em": "Lawyers for the founder",
+   "tipo": "foto",
+   "imagem": "sd1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ],
+   "legenda": [
+    "Sachin Dev Duggal",
+    "Founder"
+   ]
+  },
+  {
+   "em": "neither he nor",
+   "tipo": "foto",
+   "imagem": "sd1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "em": "So where did the gap",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.6
+   ]
+  },
+  {
+   "em": "the question investigators",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.6
+   ]
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ]
+  }
+ ]
+}

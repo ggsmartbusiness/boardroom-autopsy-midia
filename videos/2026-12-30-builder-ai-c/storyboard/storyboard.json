@@ -1,0 +1,370 @@
+{
+ "titulo": "Did 700 engineers pretend to be an AI?",
+ "tipo": "short",
+ "quadro": "Myth vs Fact",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "What came first"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "tecl",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "gancho": "700 engineers *posing as an AI?*"
+  },
+  {
+   "em": "It's the most famous",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ],
+   "gancho": "700 engineers *posing as an AI?*"
+  },
+  {
+   "em": "Myth number one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #1",
+    "titulo": "Natasha was 700 people"
+   },
+   "transicao": "flash",
+   "fundo": "bo12"
+  },
+  {
+   "em": "was really seven",
+   "tipo": "foto",
+   "imagem": "blr",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Bangalore, India",
+    "Tech park"
+   ]
+  },
+  {
+   "em": "Fact: the journalist",
+   "tipo": "foto",
+   "imagem": "mesa",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "Then he talked",
+   "tipo": "foto",
+   "imagem": "code",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "and he published",
+   "tipo": "anima",
+   "modelo": "selo",
+   "dados": {
+    "texto": "CORRECTED",
+    "rotulo": "The Pragmatic Engineer, 2025"
+   },
+   "transicao": "zoom",
+   "fundo": "code",
+   "som": "impacto"
+  },
+  {
+   "em": "They said they had",
+   "tipo": "foto",
+   "imagem": "code",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "with a team of",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 15,
+    "prefixo": "",
+    "sufixo": "",
+    "rotulo": "people on the code generator, about",
+    "em": "fifteen"
+   },
+   "transicao": "zoom",
+   "fundo": "srv2"
+  },
+  {
+   "em": "The outside developers",
+   "tipo": "foto",
+   "imagem": "blr",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "But they were building",
+   "tipo": "foto",
+   "imagem": "leg",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "not posing",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Building apps. *Not posing* as a chatbot.",
+    "rotulo": "according to former engineers"
+   },
+   "transicao": "zoom",
+   "fundo": "code"
+  },
+  {
+   "em": "Myth number two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #2",
+    "titulo": "The AI did all the work"
+   },
+   "transicao": "flash",
+   "fundo": "srv2"
+  },
+  {
+   "em": "Fact: former employees",
+   "tipo": "foto",
+   "imagem": "srv1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "em": "that people did",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "*People* did most of it",
+    "rotulo": "former staff, Rest of World"
+   },
+   "transicao": "zoom",
+   "fundo": "tecl"
+  },
+  {
+   "em": "Myth number three",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #3",
+    "titulo": "Nobody raised a doubt"
+   },
+   "transicao": "flash",
+   "fundo": "wsj"
+  },
+  {
+   "em": "Fact: back in 2019",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "February 2019",
+    "A former executive sues"
+   ]
+  },
+  {
+   "em": "and the Wall Street",
+   "tipo": "foto",
+   "imagem": "wsj",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "August 2019",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "em": "how much of the work",
+   "tipo": "foto",
+   "imagem": "wsj",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "The company rejected",
+   "tipo": "foto",
+   "imagem": "bo14",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "em": "Myth number four",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth #4",
+    "titulo": "The robot story killed it"
+   },
+   "transicao": "flash",
+   "fundo": "bo12"
+  },
+  {
+   "em": "Fact: by the time",
+   "tipo": "foto",
+   "imagem": "srv1",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "zoom",
+   "cor": true
+  },
+  {
+   "em": "Builder.ai had already",
+   "tipo": "foto",
+   "imagem": "bo6",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.45
+   ],
+   "legenda": [
+    "May 20, 2025",
+    "Insolvency announced"
+   ]
+  },
+  {
+   "em": "What came first",
+   "tipo": "foto",
+   "imagem": "calc",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Lenders had been given",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "two hundred and twenty",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Forecast",
+     "valor": "$220M",
+     "nota": "2024 sales"
+    },
+    "b": {
+     "rotulo": "Actual",
+     "valor": "$50M",
+     "nota": "2024 sales, about",
+     "em": "about fifty"
+    }
+   },
+   "transicao": "zoom",
+   "som": "impacto"
+  },
+  {
+   "em": "So the joke",
+   "tipo": "foto",
+   "imagem": "srv2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "The real trouble",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The real trouble was *in the sales*"
+   },
+   "transicao": "zoom",
+   "fundo": "moeda",
+   "som": "impacto"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "titulo": "The $50 million loan that ended Builder.ai",
+ "tipo": "short",
+ "quadro": "The Fatal Decision",
+ "trilha": [
+  "immersed"
+ ],
+ "viradas": [
+  "But then the numbers"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "gancho": "$50M borrowed. *Finished in 7 months.*"
+  },
+  {
+   "em": "Seven months later",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ],
+   "gancho": "$50M borrowed. *Finished in 7 months.*"
+  },
+  {
+   "em": "This is the fatal",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Builder.ai",
+    "titulo": "The Fatal Decision"
+   },
+   "transicao": "flash",
+   "fundo": "sig",
+   "som": "impacto"
+  },
+  {
+   "em": "By 2024, the London",
+   "tipo": "foto",
+   "imagem": "bo14",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.45
+   ],
+   "legenda": [
+    "Builder.ai",
+    "London startup"
+   ]
+  },
+  {
+   "em": "four hundred and fifty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 450,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "raised, about",
+    "em": "four hundred and fifty"
+   },
+   "transicao": "zoom",
+   "fundo": "moeda"
+  },
+  {
+   "em": "from names like",
+   "tipo": "foto",
+   "imagem": "ms3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.45
+   ]
+  },
+  {
+   "em": "and Qatar's sovereign",
+   "tipo": "foto",
+   "imagem": "doh1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "legenda": [
+    "Doha",
+    "Qatar Investment Authority"
+   ]
+  },
+  {
+   "em": "Its digital assistant",
+   "tipo": "foto",
+   "imagem": "srv2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true
+  },
+  {
+   "em": "was supposed to help",
+   "tipo": "foto",
+   "imagem": "bo9",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "em": "Then, in October",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "October 2024",
+    "The loan"
+   ]
+  },
+  {
+   "em": "And a loan is not",
+   "tipo": "foto",
+   "imagem": "moeda",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "If a startup",
+   "tipo": "anima",
+   "modelo": "comparacao",
+   "dados": {
+    "a": {
+     "rotulo": "Investor",
+     "valor": "SHARES",
+     "nota": "can lose everything"
+    },
+    "b": {
+     "rotulo": "Lender",
+     "valor": "CONTRACT",
+     "nota": "can claim it back",
+     "em": "But a secured lender"
+    }
+   },
+   "transicao": "cortina"
+  },
+  {
+   "em": "If the borrower breaks",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "close",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "the lender can claim",
+   "tipo": "foto",
+   "imagem": "cofre",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "em": "According to Bloomberg",
+   "tipo": "foto",
+   "imagem": "blo",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "legenda": [
+    "Source",
+    "Bloomberg, May 2025"
+   ]
+  },
+  {
+   "em": "two hundred and twenty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 220,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "sales forecast for 2024",
+    "em": "two hundred and twenty"
+   },
+   "transicao": "zoom",
+   "fundo": "moeda"
+  },
+  {
+   "em": "But then the numbers",
+   "tipo": "foto",
+   "imagem": "calc",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Actual sales",
+   "tipo": "anima",
+   "modelo": "barras",
+   "dados": {
+    "titulo": "2024 sales, $ million",
+    "itens": [
+     {
+      "rotulo": "Forecast",
+      "valor": 220
+     },
+     {
+      "rotulo": "Actual, about",
+      "valor": 50,
+      "cor": "red"
+     }
+    ],
+    "fonte": "Bloomberg"
+   },
+   "transicao": "zoom"
+  },
+  {
+   "em": "The lenders declared",
+   "tipo": "foto",
+   "imagem": "sig",
+   "quadro": "medio",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "about thirty-seven",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 37,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "out of the company's accounts",
+    "em": "thirty-seven",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "cofre"
+  },
+  {
+   "em": "The new chief executive",
+   "tipo": "foto",
+   "imagem": "bo14",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "em": "that only five",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 5,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "left, and restricted",
+    "em": "five million",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "bo12"
+  },
+  {
+   "em": "On May 20th",
+   "tipo": "foto",
+   "imagem": "bo6",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.75,
+    0.45
+   ],
+   "legenda": [
+    "May 20, 2025",
+    "Insolvency announced"
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "Who is responsible",
+   "tipo": "foto",
+   "imagem": "court",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.6
+   ]
+  },
+  {
+   "em": "Lawyers for the founder",
+   "tipo": "foto",
+   "imagem": "sd1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ],
+   "legenda": [
+    "Sachin Dev Duggal",
+    "Founder"
+   ]
+  },
+  {
+   "em": "neither he nor",
+   "tipo": "foto",
+   "imagem": "sd1",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "em": "So our verdict",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Our verdict",
+    "titulo": "It was the loan"
+   },
+   "transicao": "flash",
+   "fundo": "sig"
+  },
+  {
+   "em": "An investor has",
+   "tipo": "foto",
+   "imagem": "moeda",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "A lender with",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "A lender with a contract *doesn't wait*",
+    "rotulo": "our verdict"
+   },
+   "transicao": "zoom",
+   "fundo": "cofre",
+   "som": "impacto"
+  },
+  {
+   "em": "The full case",
+   "tipo": "foto",
+   "imagem": "bo12",
+   "quadro": "geral",
+   "camera": "afasta",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.36,
+    0.45
+   ]
+  }
+ ]
+}

@@ -17,9 +17,11 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 | 2026-12-27 | shorts do #002 Blockbuster | — | iiGqKTZDPvk (Who Killed It?) | p-7WCSp3t4g (What Would You Do?) | 4n9QPqU9ckI (Then vs Now) |
 | 2026-12-28 | shorts do #006 23andMe | — | vSS0ax5zt2c (Fatal Decision) | bNZ41CVLtTU (By the Numbers) | ZMjrt-8fzT0 (Myth vs Fact) |
 | 2026-12-29 | shorts do #003 Nokia | — | QY8BGiygE2U (Who Killed It?) | 66OxxgGdQPc (What Would You Do?) | U3salm7VqtI (Then vs Now) |
+| 2026-12-30 | shorts do #008 Builder.ai | — | 7Y3srYj8vdw (Fatal Decision) | rOwa1BtZTDU (By the Numbers) | G8T66gHJxNs (Myth vs Fact) |
 | 2027-01-02 | #009 Toys R Us (longo) | 9v8_3rPq3n0 (videos/2027-01-02-toys-r-us, 22:53) | shorts a produzir | | |
 
 Plano (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.
 Nas linhas só de shorts, a coluna "Longo" fica "—" e o "Caso" diz a qual longo os shorts levam.
 Versões com defeito de 25/12 (2YKsNsQ9-lk, HMB1TbkPRyo, H6aWmEgqexM) estão privadas e sem agendamento: não reagendar.
 Versão com um corte ruim de foto do short de 27/12 (tk54s0t7Q0E) está privada e sem agendamento: não reagendar.
+Primeira versão do short de 30/12 (pwdQEFuD7gA, foto trocada) está privada e sem agendamento: não reagendar.

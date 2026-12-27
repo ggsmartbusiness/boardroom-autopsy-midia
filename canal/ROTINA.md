@@ -49,6 +49,8 @@ Vídeos já agendados não são refeitos.
 
 - **Aprendido em 26/12:** quadros já usados por longo: #001, #002, #004 e #006 estão com os 6 quadros completos; #003 Nokia também, com os de 29/12. Para dias pares (quadros 1, 2, 3) só resta o #008 Builder.ai; para dias ímpares (4, 5, 6) restam #005 Enron, #007 BlackBerry e #008. Plano: 30/12 Builder.ai, 31/12 Enron, 01/01 BlackBerry.
 
+- **Aprendido em 27/12:** (1) o texto do `gancho` fica no alto da tela: não abrir com foto que tenha letreiro ali (ex.: a parede "What will you Build?"). (2) Visitante ou funcionário de estande nunca aparece quando a fala é "former staff said" ou apresenta a Natasha: parece que é a pessoa. (3) Logo depois de `unschedule`, o YouTube ainda pode mostrar o `publishAt` antigo: consultar de novo antes de concluir que falhou. (4) Builder.ai (#008) já usou os quadros 1, 2 e 3; sobram 4, 5 e 6.
+
 ## Regras do canal (não negociáveis)
 - **Só entra o que dá para provar** (pedido da pessoa, 23/12): todo fato com fonte, acusação sempre atribuída e com a negativa, nada de suposição sobre intenção; aspas na tela só com o texto literal confirmado (senão, "summary"); rosto de pessoa comum nunca em cena de acusação.
 - Vídeos em inglês americano; conversa com a pessoa em pt-BR.

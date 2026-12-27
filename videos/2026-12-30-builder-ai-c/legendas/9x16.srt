@@ -1,0 +1,196 @@
+1
+00:00:00,170 --> 00:00:01,530
+Did seven hundred engineers
+
+2
+00:00:01,530 --> 00:00:03,090
+really pretend to be an AI?
+
+3
+00:00:03,350 --> 00:00:04,120
+It's the most famous
+
+4
+00:00:04,120 --> 00:00:05,810
+story about Builder.ai,
+
+5
+00:00:05,850 --> 00:00:06,690
+so let's check it.
+
+6
+00:00:07,210 --> 00:00:08,050
+Myth number one:
+
+7
+00:00:08,250 --> 00:00:10,310
+Natasha, the company's AI assistant,
+
+8
+00:00:10,310 --> 00:00:11,140
+was really seven
+
+9
+00:00:11,140 --> 00:00:12,550
+hundred programmers in India.
+
+10
+00:00:12,950 --> 00:00:13,450
+Fact:
+
+11
+00:00:13,470 --> 00:00:15,260
+the journalist Gergely Orosz had
+
+12
+00:00:15,260 --> 00:00:16,630
+repeated that claim himself.
+
+13
+00:00:17,010 --> 00:00:18,730
+Then he talked to former engineers,
+
+14
+00:00:18,730 --> 00:00:20,030
+and he published a correction.
+
+15
+00:00:20,350 --> 00:00:21,220
+They said they had built
+
+16
+00:00:21,220 --> 00:00:22,340
+a real code generator,
+
+17
+00:00:22,340 --> 00:00:24,190
+with a team of about fifteen people.
+
+18
+00:00:24,750 --> 00:00:26,610
+The outside developers were real too,
+
+19
+00:00:26,630 --> 00:00:27,910
+and there were hundreds of them.
+
+20
+00:00:28,010 --> 00:00:29,750
+But they were building apps for clients,
+
+21
+00:00:29,750 --> 00:00:31,250
+not posing as a chatbot.
+
+22
+00:00:31,670 --> 00:00:32,470
+Myth number two:
+
+23
+00:00:32,690 --> 00:00:34,290
+so the AI did all the work.
+
+24
+00:00:34,710 --> 00:00:35,190
+Fact:
+
+25
+00:00:35,190 --> 00:00:36,940
+former employees told the site Rest
+
+26
+00:00:36,940 --> 00:00:38,180
+of World that people did
+
+27
+00:00:38,180 --> 00:00:39,510
+the vast majority of it.
+
+28
+00:00:39,970 --> 00:00:40,890
+Myth number three:
+
+29
+00:00:41,090 --> 00:00:42,310
+nobody raised a doubt.
+
+30
+00:00:42,610 --> 00:00:43,110
+Fact:
+
+31
+00:00:43,150 --> 00:00:44,270
+back in 2019,
+
+32
+00:00:44,270 --> 00:00:45,690
+a former executive sued,
+
+33
+00:00:45,690 --> 00:00:47,300
+and the Wall Street Journal questioned how
+
+34
+00:00:47,300 --> 00:00:48,650
+much of the work was automated.
+
+35
+00:00:48,910 --> 00:00:50,410
+The company rejected both.
+
+36
+00:00:50,870 --> 00:00:51,730
+Myth number four:
+
+37
+00:00:51,870 --> 00:00:53,730
+the robot story killed the company.
+
+38
+00:00:54,090 --> 00:00:54,590
+Fact:
+
+39
+00:00:54,610 --> 00:00:56,110
+by the time that joke went viral,
+
+40
+00:00:56,110 --> 00:00:57,640
+Builder.ai had already
+
+41
+00:00:57,640 --> 00:00:59,030
+announced its insolvency.
+
+42
+00:00:59,310 --> 00:01:00,540
+What came first was a change
+
+43
+00:01:00,540 --> 00:01:01,630
+in the sales numbers.
+
+44
+00:01:01,850 --> 00:01:03,280
+Lenders had been given a forecast
+
+45
+00:01:03,280 --> 00:01:05,090
+of two hundred and twenty million dollars.
+
+46
+00:01:05,270 --> 00:01:07,070
+The actual figure was about fifty.
+
+47
+00:01:07,530 --> 00:01:09,330
+So the joke was about the robot.
+
+48
+00:01:09,450 --> 00:01:11,190
+The real trouble was in the sales.
+
+49
+00:01:11,530 --> 00:01:13,070
+The full case is on the channel.
+

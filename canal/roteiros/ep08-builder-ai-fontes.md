@@ -35,3 +35,14 @@ Leitura feita por busca na web (os sites não abrem direto deste ambiente). Onde
 
 ## Cortado na versão 2 (a pessoa pediu só o que dá para provar)
 Clientes que teriam perdido o código; "pizza" como slogan da empresa (virou fala de ex-funcionário, com fonte); história dos credores em "poucos dias"; valores exatos das dívidas de nuvem; opiniões sobre Duggal; suposições sobre a intenção de qualquer pessoa; frase "We never said we use AI to assemble code" (não achei o texto literal).
+
+## Shorts de 30/12/2026 (Fatal Decision, By the Numbers, Myth vs Fact), checados em 27/12/2026
+Os fatos vêm do longo #008 (tabela acima). Conferidos de novo na web:
+| Afirmação | Fonte |
+|---|---|
+| Empréstimo de US$ 50 mi (out/2024), US$ 37 mi retirados, US$ 5 mi restritos | Bloomberg 20/05/2025; Benzinga |
+| Previsão de US$ 220 mi para 2024 contra ~US$ 50 mi reais (o FT fala em ~US$ 55 mi) | Bloomberg 22/05/2025; Silicon UK |
+| Credores declararam calote depois dos números revistos | Silicon UK; Outsource Accelerator |
+| Vendas de 2023: de US$ 180 mi para ~US$ 45 mi | FT via Silicon UK |
+| Correção sobre os "700 engenheiros" | Pragmatic Engineer |
+| Investigação: nenhuma acusação criminal nos EUA encontrada até 27/12/2026 | Accounting Today; busca na web |
