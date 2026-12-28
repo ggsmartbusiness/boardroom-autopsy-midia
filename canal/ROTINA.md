@@ -3,6 +3,15 @@
 Roda todo dia às 05:17 (Brasília), logo depois da cota grátis do Gemini TTS renovar. Cada rodada faz **um trabalho** (veja "Qual trabalho fazer hoje").
 Tudo sobe **privado com publishAt**; a pessoa revisa de manhã. Datas e IDs ficam em `canal/agenda.md`.
 
+## TESTE DE SHORTS EM VIGOR (aprovado pela pessoa em 28/12/2026; vale para datas a partir de 31/12)
+**Ler `/mnt/project-files/boardroom-autopsy/teste-shorts/plano.md` antes de tudo.** Ele substitui as regras de shorts, de temas e de capas deste arquivo. Resumo, caso o arquivo não abra:
+- 1 short por dia, só às 22:00 de Brasília (01:00 UTC do dia seguinte), num formato só: a história de uma pessoa ligada a uma marca que o público usa hoje. Empresa diferente por dia. Não produzir 3 por dia nem os quadros antigos.
+- Alterna curto (30 a 40 s, 95 a 125 palavras) e longo (mais de 60 s, 205 a 225 palavras). 31/12 longo, 01/01 curto, 02/01 longo e assim por diante até 13/01.
+- Meta: 4 dias de shorts prontos à frente. O longo semanal continua igual, com aprovação do roteiro e do storyboard.
+- Temas dos longos a partir de 16/01: marcas que as pessoas usam hoje. 16/01 é Wendy's (#011); a Spirit (09/01) promete Wendy's no final.
+- Capas novas dos longos: produto ou placa real enorme, fundo preto com fumaça vermelha, 2 a 4 palavras. Modelos em `teste-shorts/capas/longos-publicados/`.
+- **Aprendido em 28/12 (McDonald's):** (1) no curto, `motor.py roteiro` também bloqueia por "mínimo 190 palavras", além do aviso de 60 s no fim; os dois são esperados. O `blocks.json` já foi gravado, então `voz` e `render` seguem normalmente, sem mexer no motor. (2) 115 palavras deram 39,6 s: para folga, escrever 100 a 110. (3) Gerar os desenhos com 0.25 s primeiro para olhar um quadro de cada e só depois com a duração cheia. (4) `ilustracoes.py` de cada caso fica em `videos/<pasta>/desenhos/`.
+
 ## Calendário (decidido em 17/12/2026)
 - **Fase diária, até 24/12/2026:** 1 longo (~13-14 min, ~2.100 palavras) + 3 shorts por dia, os 3 sobre o longo do dia.
 - **Fase semanal, a partir de 26/12/2026:** 1 longo por semana, **sábado às 13:00**, com **20 a 25 min (~3.800 palavras na voz nova)**, mais caprichado

@@ -1,0 +1,210 @@
+{
+ "titulo": "Why Dick McDonald took his name off his own McDonald's",
+ "tipo": "short",
+ "quadro": "One Person, One Story",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "So the sign"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "blair",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.235,
+    0.5
+   ],
+   "gancho": "He lost *his own name*"
+  },
+  {
+   "em": "take his own",
+   "tipo": "filme",
+   "video": "a_tira.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "How does that",
+   "tipo": "filme",
+   "video": "a_como.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "In nineteen forty-eight",
+   "tipo": "filme",
+   "video": "a_irmaos.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "cut their menu",
+   "tipo": "foto",
+   "imagem": "sbd20a",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "legenda": [
+    "San Bernardino, California",
+    "Site of the first McDonald's"
+   ]
+  },
+  {
+   "em": "A burger costs",
+   "tipo": "foto",
+   "imagem": "store1",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.18,
+    0.35
+   ]
+  },
+  {
+   "em": "Then a milkshake",
+   "tipo": "filme",
+   "video": "a_vendedor.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Ray Kroc",
+   "tipo": "foto",
+   "imagem": "kroc76",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "legenda": [
+    "Ray Kroc",
+    "1976 photo"
+   ]
+  },
+  {
+   "em": "He wants to",
+   "tipo": "filme",
+   "video": "a_todo.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "In nineteen sixty-one",
+   "tipo": "filme",
+   "video": "a_venda.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "for two point",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 2.7,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "for the company, in 1961"
+   },
+   "transicao": "zoom",
+   "fundo": "card61"
+  },
+  {
+   "em": "Their first restaurant",
+   "tipo": "filme",
+   "video": "a_fora.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "But the name",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "But *the name* is"
+   },
+   "transicao": "zoom",
+   "fundo": "redlands"
+  },
+  {
+   "em": "So the sign",
+   "tipo": "filme",
+   "video": "a_placa.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "Now it's called",
+   "tipo": "filme",
+   "video": "a_bigm.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "And Kroc opens",
+   "tipo": "filme",
+   "video": "a_vizinho.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Today",
+   "tipo": "foto",
+   "imagem": "site09",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "legenda": [
+    "The original site",
+    "San Bernardino, 2009"
+   ]
+  },
+  {
+   "em": "But Dick's name",
+   "tipo": "foto",
+   "imagem": "times",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "em": "forty-five thousand",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "45,000+",
+    "rotulo": "restaurants with his name"
+   },
+   "transicao": "zoom",
+   "fundo": "blair"
+  }
+ ]
+}

@@ -1,6 +1,8 @@
 # Boardroom Autopsy · fila de casos (revisada 17/12/2026 com base no estudo de canais)
 
-Ordem: alterna um **clássico** (busca constante, todo mundo conhece) com um **recente** (falência ou crise dos últimos 2 anos, menos concorrência e mais curiosidade agora).
+**Mudança aprovada pela pessoa em 28/12/2026:** os longos a partir de 16/01 tratam de marcas que o público usa hoje. Toys R Us (02/01) e Spirit (09/01) ficam; Wendy's entra em 16/01; Theranos e os demais clássicos abaixo vão para o fim da fila. Ver `teste-shorts/plano.md` nos arquivos do projeto.
+
+Ordem anterior: alterna um **clássico** (busca constante, todo mundo conhece) com um **recente** (falência ou crise dos últimos 2 anos, menos concorrência e mais curiosidade agora).
 No estudo de 17/12, canais pequenos com 5 a 60 mil inscritos passaram de 1 milhão de views com casos recentes. Os clássicos (Blockbuster, Enron, Theranos) já foram feitos por canais grandes.
 Casos recentes: confirmar na web o estado atual da empresa antes de escrever (pode ter mudado). Séries viram playlists.
 
@@ -16,7 +18,7 @@ Casos recentes: confirmar na web o estado atual da empresa antes de escrever (po
 | 008 | Builder.ai | A startup de "IA" apoiada pela Microsoft que quebrou (2025) | Frauds | recente |
 | 009 | Toys"R"Us | Morta por uma compra alavancada | Retail wrecks | clássico |
 | 010 | Spirit Airlines | A aérea low-cost que entrou em falência duas vezes e parou de voar em 02/05/2026 | Fallen giants | recente |
-| 011 | Theranos | US$ 9 bi com um exame de sangue que não existia | Frauds | clássico |
+| 011 | Wendy's | Mais de 200 restaurantes a menos nos EUA em um ano; movimento em queda (longo de 16/01, no lugar de Theranos) | Brands in trouble | marca de hoje |
 | 012 | Joann | 82 anos de tecido e linha, todas as lojas fechadas (2025) | Retail wrecks | recente |
 | 013 | WeWork | De US$ 47 bi à falência | Startup implosions | clássico |
 | 014 | Tupperware | A marca que virou sinônimo de pote e quebrou (2024) | Fallen giants | recente |
@@ -47,6 +49,7 @@ Casos recentes: confirmar na web o estado atual da empresa antes de escrever (po
 | 039 | Palm | O primeiro smartphone de verdade | Tech that died | clássico |
 | 040 | General Motors 2009 | O gigante que precisou de resgate | Fallen giants | clássico |
 | 041 | Vine | 6 segundos que o Twitter matou | Tech that died | clássico |
+| 042 | Theranos | US$ 9 bi com um exame de sangue que não existia | Frauds | clássico |
 
 Regras: contar a história, nunca dar dica de investimento; conferir cada número em fonte antes de gravar; cada caso promete o próximo no final.
 Reserva (crises de empresas vivas, só com fatos documentados e tom neutro): Peloton, Intel, Boeing, Nikola, Byju's, Hooters, Express, TGI Fridays.

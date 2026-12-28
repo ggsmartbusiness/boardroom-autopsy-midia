@@ -1,0 +1,124 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,104,&H00E4EDF2,&H00FFFFFF,&H00100D0A,&H96000000,0,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:00.42,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Dick{\c&HE4EDF2&} McDonald had
+Dialogue: 0,0:00:00.42,0:00:00.92,C,,0,0,0,,{\pos(540,1400)\fs104}Dick {\c&H41A4D9&}McDonald{\c&HE4EDF2&} had
+Dialogue: 0,0:00:00.92,0:00:01.04,C,,0,0,0,,{\pos(540,1400)\fs104}Dick McDonald {\c&H41A4D9&}had{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.04,0:00:01.12,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}to{\c&HE4EDF2&} take his own name
+Dialogue: 0,0:00:01.12,0:00:01.30,C,,0,0,0,,{\pos(540,1400)\fs104}to {\c&H41A4D9&}take{\c&HE4EDF2&} his own name
+Dialogue: 0,0:00:01.30,0:00:01.57,C,,0,0,0,,{\pos(540,1400)\fs104}to take {\c&H41A4D9&}his{\c&HE4EDF2&} own name
+Dialogue: 0,0:00:01.57,0:00:01.85,C,,0,0,0,,{\pos(540,1400)\fs104}to take his {\c&H41A4D9&}own{\c&HE4EDF2&} name
+Dialogue: 0,0:00:01.85,0:00:02.27,C,,0,0,0,,{\pos(540,1400)\fs104}to take his own {\c&H41A4D9&}name{\c&HE4EDF2&}
+Dialogue: 0,0:00:02.27,0:00:02.46,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}off{\c&HE4EDF2&} his restaurant.
+Dialogue: 0,0:00:02.46,0:00:02.65,C,,0,0,0,,{\pos(540,1400)\fs104}off {\c&H41A4D9&}his{\c&HE4EDF2&} restaurant.
+Dialogue: 0,0:00:02.65,0:00:03.31,C,,0,0,0,,{\pos(540,1400)\fs104}off his {\c&H41A4D9&}restaurant.{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.43,0:00:03.54,C,,0,0,0,,{\pos(540,1400)\fs94\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}How{\c&HE4EDF2&} does that happen?
+Dialogue: 0,0:00:03.54,0:00:03.66,C,,0,0,0,,{\pos(540,1400)\fs94}How {\c&H41A4D9&}does{\c&HE4EDF2&} that happen?
+Dialogue: 0,0:00:03.66,0:00:03.82,C,,0,0,0,,{\pos(540,1400)\fs94}How does {\c&H41A4D9&}that{\c&HE4EDF2&} happen?
+Dialogue: 0,0:00:03.82,0:00:04.33,C,,0,0,0,,{\pos(540,1400)\fs94}How does that {\c&H41A4D9&}happen?{\c&HE4EDF2&}
+Dialogue: 0,0:00:04.75,0:00:04.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} nineteen
+Dialogue: 0,0:00:04.86,0:00:05.20,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}nineteen{\c&HE4EDF2&}
+Dialogue: 0,0:00:05.20,0:00:05.83,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}forty-eight,{\c&HE4EDF2&}
+Dialogue: 0,0:00:05.95,0:00:06.20,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Dick{\c&HE4EDF2&} and his brother
+Dialogue: 0,0:00:06.20,0:00:06.32,C,,0,0,0,,{\pos(540,1400)\fs104}Dick {\c&H41A4D9&}and{\c&HE4EDF2&} his brother
+Dialogue: 0,0:00:06.32,0:00:06.44,C,,0,0,0,,{\pos(540,1400)\fs104}Dick and {\c&H41A4D9&}his{\c&HE4EDF2&} brother
+Dialogue: 0,0:00:06.44,0:00:06.72,C,,0,0,0,,{\pos(540,1400)\fs104}Dick and his {\c&H41A4D9&}brother{\c&HE4EDF2&}
+Dialogue: 0,0:00:06.72,0:00:07.07,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Mac{\c&HE4EDF2&} cut their menu
+Dialogue: 0,0:00:07.07,0:00:07.24,C,,0,0,0,,{\pos(540,1400)\fs104}Mac {\c&H41A4D9&}cut{\c&HE4EDF2&} their menu
+Dialogue: 0,0:00:07.24,0:00:07.40,C,,0,0,0,,{\pos(540,1400)\fs104}Mac cut {\c&H41A4D9&}their{\c&HE4EDF2&} menu
+Dialogue: 0,0:00:07.40,0:00:07.66,C,,0,0,0,,{\pos(540,1400)\fs104}Mac cut their {\c&H41A4D9&}menu{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.66,0:00:07.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}down{\c&HE4EDF2&} to the basics,
+Dialogue: 0,0:00:07.84,0:00:07.94,C,,0,0,0,,{\pos(540,1400)\fs104}down {\c&H41A4D9&}to{\c&HE4EDF2&} the basics,
+Dialogue: 0,0:00:07.94,0:00:08.04,C,,0,0,0,,{\pos(540,1400)\fs104}down to {\c&H41A4D9&}the{\c&HE4EDF2&} basics,
+Dialogue: 0,0:00:08.04,0:00:08.65,C,,0,0,0,,{\pos(540,1400)\fs104}down to the {\c&H41A4D9&}basics,{\c&HE4EDF2&}
+Dialogue: 0,0:00:08.65,0:00:08.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} San Bernardino,
+Dialogue: 0,0:00:08.78,0:00:09.00,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}San{\c&HE4EDF2&} Bernardino,
+Dialogue: 0,0:00:09.00,0:00:09.50,C,,0,0,0,,{\pos(540,1400)\fs104}in San {\c&H41A4D9&}Bernardino,{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.50,0:00:10.27,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}California.{\c&HE4EDF2&}
+Dialogue: 0,0:00:10.45,0:00:10.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}A{\c&HE4EDF2&} burger costs
+Dialogue: 0,0:00:10.54,0:00:10.90,C,,0,0,0,,{\pos(540,1400)\fs104}A {\c&H41A4D9&}burger{\c&HE4EDF2&} costs
+Dialogue: 0,0:00:10.90,0:00:11.30,C,,0,0,0,,{\pos(540,1400)\fs104}A burger {\c&H41A4D9&}costs{\c&HE4EDF2&}
+Dialogue: 0,0:00:11.30,0:00:11.74,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}fifteen{\c&HE4EDF2&} cents.
+Dialogue: 0,0:00:11.74,0:00:12.21,C,,0,0,0,,{\pos(540,1400)\fs104}fifteen {\c&H41A4D9&}cents.{\c&HE4EDF2&}
+Dialogue: 0,0:00:12.63,0:00:13.13,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Then{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.25,0:00:13.36,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} milkshake mixer
+Dialogue: 0,0:00:13.36,0:00:13.92,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}milkshake{\c&HE4EDF2&} mixer
+Dialogue: 0,0:00:13.92,0:00:14.22,C,,0,0,0,,{\pos(540,1400)\fs104}a milkshake {\c&H41A4D9&}mixer{\c&HE4EDF2&}
+Dialogue: 0,0:00:14.22,0:00:14.64,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}salesman{\c&HE4EDF2&} walks in.
+Dialogue: 0,0:00:14.64,0:00:14.94,C,,0,0,0,,{\pos(540,1400)\fs104}salesman {\c&H41A4D9&}walks{\c&HE4EDF2&} in.
+Dialogue: 0,0:00:14.94,0:00:15.23,C,,0,0,0,,{\pos(540,1400)\fs104}salesman walks {\c&H41A4D9&}in.{\c&HE4EDF2&}
+Dialogue: 0,0:00:15.47,0:00:15.77,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Ray{\c&HE4EDF2&} Kroc.
+Dialogue: 0,0:00:15.77,0:00:16.23,C,,0,0,0,,{\pos(540,1400)\fs104}Ray {\c&H41A4D9&}Kroc.{\c&HE4EDF2&}
+Dialogue: 0,0:00:16.51,0:00:16.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}He{\c&HE4EDF2&} wants to put
+Dialogue: 0,0:00:16.66,0:00:16.90,C,,0,0,0,,{\pos(540,1400)\fs104}He {\c&H41A4D9&}wants{\c&HE4EDF2&} to put
+Dialogue: 0,0:00:16.90,0:00:17.00,C,,0,0,0,,{\pos(540,1400)\fs104}He wants {\c&H41A4D9&}to{\c&HE4EDF2&} put
+Dialogue: 0,0:00:17.00,0:00:17.16,C,,0,0,0,,{\pos(540,1400)\fs104}He wants to {\c&H41A4D9&}put{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.16,0:00:17.91,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}McDonald's{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.03,0:00:18.63,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}everywhere.{\c&HE4EDF2&}
+Dialogue: 0,0:00:19.01,0:00:19.10,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} nineteen sixty-one,
+Dialogue: 0,0:00:19.10,0:00:19.38,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}nineteen{\c&HE4EDF2&} sixty-one,
+Dialogue: 0,0:00:19.38,0:00:20.03,C,,0,0,0,,{\pos(540,1400)\fs104}In nineteen {\c&H41A4D9&}sixty-one,{\c&HE4EDF2&}
+Dialogue: 0,0:00:20.07,0:00:20.24,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}he{\c&HE4EDF2&} buys them out
+Dialogue: 0,0:00:20.24,0:00:20.50,C,,0,0,0,,{\pos(540,1400)\fs104}he {\c&H41A4D9&}buys{\c&HE4EDF2&} them out
+Dialogue: 0,0:00:20.50,0:00:20.64,C,,0,0,0,,{\pos(540,1400)\fs104}he buys {\c&H41A4D9&}them{\c&HE4EDF2&} out
+Dialogue: 0,0:00:20.64,0:00:20.80,C,,0,0,0,,{\pos(540,1400)\fs104}he buys them {\c&H41A4D9&}out{\c&HE4EDF2&}
+Dialogue: 0,0:00:20.80,0:00:20.99,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}for{\c&HE4EDF2&} two point seven
+Dialogue: 0,0:00:20.99,0:00:21.21,C,,0,0,0,,{\pos(540,1400)\fs104}for {\c&H41A4D9&}two{\c&HE4EDF2&} point seven
+Dialogue: 0,0:00:21.21,0:00:21.50,C,,0,0,0,,{\pos(540,1400)\fs104}for two {\c&H41A4D9&}point{\c&HE4EDF2&} seven
+Dialogue: 0,0:00:21.50,0:00:21.80,C,,0,0,0,,{\pos(540,1400)\fs104}for two point {\c&H41A4D9&}seven{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.80,0:00:22.14,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}million{\c&HE4EDF2&} dollars.
+Dialogue: 0,0:00:22.14,0:00:22.71,C,,0,0,0,,{\pos(540,1400)\fs104}million {\c&H41A4D9&}dollars.{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.87,0:00:23.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Their{\c&HE4EDF2&} first restaurant
+Dialogue: 0,0:00:23.08,0:00:23.36,C,,0,0,0,,{\pos(540,1400)\fs104}Their {\c&H41A4D9&}first{\c&HE4EDF2&} restaurant
+Dialogue: 0,0:00:23.36,0:00:23.97,C,,0,0,0,,{\pos(540,1400)\fs104}Their first {\c&H41A4D9&}restaurant{\c&HE4EDF2&}
+Dialogue: 0,0:00:24.07,0:00:24.39,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}isn't{\c&HE4EDF2&} in the deal.
+Dialogue: 0,0:00:24.39,0:00:24.52,C,,0,0,0,,{\pos(540,1400)\fs104}isn't {\c&H41A4D9&}in{\c&HE4EDF2&} the deal.
+Dialogue: 0,0:00:24.52,0:00:24.62,C,,0,0,0,,{\pos(540,1400)\fs104}isn't in {\c&H41A4D9&}the{\c&HE4EDF2&} deal.
+Dialogue: 0,0:00:24.62,0:00:25.07,C,,0,0,0,,{\pos(540,1400)\fs104}isn't in the {\c&H41A4D9&}deal.{\c&HE4EDF2&}
+Dialogue: 0,0:00:25.41,0:00:25.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} the name is.
+Dialogue: 0,0:00:25.56,0:00:25.72,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}the{\c&HE4EDF2&} name is.
+Dialogue: 0,0:00:25.72,0:00:26.05,C,,0,0,0,,{\pos(540,1400)\fs104}But the {\c&H41A4D9&}name{\c&HE4EDF2&} is.
+Dialogue: 0,0:00:26.05,0:00:26.37,C,,0,0,0,,{\pos(540,1400)\fs104}But the name {\c&H41A4D9&}is.{\c&HE4EDF2&}
+Dialogue: 0,0:00:26.83,0:00:27.07,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} the sign
+Dialogue: 0,0:00:27.07,0:00:27.20,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}the{\c&HE4EDF2&} sign
+Dialogue: 0,0:00:27.20,0:00:27.44,C,,0,0,0,,{\pos(540,1400)\fs104}So the {\c&H41A4D9&}sign{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.44,0:00:27.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}comes{\c&HE4EDF2&} down.
+Dialogue: 0,0:00:27.66,0:00:28.11,C,,0,0,0,,{\pos(540,1400)\fs104}comes {\c&H41A4D9&}down.{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.31,0:00:28.51,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} arches, too.
+Dialogue: 0,0:00:28.51,0:00:28.88,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}arches,{\c&HE4EDF2&} too.
+Dialogue: 0,0:00:28.88,0:00:29.25,C,,0,0,0,,{\pos(540,1400)\fs104}The arches, {\c&H41A4D9&}too.{\c&HE4EDF2&}
+Dialogue: 0,0:00:29.53,0:00:29.72,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Now{\c&HE4EDF2&} it's called
+Dialogue: 0,0:00:29.72,0:00:29.84,C,,0,0,0,,{\pos(540,1400)\fs104}Now {\c&H41A4D9&}it's{\c&HE4EDF2&} called
+Dialogue: 0,0:00:29.84,0:00:30.12,C,,0,0,0,,{\pos(540,1400)\fs104}Now it's {\c&H41A4D9&}called{\c&HE4EDF2&}
+Dialogue: 0,0:00:30.12,0:00:30.28,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} Big M.
+Dialogue: 0,0:00:30.28,0:00:30.73,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}Big{\c&HE4EDF2&} M.
+Dialogue: 0,0:00:30.73,0:00:30.99,C,,0,0,0,,{\pos(540,1400)\fs104}The Big {\c&H41A4D9&}M.{\c&HE4EDF2&}
+Dialogue: 0,0:00:31.37,0:00:31.54,C,,0,0,0,,{\pos(540,1400)\fs98\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}And{\c&HE4EDF2&} Kroc opens a new
+Dialogue: 0,0:00:31.54,0:00:31.85,C,,0,0,0,,{\pos(540,1400)\fs98}And {\c&H41A4D9&}Kroc{\c&HE4EDF2&} opens a new
+Dialogue: 0,0:00:31.85,0:00:32.14,C,,0,0,0,,{\pos(540,1400)\fs98}And Kroc {\c&H41A4D9&}opens{\c&HE4EDF2&} a new
+Dialogue: 0,0:00:32.14,0:00:32.25,C,,0,0,0,,{\pos(540,1400)\fs98}And Kroc opens {\c&H41A4D9&}a{\c&HE4EDF2&} new
+Dialogue: 0,0:00:32.25,0:00:32.42,C,,0,0,0,,{\pos(540,1400)\fs98}And Kroc opens a {\c&H41A4D9&}new{\c&HE4EDF2&}
+Dialogue: 0,0:00:32.42,0:00:32.98,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}McDonald's{\c&HE4EDF2&} nearby.
+Dialogue: 0,0:00:32.98,0:00:33.57,C,,0,0,0,,{\pos(540,1400)\fs104}McDonald's {\c&H41A4D9&}nearby.{\c&HE4EDF2&}
+Dialogue: 0,0:00:33.91,0:00:34.41,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Today,{\c&HE4EDF2&}
+Dialogue: 0,0:00:34.47,0:00:34.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} Big M is gone.
+Dialogue: 0,0:00:34.60,0:00:34.89,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}Big{\c&HE4EDF2&} M is gone.
+Dialogue: 0,0:00:34.89,0:00:35.07,C,,0,0,0,,{\pos(540,1400)\fs104}The Big {\c&H41A4D9&}M{\c&HE4EDF2&} is gone.
+Dialogue: 0,0:00:35.07,0:00:35.20,C,,0,0,0,,{\pos(540,1400)\fs104}The Big M {\c&H41A4D9&}is{\c&HE4EDF2&} gone.
+Dialogue: 0,0:00:35.20,0:00:35.69,C,,0,0,0,,{\pos(540,1400)\fs104}The Big M is {\c&H41A4D9&}gone.{\c&HE4EDF2&}
+Dialogue: 0,0:00:35.85,0:00:36.04,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} Dick's name
+Dialogue: 0,0:00:36.04,0:00:36.28,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}Dick's{\c&HE4EDF2&} name
+Dialogue: 0,0:00:36.28,0:00:36.54,C,,0,0,0,,{\pos(540,1400)\fs104}But Dick's {\c&H41A4D9&}name{\c&HE4EDF2&}
+Dialogue: 0,0:00:36.54,0:00:36.68,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} on more than
+Dialogue: 0,0:00:36.68,0:00:36.78,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}on{\c&HE4EDF2&} more than
+Dialogue: 0,0:00:36.78,0:00:36.94,C,,0,0,0,,{\pos(540,1400)\fs104}is on {\c&H41A4D9&}more{\c&HE4EDF2&} than
+Dialogue: 0,0:00:36.94,0:00:37.17,C,,0,0,0,,{\pos(540,1400)\fs104}is on more {\c&H41A4D9&}than{\c&HE4EDF2&}
+Dialogue: 0,0:00:37.17,0:00:37.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}forty-five{\c&HE4EDF2&} thousand
+Dialogue: 0,0:00:37.84,0:00:38.30,C,,0,0,0,,{\pos(540,1400)\fs104}forty-five {\c&H41A4D9&}thousand{\c&HE4EDF2&}
+Dialogue: 0,0:00:38.30,0:00:38.97,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}restaurants.{\c&HE4EDF2&}
