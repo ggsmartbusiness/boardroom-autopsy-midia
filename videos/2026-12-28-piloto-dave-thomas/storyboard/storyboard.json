@@ -1,0 +1,362 @@
+{
+ "titulo": "Why the founder of Wendy's apologized to his daughter",
+ "tipo": "short",
+ "quadro": "One Person, One Story",
+ "trilha": [
+  "immersed"
+ ],
+ "viradas": [
+  "Then, before he"
+ ],
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "dave98",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.47,
+    0.4
+   ],
+   "gancho": "Why did he *apologize?*"
+  },
+  {
+   "em": "naming Wendy's",
+   "tipo": "foto",
+   "imagem": "sign2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "But why would",
+   "tipo": "foto",
+   "imagem": "port2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.57,
+    0.25
+   ]
+  },
+  {
+   "em": "It starts with",
+   "tipo": "filme",
+   "video": "a_bbq.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "He never finishes",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Never finished *high school*"
+   },
+   "transicao": "zoom",
+   "fundo": "port1"
+  },
+  {
+   "em": "By the nineteen",
+   "tipo": "foto",
+   "imagem": "broad73",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "cortina",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Columbus, Ohio",
+    "East Broad Street, 1973"
+   ]
+  },
+  {
+   "em": "running four",
+   "tipo": "filme",
+   "video": "a_four.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "Colonel Sanders'",
+   "tipo": "foto",
+   "imagem": "sanders",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.35
+   ]
+  },
+  {
+   "em": "He cuts the",
+   "tipo": "filme",
+   "video": "a_fix.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "In nineteen sixty-eight",
+   "tipo": "foto",
+   "imagem": "port1",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "em": "for about one",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1.5,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "for his share of the restaurants"
+   },
+   "transicao": "zoom",
+   "fundo": "north"
+  },
+  {
+   "em": "Now he can",
+   "tipo": "foto",
+   "imagem": "dave99",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "em": "But it needs",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "But it needs *a name*"
+   },
+   "transicao": "zoom",
+   "fundo": "broad73"
+  },
+  {
+   "em": "His daughter is",
+   "tipo": "filme",
+   "video": "a_kids1.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "so at home",
+   "tipo": "filme",
+   "video": "a_kids2.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "She's eight",
+   "tipo": "filme",
+   "video": "a_oito.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "Dave asks her",
+   "tipo": "filme",
+   "video": "a_foto.mp4",
+   "ss": 0,
+   "transicao": "flash"
+  },
+  {
+   "em": "On November fifteenth",
+   "tipo": "foto",
+   "imagem": "marker",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "the first Wendy's",
+   "tipo": "foto",
+   "imagem": "first2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.38,
+    0.35
+   ]
+  },
+  {
+   "em": "And that little",
+   "tipo": "foto",
+   "imagem": "sign2",
+   "quadro": "close",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.17
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "One restaurant turns",
+   "tipo": "foto",
+   "imagem": "north",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "into thousands",
+   "tipo": "foto",
+   "imagem": "sign3",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "She grows up",
+   "tipo": "filme",
+   "video": "a_grow.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Then, before he",
+   "tipo": "foto",
+   "imagem": "port2",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "em": "Dave had a",
+   "tipo": "filme",
+   "video": "a_talk.mp4",
+   "ss": 0,
+   "transicao": "dissolver"
+  },
+  {
+   "em": "he should have",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Named it after *himself*"
+   },
+   "transicao": "zoom",
+   "fundo": "port1"
+  },
+  {
+   "em": "because of all",
+   "tipo": "foto",
+   "imagem": "dave99",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.33
+   ]
+  },
+  {
+   "em": "Today",
+   "tipo": "foto",
+   "imagem": "closed",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ],
+   "legenda": [
+    "A closed Wendy's",
+    "Florida, 2024"
+   ]
+  },
+  {
+   "em": "about two hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "~270",
+    "rotulo": "fewer U.S. restaurants in one year"
+   },
+   "transicao": "zoom",
+   "fundo": "closed"
+  },
+  {
+   "em": "than it had",
+   "tipo": "foto",
+   "imagem": "closedin",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "em": "But the girl",
+   "tipo": "foto",
+   "imagem": "sign2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.25
+   ]
+  }
+ ]
+}
