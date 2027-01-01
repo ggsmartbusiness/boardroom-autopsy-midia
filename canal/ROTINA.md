@@ -5,12 +5,14 @@ Tudo sobe **privado com publishAt**; a pessoa revisa de manhã. Datas e IDs fica
 
 ## TESTE DE SHORTS EM VIGOR (aprovado pela pessoa em 28/12/2026; vale para datas a partir de 31/12)
 **Ler `/mnt/project-files/boardroom-autopsy/teste-shorts/plano.md` antes de tudo.** Ele substitui as regras de shorts, de temas e de capas deste arquivo. Resumo, caso o arquivo não abra:
-- 1 short por dia, só às 22:00 de Brasília (01:00 UTC do dia seguinte), num formato só: a história de uma pessoa ligada a uma marca que o público usa hoje. Empresa diferente por dia. Não produzir 3 por dia nem os quadros antigos.
-- Alterna curto (30 a 40 s, 95 a 125 palavras) e longo (mais de 60 s, 205 a 225 palavras). 31/12 longo, 01/01 curto, 02/01 longo e assim por diante até 13/01.
+- 1 short por dia, só às 22:00 de Brasília (01:00 UTC do dia seguinte). Empresa diferente por dia, sempre uma marca que o público usa hoje. Não produzir 3 por dia.
+- **Dois formatos, a partir de 02/01:** nos dias pares, uma lista (números, mitos ou comparação); nos dias ímpares, a história de uma pessoa. Os quadros Fatal Decision, Who Killed It? e What Would You Do? ficam parados.
+- Duração conforme o calendário do plano: curto (30 a 40 s, 95 a 125 palavras) ou longo (mais de 60 s, 205 a 225 palavras). Cada formato tem 3 curtos e 3 longos de 02 a 13/01.
 - Meta: 4 dias de shorts prontos à frente. O longo semanal continua igual, com aprovação do roteiro e do storyboard.
 - Temas dos longos a partir de 16/01: marcas que as pessoas usam hoje. 16/01 é Wendy's (#011); a Spirit (09/01) promete Wendy's no final.
 - Capas novas dos longos: produto ou placa real enorme, fundo preto com fumaça vermelha, 2 a 4 palavras. Modelos em `teste-shorts/capas/longos-publicados/`.
 - **Aprendido em 28/12 (McDonald's):** (1) no curto, `motor.py roteiro` também bloqueia por "mínimo 190 palavras", além do aviso de 60 s no fim; os dois são esperados. O `blocks.json` já foi gravado, então `voz` e `render` seguem normalmente, sem mexer no motor. (2) 115 palavras deram 39,6 s: para folga, escrever 100 a 110. (3) Gerar os desenhos com 0.25 s primeiro para olhar um quadro de cada e só depois com a duração cheia. (4) `ilustracoes.py` de cada caso fica em `videos/<pasta>/desenhos/`.
+- **Aprendido em 01/01:** (1) no curto, mirar 100 a 110 palavras e conferir a duração logo depois da voz: a primeira tomada do Starbucks deu 40,3 s e foi preciso encurtar e regravar. (2) Buscas no Commons em paralelo falham: fazer uma por vez, com nova tentativa. (3) Boneco com óculos, calvo ou de terno pronto em `videos/2027-01-05-burger-king-historia/desenhos/ilustracoes.py`. (4) Conferir um quadro por cena antes de subir. (5) **Cenas `filme`: rodar `rm -rf /tmp/doc_shots` antes do render de cada vídeo.** O motor guarda os clipes só pelo número da cena, e dois vídeos com desenhos na mesma rodada se misturam: o Burger King saiu com três desenhos da Toys R Us, e o verificador não acusou. Correção no motor (pasta do vídeo no nome do cache, `motor/doc.py`, função `clip`) depende do ok da pessoa.
 
 ## Calendário (decidido em 17/12/2026)
 - **Fase diária, até 24/12/2026:** 1 longo (~13-14 min, ~2.100 palavras) + 3 shorts por dia, os 3 sobre o longo do dia.

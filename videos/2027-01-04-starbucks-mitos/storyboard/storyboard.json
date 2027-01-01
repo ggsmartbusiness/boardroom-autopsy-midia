@@ -1,0 +1,221 @@
+{
+ "titulo": "2 Starbucks myths people still believe",
+ "tipo": "short",
+ "quadro": "Myth vs Fact",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "So is the price"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "psl",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "gancho": "Is everyone *quitting?*"
+  },
+  {
+   "em": "Myth one",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth 1",
+    "titulo": "Customers keep leaving"
+   },
+   "transicao": "cortina",
+   "fundo": "snv"
+  },
+  {
+   "em": "That was true",
+   "tipo": "foto",
+   "imagem": "snv",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "em": "In one quarter",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": -10,
+    "sufixo": "%",
+    "em": "ten percent",
+    "rotulo": "U.S. visits, summer 2024",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "penn"
+  },
+  {
+   "em": "and the new",
+   "tipo": "foto",
+   "imagem": "nic",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.57,
+    0.35
+   ],
+   "legenda": [
+    "Brian Niccol",
+    "2023 photo"
+   ]
+  },
+  {
+   "em": "Fact. Visits",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Fact: visits are *growing*"
+   },
+   "transicao": "flash",
+   "fundo": "bar",
+   "som": "impacto"
+  },
+  {
+   "em": "grown for four",
+   "tipo": "foto",
+   "imagem": "bar",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.82,
+    0.6
+   ]
+  },
+  {
+   "em": "Myth two",
+   "tipo": "anima",
+   "modelo": "titulo",
+   "dados": {
+    "olho": "Myth 2",
+    "titulo": "Oat milk costs extra"
+   },
+   "transicao": "cortina",
+   "fundo": "oat"
+  },
+  {
+   "em": "For years",
+   "tipo": "foto",
+   "imagem": "oat",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Around seventy",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "70-80¢",
+    "rotulo": "the old extra charge",
+    "cor": "red"
+   },
+   "transicao": "zoom",
+   "fundo": "brul"
+  },
+  {
+   "em": "Fact. Starbucks dropped",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Fact: that charge is *gone*"
+   },
+   "transicao": "flash",
+   "fundo": "qfc",
+   "som": "impacto"
+  },
+  {
+   "em": "in American stores",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "legenda": [
+    "Seattle",
+    "November 2024"
+   ]
+  },
+  {
+   "em": "So is the",
+   "tipo": "foto",
+   "imagem": "cup",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "In the latest",
+   "tipo": "foto",
+   "imagem": "pinole",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "the average American",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "+5%",
+    "rotulo": "average U.S. order, vs. a year ago"
+   },
+   "transicao": "zoom",
+   "fundo": "psl"
+  },
+  {
+   "em": "So people are",
+   "tipo": "foto",
+   "imagem": "pick",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.72,
+    0.55
+   ]
+  }
+ ]
+}

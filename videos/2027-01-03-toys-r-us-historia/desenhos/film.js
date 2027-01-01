@@ -1,0 +1,8 @@
+// uso: node film.js PASTA_COM_svg.json fonte.ttf SAIDA segundos  -> SAIDA/<nome>.mp4
+const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process');const[,,O,FT,D,SEC]=process.argv;
+(async()=>{const S=Object.entries(JSON.parse(fs.readFileSync(O+'/svg.json')));const F=fs.readFileSync(FT).toString('base64');const b=await chromium.launch();const N=Math.round(SEC*24);
+const one=async([n,s])=>{const g=await b.newPage({viewport:{width:1080,height:1920}});await g.setContent(`<style>@font-face{font-family:Archivo;src:url(data:font/ttf;base64,${F})}body{margin:0}.bob{transform-box:fill-box;transform-origin:50% 100%}</style><svg width="1080" height="1920" style="display:block">${s}</svg>`);await g.evaluate(()=>document.fonts.ready);
+const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-c:v','libx264','-crf','14','-preset','veryfast','-pix_fmt','yuv420p',`${D}/${n}.mp4`]);
+for(let i=0;i<N;i++){await g.evaluate(t=>{document.querySelectorAll('.bob').forEach((e,k)=>{const p=t*5+k*2.1,q=Math.max(0,1-t/.35);e.style.transform=`translateY(${-9*Math.abs(Math.sin(p))+q*q*90}px) rotate(${1.6*Math.sin(p*.8)}deg)`});document.querySelectorAll('.flash').forEach(e=>e.style.opacity=(t%1.1)<.25?1:0)},i/24);const B=await g.screenshot({type:'jpeg',quality:92});if(!ff.stdin.write(B))await new Promise(r=>ff.stdin.once('drain',r))}
+ff.stdin.end();await new Promise(r=>ff.on('close',r));await g.close()};
+const q=[...S];await Promise.all([0,1,2,3].map(async()=>{while(q.length)await one(q.shift())}));await b.close()})()

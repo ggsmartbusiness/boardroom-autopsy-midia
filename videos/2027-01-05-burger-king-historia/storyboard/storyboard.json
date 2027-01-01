@@ -1,0 +1,351 @@
+{
+ "titulo": "The Whopper started with a rival's burger",
+ "tipo": "short",
+ "quadro": "One Person, One Story",
+ "trilha": [
+  "immersed"
+ ],
+ "viradas": [
+  "Then Jim notices"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "whop2",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "gancho": "It started with a *rival*"
+  },
+  {
+   "em": "So how did",
+   "tipo": "filme",
+   "video": "b_olho.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "turn it into",
+   "tipo": "foto",
+   "imagem": "counter",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "legenda": [
+    "Jim McLamore",
+    "Burger King co-founder"
+   ]
+  },
+  {
+   "em": "It's 1954",
+   "tipo": "filme",
+   "video": "b_54.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Dave Edgerton, are",
+   "tipo": "foto",
+   "imagem": "dave",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.35
+   ],
+   "legenda": [
+    "Dave Edgerton",
+    "His partner"
+   ]
+  },
+  {
+   "em": "Their place is",
+   "tipo": "foto",
+   "imagem": "second",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "legenda": [
+    "Miami",
+    "Site of an early Burger King"
+   ]
+  },
+  {
+   "em": "and it runs",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "One *special machine*"
+   },
+   "transicao": "zoom",
+   "fundo": "dave"
+  },
+  {
+   "em": "But the machine",
+   "tipo": "filme",
+   "video": "b_maq.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "Fat from the",
+   "tipo": "filme",
+   "video": "b_gota.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "So Dave helps",
+   "tipo": "filme",
+   "video": "b_cadeia.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "through the heat",
+   "tipo": "foto",
+   "imagem": "dave",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.35
+   ]
+  },
+  {
+   "em": "Now the kitchen",
+   "tipo": "filme",
+   "video": "b_oque.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Then Jim notices",
+   "tipo": "filme",
+   "video": "b_rival.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "That place is",
+   "tipo": "foto",
+   "imagem": "jim",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.22
+   ]
+  },
+  {
+   "em": "and its burger",
+   "tipo": "foto",
+   "imagem": "whop",
+   "quadro": "close",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "em": "So in 1957",
+   "tipo": "filme",
+   "video": "b_whop.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "It costs thirty-seven",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "37¢",
+    "rotulo": "for a Whopper, 1957"
+   },
+   "transicao": "zoom",
+   "fundo": "whop2"
+  },
+  {
+   "em": "They call it",
+   "tipo": "foto",
+   "imagem": "ad68",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "legenda": [
+    "The Whopper",
+    "1968 advertisement"
+   ]
+  },
+  {
+   "em": "A few years",
+   "tipo": "filme",
+   "video": "b_insta.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "By 1967",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 274,
+    "em": "two hundred and seventy-four",
+    "rotulo": "restaurants by 1967"
+   },
+   "transicao": "zoom",
+   "fundo": "demo"
+  },
+  {
+   "em": "A food giant",
+   "tipo": "foto",
+   "imagem": "pills",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "legenda": [
+    "Minneapolis",
+    "An old Pillsbury mill"
+   ]
+  },
+  {
+   "em": "for about eighteen",
+   "tipo": "filme",
+   "video": "b_pills.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "Jim stays on",
+   "tipo": "foto",
+   "imagem": "counter",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "em": "But Pillsbury is",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "And in 1972",
+   "tipo": "filme",
+   "video": "b_sai.mp4",
+   "ss": 0,
+   "transicao": "dissolver"
+  },
+  {
+   "em": "Jim died in",
+   "tipo": "foto",
+   "imagem": "jim",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.35
+   ]
+  },
+  {
+   "em": "Pillsbury doesn't",
+   "tipo": "foto",
+   "imagem": "demo",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "em": "Even the old",
+   "tipo": "foto",
+   "imagem": "brick",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "But in the",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "~7,000",
+    "rotulo": "Burger Kings, U.S. and Canada"
+   },
+   "transicao": "zoom",
+   "fundo": "staug"
+  },
+  {
+   "em": "And they're still",
+   "tipo": "foto",
+   "imagem": "whop2",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

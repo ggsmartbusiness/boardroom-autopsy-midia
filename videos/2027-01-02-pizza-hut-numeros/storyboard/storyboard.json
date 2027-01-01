@@ -1,0 +1,463 @@
+{
+ "titulo": "Where did your Pizza Hut go? 9 numbers",
+ "tipo": "short",
+ "quadro": "By the Numbers",
+ "trilha": [
+  "investigations"
+ ],
+ "viradas": [
+  "And the last number"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "athens",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.42
+   ],
+   "gancho": "Where did it *go?*"
+  },
+  {
+   "em": "Nine numbers",
+   "tipo": "foto",
+   "imagem": "indy",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "Six hundred",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 600,
+    "prefixo": "$",
+    "em": "Six hundred",
+    "rotulo": "borrowed from mom, 1958",
+    "olho": "Number 1"
+   },
+   "transicao": "zoom",
+   "fundo": "first"
+  },
+  {
+   "em": "two brothers",
+   "tipo": "foto",
+   "imagem": "carneys",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.3
+   ],
+   "legenda": [
+    "Dan and Frank Carney",
+    "1966 photo"
+   ]
+  },
+  {
+   "em": "to open the",
+   "tipo": "foto",
+   "imagem": "first",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "legenda": [
+    "Wichita, Kansas",
+    "The first Pizza Hut"
+   ]
+  },
+  {
+   "em": "Eight. ",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 8,
+    "em": "Eight",
+    "rotulo": "letters fit on the sign",
+    "olho": "Number 2"
+   },
+   "transicao": "cortina",
+   "fundo": "first"
+  },
+  {
+   "em": "Five had to",
+   "tipo": "foto",
+   "imagem": "first",
+   "quadro": "detalhe",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.69,
+    0.42
+   ]
+  },
+  {
+   "em": "That left room",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "PIZZA + *HUT*"
+   },
+   "transicao": "zoom",
+   "fundo": "carneys"
+  },
+  {
+   "em": "Three hundred million",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 300,
+    "prefixo": "$",
+    "sufixo": "M",
+    "em": "Three hundred million",
+    "rotulo": "paid by PepsiCo, 1977",
+    "olho": "Number 3"
+   },
+   "transicao": "zoom",
+   "fundo": "plaque"
+  },
+  {
+   "em": "for the whole",
+   "tipo": "foto",
+   "imagem": "plaque",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.35
+   ]
+  },
+  {
+   "em": "in 1977",
+   "tipo": "foto",
+   "imagem": "dan77",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "legenda": [
+    "Dan Carney",
+    "About 1977"
+   ]
+  },
+  {
+   "em": "One million",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 1,
+    "prefixo": "$",
+    "sufixo": "M",
+    "em": "One million",
+    "rotulo": "for a rocket logo and a space pizza",
+    "olho": "Number 4"
+   },
+   "transicao": "cortina",
+   "fundo": "proton"
+  },
+  {
+   "em": "to put its",
+   "tipo": "foto",
+   "imagem": "proton",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "legenda": [
+    "July 2000",
+    "Proton rocket"
+   ]
+  },
+  {
+   "em": "and get a",
+   "tipo": "foto",
+   "imagem": "usachov",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Yury Usachov",
+    "International Space Station"
+   ]
+  },
+  {
+   "em": "Seventy-five",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 7500,
+    "em": "Seventy-five",
+    "rotulo": "U.S. Pizza Huts, 2019, about",
+    "olho": "Number 5"
+   },
+   "transicao": "zoom",
+   "fundo": "miles"
+  },
+  {
+   "em": "That's about how many Pizza Huts",
+   "tipo": "foto",
+   "imagem": "miles",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "em": "and most of",
+   "tipo": "foto",
+   "imagem": "blythe",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.5
+   ]
+  },
+  {
+   "em": "Three hundred. That's how many its",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 300,
+    "em": "Three hundred. That's how many its",
+    "rotulo": "closures allowed, 2020",
+    "olho": "Number 6",
+    "cor": "red"
+   },
+   "transicao": "cortina",
+   "fundo": "fort"
+  },
+  {
+   "em": "American operator",
+   "tipo": "foto",
+   "imagem": "fort",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "after going bankrupt",
+   "tipo": "foto",
+   "imagem": "adel",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "Seven thousand, one",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 7186,
+    "em": "Seven thousand, one",
+    "rotulo": "Domino's U.S. stores, end of 2025",
+    "olho": "Number 7"
+   },
+   "transicao": "zoom",
+   "fundo": "dom"
+  },
+  {
+   "em": "American stores Domino's",
+   "tipo": "foto",
+   "imagem": "dom",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "em": "That's more than",
+   "tipo": "foto",
+   "imagem": "mac",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "Two hundred and fifty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 250,
+    "em": "Two hundred and fifty",
+    "rotulo": "more U.S. closures, 2026, about",
+    "olho": "Number 8",
+    "cor": "red"
+   },
+   "transicao": "cortina",
+   "fundo": "elkhart"
+  },
+  {
+   "em": "American Pizza Huts were",
+   "tipo": "foto",
+   "imagem": "elkhart",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Elkhart, Indiana",
+    "Closed Pizza Hut, 2024"
+   ]
+  },
+  {
+   "em": "in the first half",
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "And the last number",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 2.7,
+    "casas": 1,
+    "prefixo": "$",
+    "sufixo": "B",
+    "em": "two point seven",
+    "rotulo": "sold in 2026, in two deals",
+    "olho": "Number 9"
+   },
+   "transicao": "flash",
+   "fundo": "okc",
+   "som": "impacto"
+  },
+  {
+   "em": "when Pizza Hut was",
+   "tipo": "foto",
+   "imagem": "okc",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.58,
+    0.45
+   ]
+  },
+  {
+   "em": "So Pizza Hut",
+   "tipo": "foto",
+   "imagem": "eug",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "em": "It still has",
+   "tipo": "foto",
+   "imagem": "athens",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "em": "But it grew",
+   "tipo": "foto",
+   "imagem": "blythe",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.52,
+    0.5
+   ]
+  },
+  {
+   "em": "And the company",
+   "tipo": "foto",
+   "imagem": "pizza",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.48,
+    0.5
+   ]
+  }
+ ]
+}

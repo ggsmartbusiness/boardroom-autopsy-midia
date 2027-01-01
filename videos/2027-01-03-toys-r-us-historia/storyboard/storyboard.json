@@ -1,0 +1,190 @@
+{
+ "titulo": "He built Toys R Us and died 8 days after the end",
+ "tipo": "short",
+ "quadro": "One Person, One Story",
+ "trilha": [
+  "rising-tide-faster"
+ ],
+ "viradas": [
+  "In 2018, the"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "ts",
+   "quadro": "medio",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.68,
+    0.38
+   ],
+   "gancho": "He died *8 days* later"
+  },
+  {
+   "em": "He died eight",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "em": "In 1948",
+   "tipo": "filme",
+   "video": "l_48.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "But a crib",
+   "tipo": "foto",
+   "imagem": "crib",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Toys bring",
+   "tipo": "filme",
+   "video": "l_toys.mp4",
+   "ss": 0,
+   "transicao": "zoom"
+  },
+  {
+   "em": "So in 1957",
+   "tipo": "foto",
+   "imagem": "vald",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "em": "And he turns",
+   "tipo": "filme",
+   "video": "l_r.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "He sells the",
+   "tipo": "filme",
+   "video": "l_vende.mp4",
+   "ss": 0,
+   "transicao": "corte"
+  },
+  {
+   "em": "When the new",
+   "tipo": "filme",
+   "video": "l_falha.mp4",
+   "ss": 0,
+   "transicao": "deslizar"
+  },
+  {
+   "em": "In 1994",
+   "tipo": "filme",
+   "video": "l_94.mp4",
+   "ss": 0,
+   "transicao": "dissolver"
+  },
+  {
+   "em": "In 2018, the",
+   "tipo": "foto",
+   "imagem": "miami",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "som": "impacto"
+  },
+  {
+   "em": "every American store. Eight",
+   "tipo": "foto",
+   "imagem": "sc1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Charles dies",
+   "tipo": "foto",
+   "imagem": "aban",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "dissolver",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "em": "But that backwards",
+   "tipo": "foto",
+   "imagem": "ts",
+   "quadro": "close",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.68,
+    0.38
+   ]
+  },
+  {
+   "em": "It's back",
+   "tipo": "foto",
+   "imagem": "denver",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.58,
+    0.4
+   ],
+   "legenda": [
+    "Denver, 2026",
+    "A new Toys R Us"
+   ]
+  },
+  {
+   "em": "a hundred and sixty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "160+",
+    "rotulo": "U.S. stores, late 2026"
+   },
+   "transicao": "zoom",
+   "fundo": "dfw"
+  }
+ ]
+}

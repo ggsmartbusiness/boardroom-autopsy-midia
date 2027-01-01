@@ -1,0 +1,113 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,104,&H00E4EDF2,&H00FFFFFF,&H00100D0A,&H96000000,0,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:00.28,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Is{\c&HE4EDF2&} everyone really
+Dialogue: 0,0:00:00.28,0:00:00.67,C,,0,0,0,,{\pos(540,1400)\fs104}Is {\c&H41A4D9&}everyone{\c&HE4EDF2&} really
+Dialogue: 0,0:00:00.67,0:00:01.05,C,,0,0,0,,{\pos(540,1400)\fs104}Is everyone {\c&H41A4D9&}really{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.05,0:00:01.36,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}quitting{\c&HE4EDF2&} Starbucks?
+Dialogue: 0,0:00:01.36,0:00:01.99,C,,0,0,0,,{\pos(540,1400)\fs104}quitting {\c&H41A4D9&}Starbucks?{\c&HE4EDF2&}
+Dialogue: 0,0:00:02.41,0:00:02.71,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Myth{\c&HE4EDF2&} one.
+Dialogue: 0,0:00:02.71,0:00:03.05,C,,0,0,0,,{\pos(540,1400)\fs104}Myth {\c&H41A4D9&}one.{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.15,0:00:03.64,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Customers{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.64,0:00:03.86,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}keep{\c&HE4EDF2&} leaving.
+Dialogue: 0,0:00:03.86,0:00:04.35,C,,0,0,0,,{\pos(540,1400)\fs104}keep {\c&H41A4D9&}leaving.{\c&HE4EDF2&}
+Dialogue: 0,0:00:04.63,0:00:04.78,C,,0,0,0,,{\pos(540,1400)\fs98\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}That{\c&HE4EDF2&} was true in 2024.
+Dialogue: 0,0:00:04.78,0:00:04.94,C,,0,0,0,,{\pos(540,1400)\fs98}That {\c&H41A4D9&}was{\c&HE4EDF2&} true in 2024.
+Dialogue: 0,0:00:04.94,0:00:05.12,C,,0,0,0,,{\pos(540,1400)\fs98}That was {\c&H41A4D9&}true{\c&HE4EDF2&} in 2024.
+Dialogue: 0,0:00:05.12,0:00:05.22,C,,0,0,0,,{\pos(540,1400)\fs98}That was true {\c&H41A4D9&}in{\c&HE4EDF2&} 2024.
+Dialogue: 0,0:00:05.22,0:00:06.09,C,,0,0,0,,{\pos(540,1400)\fs98}That was true in {\c&H41A4D9&}2024.{\c&HE4EDF2&}
+Dialogue: 0,0:00:06.39,0:00:06.53,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} one quarter,
+Dialogue: 0,0:00:06.53,0:00:06.68,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}one{\c&HE4EDF2&} quarter,
+Dialogue: 0,0:00:06.68,0:00:07.05,C,,0,0,0,,{\pos(540,1400)\fs104}In one {\c&H41A4D9&}quarter,{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.05,0:00:07.48,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}American{\c&HE4EDF2&} visits
+Dialogue: 0,0:00:07.48,0:00:07.78,C,,0,0,0,,{\pos(540,1400)\fs104}American {\c&H41A4D9&}visits{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.78,0:00:08.03,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}fell{\c&HE4EDF2&} ten percent,
+Dialogue: 0,0:00:08.03,0:00:08.33,C,,0,0,0,,{\pos(540,1400)\fs104}fell {\c&H41A4D9&}ten{\c&HE4EDF2&} percent,
+Dialogue: 0,0:00:08.33,0:00:08.97,C,,0,0,0,,{\pos(540,1400)\fs104}fell ten {\c&H41A4D9&}percent,{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.13,0:00:09.24,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} the new boss
+Dialogue: 0,0:00:09.24,0:00:09.36,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}the{\c&HE4EDF2&} new boss
+Dialogue: 0,0:00:09.36,0:00:09.50,C,,0,0,0,,{\pos(540,1400)\fs104}and the {\c&H41A4D9&}new{\c&HE4EDF2&} boss
+Dialogue: 0,0:00:09.50,0:00:09.81,C,,0,0,0,,{\pos(540,1400)\fs104}and the new {\c&H41A4D9&}boss{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.81,0:00:10.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}promised{\c&HE4EDF2&} to win
+Dialogue: 0,0:00:10.22,0:00:10.32,C,,0,0,0,,{\pos(540,1400)\fs104}promised {\c&H41A4D9&}to{\c&HE4EDF2&} win
+Dialogue: 0,0:00:10.32,0:00:10.48,C,,0,0,0,,{\pos(540,1400)\fs104}promised to {\c&H41A4D9&}win{\c&HE4EDF2&}
+Dialogue: 0,0:00:10.48,0:00:10.74,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}people{\c&HE4EDF2&} back.
+Dialogue: 0,0:00:10.74,0:00:11.13,C,,0,0,0,,{\pos(540,1400)\fs104}people {\c&H41A4D9&}back.{\c&HE4EDF2&}
+Dialogue: 0,0:00:11.59,0:00:12.09,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Fact.{\c&HE4EDF2&}
+Dialogue: 0,0:00:12.23,0:00:12.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Visits{\c&HE4EDF2&} have now
+Dialogue: 0,0:00:12.56,0:00:12.74,C,,0,0,0,,{\pos(540,1400)\fs104}Visits {\c&H41A4D9&}have{\c&HE4EDF2&} now
+Dialogue: 0,0:00:12.74,0:00:12.97,C,,0,0,0,,{\pos(540,1400)\fs104}Visits have {\c&H41A4D9&}now{\c&HE4EDF2&}
+Dialogue: 0,0:00:12.97,0:00:13.27,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}grown{\c&HE4EDF2&} for four
+Dialogue: 0,0:00:13.27,0:00:13.46,C,,0,0,0,,{\pos(540,1400)\fs104}grown {\c&H41A4D9&}for{\c&HE4EDF2&} four
+Dialogue: 0,0:00:13.46,0:00:13.73,C,,0,0,0,,{\pos(540,1400)\fs104}grown for {\c&H41A4D9&}four{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.73,0:00:14.06,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}quarters{\c&HE4EDF2&} in a row.
+Dialogue: 0,0:00:14.06,0:00:14.16,C,,0,0,0,,{\pos(540,1400)\fs104}quarters {\c&H41A4D9&}in{\c&HE4EDF2&} a row.
+Dialogue: 0,0:00:14.16,0:00:14.22,C,,0,0,0,,{\pos(540,1400)\fs104}quarters in {\c&H41A4D9&}a{\c&HE4EDF2&} row.
+Dialogue: 0,0:00:14.22,0:00:14.61,C,,0,0,0,,{\pos(540,1400)\fs104}quarters in a {\c&H41A4D9&}row.{\c&HE4EDF2&}
+Dialogue: 0,0:00:15.35,0:00:15.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Myth{\c&HE4EDF2&} two.
+Dialogue: 0,0:00:15.54,0:00:15.91,C,,0,0,0,,{\pos(540,1400)\fs104}Myth {\c&H41A4D9&}two.{\c&HE4EDF2&}
+Dialogue: 0,0:00:16.23,0:00:16.42,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Oat{\c&HE4EDF2&} milk costs extra.
+Dialogue: 0,0:00:16.42,0:00:16.67,C,,0,0,0,,{\pos(540,1400)\fs104}Oat {\c&H41A4D9&}milk{\c&HE4EDF2&} costs extra.
+Dialogue: 0,0:00:16.67,0:00:17.21,C,,0,0,0,,{\pos(540,1400)\fs104}Oat milk {\c&H41A4D9&}costs{\c&HE4EDF2&} extra.
+Dialogue: 0,0:00:17.21,0:00:17.73,C,,0,0,0,,{\pos(540,1400)\fs104}Oat milk costs {\c&H41A4D9&}extra.{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.09,0:00:18.24,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}For{\c&HE4EDF2&} years,
+Dialogue: 0,0:00:18.24,0:00:18.48,C,,0,0,0,,{\pos(540,1400)\fs104}For {\c&H41A4D9&}years,{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.48,0:00:18.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}it{\c&HE4EDF2&} did.
+Dialogue: 0,0:00:18.56,0:00:18.98,C,,0,0,0,,{\pos(540,1400)\fs104}it {\c&H41A4D9&}did.{\c&HE4EDF2&}
+Dialogue: 0,0:00:19.15,0:00:19.61,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Around{\c&HE4EDF2&} seventy
+Dialogue: 0,0:00:19.61,0:00:19.99,C,,0,0,0,,{\pos(540,1400)\fs104}Around {\c&H41A4D9&}seventy{\c&HE4EDF2&}
+Dialogue: 0,0:00:19.99,0:00:20.12,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}or{\c&HE4EDF2&} eighty cents.
+Dialogue: 0,0:00:20.12,0:00:20.32,C,,0,0,0,,{\pos(540,1400)\fs104}or {\c&H41A4D9&}eighty{\c&HE4EDF2&} cents.
+Dialogue: 0,0:00:20.32,0:00:20.77,C,,0,0,0,,{\pos(540,1400)\fs104}or eighty {\c&H41A4D9&}cents.{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.31,0:00:21.77,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Fact.{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.77,0:00:22.29,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Starbucks{\c&HE4EDF2&} dropped
+Dialogue: 0,0:00:22.29,0:00:22.64,C,,0,0,0,,{\pos(540,1400)\fs104}Starbucks {\c&H41A4D9&}dropped{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.64,0:00:22.82,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}that{\c&HE4EDF2&} charge
+Dialogue: 0,0:00:22.82,0:00:23.14,C,,0,0,0,,{\pos(540,1400)\fs104}that {\c&H41A4D9&}charge{\c&HE4EDF2&}
+Dialogue: 0,0:00:23.14,0:00:23.22,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} American stores,
+Dialogue: 0,0:00:23.22,0:00:23.62,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}American{\c&HE4EDF2&} stores,
+Dialogue: 0,0:00:23.62,0:00:24.07,C,,0,0,0,,{\pos(540,1400)\fs104}in American {\c&H41A4D9&}stores,{\c&HE4EDF2&}
+Dialogue: 0,0:00:24.07,0:00:24.18,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} November 2024.
+Dialogue: 0,0:00:24.18,0:00:24.60,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}November{\c&HE4EDF2&} 2024.
+Dialogue: 0,0:00:24.60,0:00:25.49,C,,0,0,0,,{\pos(540,1400)\fs104}in November {\c&H41A4D9&}2024.{\c&HE4EDF2&}
+Dialogue: 0,0:00:26.25,0:00:26.61,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} is the price
+Dialogue: 0,0:00:26.61,0:00:26.77,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}is{\c&HE4EDF2&} the price
+Dialogue: 0,0:00:26.77,0:00:26.94,C,,0,0,0,,{\pos(540,1400)\fs104}So is {\c&H41A4D9&}the{\c&HE4EDF2&} price
+Dialogue: 0,0:00:26.94,0:00:27.30,C,,0,0,0,,{\pos(540,1400)\fs104}So is the {\c&H41A4D9&}price{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.30,0:00:27.71,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}complaint{\c&HE4EDF2&} a myth, too?
+Dialogue: 0,0:00:27.71,0:00:27.82,C,,0,0,0,,{\pos(540,1400)\fs96}complaint {\c&H41A4D9&}a{\c&HE4EDF2&} myth, too?
+Dialogue: 0,0:00:27.82,0:00:28.04,C,,0,0,0,,{\pos(540,1400)\fs96}complaint a {\c&H41A4D9&}myth,{\c&HE4EDF2&} too?
+Dialogue: 0,0:00:28.04,0:00:28.41,C,,0,0,0,,{\pos(540,1400)\fs96}complaint a myth, {\c&H41A4D9&}too?{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.89,0:00:29.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Not{\c&HE4EDF2&} exactly.
+Dialogue: 0,0:00:29.08,0:00:29.67,C,,0,0,0,,{\pos(540,1400)\fs104}Not {\c&H41A4D9&}exactly.{\c&HE4EDF2&}
+Dialogue: 0,0:00:29.99,0:00:30.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}In{\c&HE4EDF2&} the latest quarter,
+Dialogue: 0,0:00:30.08,0:00:30.18,C,,0,0,0,,{\pos(540,1400)\fs104}In {\c&H41A4D9&}the{\c&HE4EDF2&} latest quarter,
+Dialogue: 0,0:00:30.18,0:00:30.50,C,,0,0,0,,{\pos(540,1400)\fs104}In the {\c&H41A4D9&}latest{\c&HE4EDF2&} quarter,
+Dialogue: 0,0:00:30.50,0:00:30.87,C,,0,0,0,,{\pos(540,1400)\fs104}In the latest {\c&H41A4D9&}quarter,{\c&HE4EDF2&}
+Dialogue: 0,0:00:30.87,0:00:31.11,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} average
+Dialogue: 0,0:00:31.11,0:00:31.40,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}average{\c&HE4EDF2&}
+Dialogue: 0,0:00:31.40,0:00:31.83,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}American{\c&HE4EDF2&} order cost
+Dialogue: 0,0:00:31.83,0:00:32.10,C,,0,0,0,,{\pos(540,1400)\fs104}American {\c&H41A4D9&}order{\c&HE4EDF2&} cost
+Dialogue: 0,0:00:32.10,0:00:32.36,C,,0,0,0,,{\pos(540,1400)\fs104}American order {\c&H41A4D9&}cost{\c&HE4EDF2&}
+Dialogue: 0,0:00:32.36,0:00:32.63,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}about{\c&HE4EDF2&} five percent
+Dialogue: 0,0:00:32.63,0:00:32.90,C,,0,0,0,,{\pos(540,1400)\fs104}about {\c&H41A4D9&}five{\c&HE4EDF2&} percent
+Dialogue: 0,0:00:32.90,0:00:33.26,C,,0,0,0,,{\pos(540,1400)\fs104}about five {\c&H41A4D9&}percent{\c&HE4EDF2&}
+Dialogue: 0,0:00:33.26,0:00:33.46,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}more{\c&HE4EDF2&} than
+Dialogue: 0,0:00:33.46,0:00:33.60,C,,0,0,0,,{\pos(540,1400)\fs104}more {\c&H41A4D9&}than{\c&HE4EDF2&}
+Dialogue: 0,0:00:33.60,0:00:33.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} year before.
+Dialogue: 0,0:00:33.66,0:00:33.84,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}year{\c&HE4EDF2&} before.
+Dialogue: 0,0:00:33.84,0:00:34.33,C,,0,0,0,,{\pos(540,1400)\fs104}a year {\c&H41A4D9&}before.{\c&HE4EDF2&}
+Dialogue: 0,0:00:34.59,0:00:34.85,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} people are back,
+Dialogue: 0,0:00:34.85,0:00:35.12,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}people{\c&HE4EDF2&} are back,
+Dialogue: 0,0:00:35.12,0:00:35.22,C,,0,0,0,,{\pos(540,1400)\fs104}So people {\c&H41A4D9&}are{\c&HE4EDF2&} back,
+Dialogue: 0,0:00:35.22,0:00:35.63,C,,0,0,0,,{\pos(540,1400)\fs104}So people are {\c&H41A4D9&}back,{\c&HE4EDF2&}
+Dialogue: 0,0:00:35.91,0:00:36.04,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} they're
+Dialogue: 0,0:00:36.04,0:00:36.22,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}they're{\c&HE4EDF2&}
+Dialogue: 0,0:00:36.22,0:00:36.50,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}spending{\c&HE4EDF2&} more.
+Dialogue: 0,0:00:36.50,0:00:36.95,C,,0,0,0,,{\pos(540,1400)\fs104}spending {\c&H41A4D9&}more.{\c&HE4EDF2&}

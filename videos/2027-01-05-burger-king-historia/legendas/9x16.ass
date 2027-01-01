@@ -1,0 +1,235 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Archivo Black,104,&H00E4EDF2,&H00FFFFFF,&H00100D0A,&H96000000,0,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:00.30,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}The{\c&HE4EDF2&} Whopper started
+Dialogue: 0,0:00:00.30,0:00:00.66,C,,0,0,0,,{\pos(540,1400)\fs104}The {\c&H41A4D9&}Whopper{\c&HE4EDF2&} started
+Dialogue: 0,0:00:00.66,0:00:01.04,C,,0,0,0,,{\pos(540,1400)\fs104}The Whopper {\c&H41A4D9&}started{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.04,0:00:01.26,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}with{\c&HE4EDF2&} somebody
+Dialogue: 0,0:00:01.26,0:00:01.63,C,,0,0,0,,{\pos(540,1400)\fs104}with {\c&H41A4D9&}somebody{\c&HE4EDF2&}
+Dialogue: 0,0:00:01.63,0:00:01.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}else's{\c&HE4EDF2&} burger.
+Dialogue: 0,0:00:01.94,0:00:02.45,C,,0,0,0,,{\pos(540,1400)\fs104}else's {\c&H41A4D9&}burger.{\c&HE4EDF2&}
+Dialogue: 0,0:00:02.55,0:00:02.72,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} how did Jim
+Dialogue: 0,0:00:02.72,0:00:02.88,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}how{\c&HE4EDF2&} did Jim
+Dialogue: 0,0:00:02.88,0:00:03.09,C,,0,0,0,,{\pos(540,1400)\fs104}So how {\c&H41A4D9&}did{\c&HE4EDF2&} Jim
+Dialogue: 0,0:00:03.09,0:00:03.38,C,,0,0,0,,{\pos(540,1400)\fs104}So how did {\c&H41A4D9&}Jim{\c&HE4EDF2&}
+Dialogue: 0,0:00:03.38,0:00:03.92,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}McLamore{\c&HE4EDF2&} turn
+Dialogue: 0,0:00:03.92,0:00:04.12,C,,0,0,0,,{\pos(540,1400)\fs104}McLamore {\c&H41A4D9&}turn{\c&HE4EDF2&}
+Dialogue: 0,0:00:04.12,0:00:04.24,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}it{\c&HE4EDF2&} into Burger King?
+Dialogue: 0,0:00:04.24,0:00:04.49,C,,0,0,0,,{\pos(540,1400)\fs104}it {\c&H41A4D9&}into{\c&HE4EDF2&} Burger King?
+Dialogue: 0,0:00:04.49,0:00:04.84,C,,0,0,0,,{\pos(540,1400)\fs104}it into {\c&H41A4D9&}Burger{\c&HE4EDF2&} King?
+Dialogue: 0,0:00:04.84,0:00:05.25,C,,0,0,0,,{\pos(540,1400)\fs104}it into Burger {\c&H41A4D9&}King?{\c&HE4EDF2&}
+Dialogue: 0,0:00:05.77,0:00:05.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It's{\c&HE4EDF2&} 1954.
+Dialogue: 0,0:00:05.94,0:00:06.99,C,,0,0,0,,{\pos(540,1400)\fs104}It's {\c&H41A4D9&}1954.{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.09,0:00:07.28,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Jim{\c&HE4EDF2&} and his partner,
+Dialogue: 0,0:00:07.28,0:00:07.38,C,,0,0,0,,{\pos(540,1400)\fs104}Jim {\c&H41A4D9&}and{\c&HE4EDF2&} his partner,
+Dialogue: 0,0:00:07.38,0:00:07.52,C,,0,0,0,,{\pos(540,1400)\fs104}Jim and {\c&H41A4D9&}his{\c&HE4EDF2&} partner,
+Dialogue: 0,0:00:07.52,0:00:07.93,C,,0,0,0,,{\pos(540,1400)\fs104}Jim and his {\c&H41A4D9&}partner,{\c&HE4EDF2&}
+Dialogue: 0,0:00:07.93,0:00:08.20,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Dave{\c&HE4EDF2&} Edgerton,
+Dialogue: 0,0:00:08.20,0:00:08.67,C,,0,0,0,,{\pos(540,1400)\fs104}Dave {\c&H41A4D9&}Edgerton,{\c&HE4EDF2&}
+Dialogue: 0,0:00:08.67,0:00:08.84,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}are{\c&HE4EDF2&} selling
+Dialogue: 0,0:00:08.84,0:00:09.16,C,,0,0,0,,{\pos(540,1400)\fs104}are {\c&H41A4D9&}selling{\c&HE4EDF2&}
+Dialogue: 0,0:00:09.16,0:00:09.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}burgers{\c&HE4EDF2&} in Miami.
+Dialogue: 0,0:00:09.54,0:00:09.64,C,,0,0,0,,{\pos(540,1400)\fs104}burgers {\c&H41A4D9&}in{\c&HE4EDF2&} Miami.
+Dialogue: 0,0:00:09.64,0:00:10.27,C,,0,0,0,,{\pos(540,1400)\fs104}burgers in {\c&H41A4D9&}Miami.{\c&HE4EDF2&}
+Dialogue: 0,0:00:10.33,0:00:10.52,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Their{\c&HE4EDF2&} place is called
+Dialogue: 0,0:00:10.52,0:00:10.76,C,,0,0,0,,{\pos(540,1400)\fs104}Their {\c&H41A4D9&}place{\c&HE4EDF2&} is called
+Dialogue: 0,0:00:10.76,0:00:10.86,C,,0,0,0,,{\pos(540,1400)\fs104}Their place {\c&H41A4D9&}is{\c&HE4EDF2&} called
+Dialogue: 0,0:00:10.86,0:00:11.29,C,,0,0,0,,{\pos(540,1400)\fs104}Their place is {\c&H41A4D9&}called{\c&HE4EDF2&}
+Dialogue: 0,0:00:11.29,0:00:11.69,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Insta{\c&HE4EDF2&} Burger King,
+Dialogue: 0,0:00:11.69,0:00:12.08,C,,0,0,0,,{\pos(540,1400)\fs104}Insta {\c&H41A4D9&}Burger{\c&HE4EDF2&} King,
+Dialogue: 0,0:00:12.08,0:00:12.49,C,,0,0,0,,{\pos(540,1400)\fs104}Insta Burger {\c&H41A4D9&}King,{\c&HE4EDF2&}
+Dialogue: 0,0:00:12.63,0:00:12.76,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} it runs
+Dialogue: 0,0:00:12.76,0:00:12.84,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}it{\c&HE4EDF2&} runs
+Dialogue: 0,0:00:12.84,0:00:13.10,C,,0,0,0,,{\pos(540,1400)\fs104}and it {\c&H41A4D9&}runs{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.10,0:00:13.20,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}on{\c&HE4EDF2&} a special
+Dialogue: 0,0:00:13.20,0:00:13.28,C,,0,0,0,,{\pos(540,1400)\fs104}on {\c&H41A4D9&}a{\c&HE4EDF2&} special
+Dialogue: 0,0:00:13.28,0:00:13.68,C,,0,0,0,,{\pos(540,1400)\fs104}on a {\c&H41A4D9&}special{\c&HE4EDF2&}
+Dialogue: 0,0:00:13.68,0:00:14.00,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}cooking{\c&HE4EDF2&} machine.
+Dialogue: 0,0:00:14.00,0:00:14.55,C,,0,0,0,,{\pos(540,1400)\fs104}cooking {\c&H41A4D9&}machine.{\c&HE4EDF2&}
+Dialogue: 0,0:00:14.61,0:00:14.76,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} the machine keeps
+Dialogue: 0,0:00:14.76,0:00:14.86,C,,0,0,0,,{\pos(540,1400)\fs96}But {\c&H41A4D9&}the{\c&HE4EDF2&} machine keeps
+Dialogue: 0,0:00:14.86,0:00:15.29,C,,0,0,0,,{\pos(540,1400)\fs96}But the {\c&H41A4D9&}machine{\c&HE4EDF2&} keeps
+Dialogue: 0,0:00:15.29,0:00:15.58,C,,0,0,0,,{\pos(540,1400)\fs96}But the machine {\c&H41A4D9&}keeps{\c&HE4EDF2&}
+Dialogue: 0,0:00:15.58,0:00:15.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}breaking{\c&HE4EDF2&} down.
+Dialogue: 0,0:00:15.94,0:00:16.39,C,,0,0,0,,{\pos(540,1400)\fs104}breaking {\c&H41A4D9&}down.{\c&HE4EDF2&}
+Dialogue: 0,0:00:16.91,0:00:17.16,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Fat{\c&HE4EDF2&} from the beef
+Dialogue: 0,0:00:17.16,0:00:17.34,C,,0,0,0,,{\pos(540,1400)\fs104}Fat {\c&H41A4D9&}from{\c&HE4EDF2&} the beef
+Dialogue: 0,0:00:17.34,0:00:17.44,C,,0,0,0,,{\pos(540,1400)\fs104}Fat from {\c&H41A4D9&}the{\c&HE4EDF2&} beef
+Dialogue: 0,0:00:17.44,0:00:17.81,C,,0,0,0,,{\pos(540,1400)\fs104}Fat from the {\c&H41A4D9&}beef{\c&HE4EDF2&}
+Dialogue: 0,0:00:17.81,0:00:18.17,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}drips{\c&HE4EDF2&} onto
+Dialogue: 0,0:00:18.17,0:00:18.36,C,,0,0,0,,{\pos(540,1400)\fs104}drips {\c&H41A4D9&}onto{\c&HE4EDF2&}
+Dialogue: 0,0:00:18.36,0:00:18.48,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} heating parts,
+Dialogue: 0,0:00:18.48,0:00:18.80,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}heating{\c&HE4EDF2&} parts,
+Dialogue: 0,0:00:18.80,0:00:19.16,C,,0,0,0,,{\pos(540,1400)\fs104}the heating {\c&H41A4D9&}parts,{\c&HE4EDF2&}
+Dialogue: 0,0:00:19.16,0:00:19.35,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} ruins them.
+Dialogue: 0,0:00:19.35,0:00:19.74,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}ruins{\c&HE4EDF2&} them.
+Dialogue: 0,0:00:19.74,0:00:20.09,C,,0,0,0,,{\pos(540,1400)\fs104}and ruins {\c&H41A4D9&}them.{\c&HE4EDF2&}
+Dialogue: 0,0:00:20.19,0:00:20.55,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} Dave helps build
+Dialogue: 0,0:00:20.55,0:00:20.82,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}Dave{\c&HE4EDF2&} helps build
+Dialogue: 0,0:00:20.82,0:00:21.10,C,,0,0,0,,{\pos(540,1400)\fs104}So Dave {\c&H41A4D9&}helps{\c&HE4EDF2&} build
+Dialogue: 0,0:00:21.10,0:00:21.34,C,,0,0,0,,{\pos(540,1400)\fs104}So Dave helps {\c&H41A4D9&}build{\c&HE4EDF2&}
+Dialogue: 0,0:00:21.34,0:00:21.40,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}a{\c&HE4EDF2&} better one.
+Dialogue: 0,0:00:21.40,0:00:21.71,C,,0,0,0,,{\pos(540,1400)\fs104}a {\c&H41A4D9&}better{\c&HE4EDF2&} one.
+Dialogue: 0,0:00:21.71,0:00:22.03,C,,0,0,0,,{\pos(540,1400)\fs104}a better {\c&H41A4D9&}one.{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.23,0:00:22.34,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It{\c&HE4EDF2&} carries the meat
+Dialogue: 0,0:00:22.34,0:00:22.66,C,,0,0,0,,{\pos(540,1400)\fs104}It {\c&H41A4D9&}carries{\c&HE4EDF2&} the meat
+Dialogue: 0,0:00:22.66,0:00:22.78,C,,0,0,0,,{\pos(540,1400)\fs104}It carries {\c&H41A4D9&}the{\c&HE4EDF2&} meat
+Dialogue: 0,0:00:22.78,0:00:22.98,C,,0,0,0,,{\pos(540,1400)\fs104}It carries the {\c&H41A4D9&}meat{\c&HE4EDF2&}
+Dialogue: 0,0:00:22.98,0:00:23.30,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}through{\c&HE4EDF2&} the heat
+Dialogue: 0,0:00:23.30,0:00:23.44,C,,0,0,0,,{\pos(540,1400)\fs104}through {\c&H41A4D9&}the{\c&HE4EDF2&} heat
+Dialogue: 0,0:00:23.44,0:00:23.81,C,,0,0,0,,{\pos(540,1400)\fs104}through the {\c&H41A4D9&}heat{\c&HE4EDF2&}
+Dialogue: 0,0:00:23.81,0:00:23.92,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}on{\c&HE4EDF2&} a moving chain.
+Dialogue: 0,0:00:23.92,0:00:23.98,C,,0,0,0,,{\pos(540,1400)\fs104}on {\c&H41A4D9&}a{\c&HE4EDF2&} moving chain.
+Dialogue: 0,0:00:23.98,0:00:24.30,C,,0,0,0,,{\pos(540,1400)\fs104}on a {\c&H41A4D9&}moving{\c&HE4EDF2&} chain.
+Dialogue: 0,0:00:24.30,0:00:24.75,C,,0,0,0,,{\pos(540,1400)\fs104}on a moving {\c&H41A4D9&}chain.{\c&HE4EDF2&}
+Dialogue: 0,0:00:25.01,0:00:25.31,C,,0,0,0,,{\pos(540,1400)\fs94\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Now{\c&HE4EDF2&} the kitchen works.
+Dialogue: 0,0:00:25.31,0:00:25.44,C,,0,0,0,,{\pos(540,1400)\fs94}Now {\c&H41A4D9&}the{\c&HE4EDF2&} kitchen works.
+Dialogue: 0,0:00:25.44,0:00:25.79,C,,0,0,0,,{\pos(540,1400)\fs94}Now the {\c&H41A4D9&}kitchen{\c&HE4EDF2&} works.
+Dialogue: 0,0:00:25.79,0:00:26.31,C,,0,0,0,,{\pos(540,1400)\fs94}Now the kitchen {\c&H41A4D9&}works.{\c&HE4EDF2&}
+Dialogue: 0,0:00:26.55,0:00:26.89,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} what are they
+Dialogue: 0,0:00:26.89,0:00:27.04,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}what{\c&HE4EDF2&} are they
+Dialogue: 0,0:00:27.04,0:00:27.14,C,,0,0,0,,{\pos(540,1400)\fs104}But what {\c&H41A4D9&}are{\c&HE4EDF2&} they
+Dialogue: 0,0:00:27.14,0:00:27.26,C,,0,0,0,,{\pos(540,1400)\fs104}But what are {\c&H41A4D9&}they{\c&HE4EDF2&}
+Dialogue: 0,0:00:27.26,0:00:27.38,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}going{\c&HE4EDF2&} to sell?
+Dialogue: 0,0:00:27.38,0:00:27.50,C,,0,0,0,,{\pos(540,1400)\fs104}going {\c&H41A4D9&}to{\c&HE4EDF2&} sell?
+Dialogue: 0,0:00:27.50,0:00:27.95,C,,0,0,0,,{\pos(540,1400)\fs104}going to {\c&H41A4D9&}sell?{\c&HE4EDF2&}
+Dialogue: 0,0:00:28.39,0:00:28.63,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Then{\c&HE4EDF2&} Jim notices a
+Dialogue: 0,0:00:28.63,0:00:28.89,C,,0,0,0,,{\pos(540,1400)\fs104}Then {\c&H41A4D9&}Jim{\c&HE4EDF2&} notices a
+Dialogue: 0,0:00:28.89,0:00:29.34,C,,0,0,0,,{\pos(540,1400)\fs104}Then Jim {\c&H41A4D9&}notices{\c&HE4EDF2&} a
+Dialogue: 0,0:00:29.34,0:00:29.45,C,,0,0,0,,{\pos(540,1400)\fs104}Then Jim notices {\c&H41A4D9&}a{\c&HE4EDF2&}
+Dialogue: 0,0:00:29.45,0:00:29.87,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}rival{\c&HE4EDF2&} in Gainesville,
+Dialogue: 0,0:00:29.87,0:00:30.01,C,,0,0,0,,{\pos(540,1400)\fs104}rival {\c&H41A4D9&}in{\c&HE4EDF2&} Gainesville,
+Dialogue: 0,0:00:30.01,0:00:30.48,C,,0,0,0,,{\pos(540,1400)\fs104}rival in {\c&H41A4D9&}Gainesville,{\c&HE4EDF2&}
+Dialogue: 0,0:00:30.48,0:00:31.09,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Florida.{\c&HE4EDF2&}
+Dialogue: 0,0:00:31.35,0:00:31.54,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}That{\c&HE4EDF2&} place
+Dialogue: 0,0:00:31.54,0:00:31.86,C,,0,0,0,,{\pos(540,1400)\fs104}That {\c&H41A4D9&}place{\c&HE4EDF2&}
+Dialogue: 0,0:00:31.86,0:00:32.02,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} doing well,
+Dialogue: 0,0:00:32.02,0:00:32.35,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}doing{\c&HE4EDF2&} well,
+Dialogue: 0,0:00:32.35,0:00:32.87,C,,0,0,0,,{\pos(540,1400)\fs104}is doing {\c&H41A4D9&}well,{\c&HE4EDF2&}
+Dialogue: 0,0:00:32.87,0:00:33.00,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} its burger
+Dialogue: 0,0:00:33.00,0:00:33.18,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}its{\c&HE4EDF2&} burger
+Dialogue: 0,0:00:33.18,0:00:33.56,C,,0,0,0,,{\pos(540,1400)\fs104}and its {\c&H41A4D9&}burger{\c&HE4EDF2&}
+Dialogue: 0,0:00:33.56,0:00:33.75,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} bigger.
+Dialogue: 0,0:00:33.75,0:00:34.27,C,,0,0,0,,{\pos(540,1400)\fs104}is {\c&H41A4D9&}bigger.{\c&HE4EDF2&}
+Dialogue: 0,0:00:34.35,0:00:34.59,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}So{\c&HE4EDF2&} in 1957,
+Dialogue: 0,0:00:34.59,0:00:34.68,C,,0,0,0,,{\pos(540,1400)\fs104}So {\c&H41A4D9&}in{\c&HE4EDF2&} 1957,
+Dialogue: 0,0:00:34.68,0:00:35.71,C,,0,0,0,,{\pos(540,1400)\fs104}So in {\c&H41A4D9&}1957,{\c&HE4EDF2&}
+Dialogue: 0,0:00:35.71,0:00:35.94,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Jim{\c&HE4EDF2&} makes a big
+Dialogue: 0,0:00:35.94,0:00:36.20,C,,0,0,0,,{\pos(540,1400)\fs104}Jim {\c&H41A4D9&}makes{\c&HE4EDF2&} a big
+Dialogue: 0,0:00:36.20,0:00:36.28,C,,0,0,0,,{\pos(540,1400)\fs104}Jim makes {\c&H41A4D9&}a{\c&HE4EDF2&} big
+Dialogue: 0,0:00:36.28,0:00:36.53,C,,0,0,0,,{\pos(540,1400)\fs104}Jim makes a {\c&H41A4D9&}big{\c&HE4EDF2&}
+Dialogue: 0,0:00:36.53,0:00:36.66,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}one{\c&HE4EDF2&} of his own.
+Dialogue: 0,0:00:36.66,0:00:36.74,C,,0,0,0,,{\pos(540,1400)\fs104}one {\c&H41A4D9&}of{\c&HE4EDF2&} his own.
+Dialogue: 0,0:00:36.74,0:00:36.95,C,,0,0,0,,{\pos(540,1400)\fs104}one of {\c&H41A4D9&}his{\c&HE4EDF2&} own.
+Dialogue: 0,0:00:36.95,0:00:37.29,C,,0,0,0,,{\pos(540,1400)\fs104}one of his {\c&H41A4D9&}own.{\c&HE4EDF2&}
+Dialogue: 0,0:00:37.63,0:00:37.74,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}It{\c&HE4EDF2&} costs
+Dialogue: 0,0:00:37.74,0:00:38.21,C,,0,0,0,,{\pos(540,1400)\fs104}It {\c&H41A4D9&}costs{\c&HE4EDF2&}
+Dialogue: 0,0:00:38.21,0:00:38.88,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}thirty-seven{\c&HE4EDF2&} cents.
+Dialogue: 0,0:00:38.88,0:00:39.35,C,,0,0,0,,{\pos(540,1400)\fs104}thirty-seven {\c&H41A4D9&}cents.{\c&HE4EDF2&}
+Dialogue: 0,0:00:39.51,0:00:39.64,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}They{\c&HE4EDF2&} call
+Dialogue: 0,0:00:39.64,0:00:39.86,C,,0,0,0,,{\pos(540,1400)\fs104}They {\c&H41A4D9&}call{\c&HE4EDF2&}
+Dialogue: 0,0:00:39.86,0:00:40.11,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}it{\c&HE4EDF2&} the Whopper.
+Dialogue: 0,0:00:40.11,0:00:40.24,C,,0,0,0,,{\pos(540,1400)\fs104}it {\c&H41A4D9&}the{\c&HE4EDF2&} Whopper.
+Dialogue: 0,0:00:40.24,0:00:40.79,C,,0,0,0,,{\pos(540,1400)\fs104}it the {\c&H41A4D9&}Whopper.{\c&HE4EDF2&}
+Dialogue: 0,0:00:41.23,0:00:41.30,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}A{\c&HE4EDF2&} few years later,
+Dialogue: 0,0:00:41.30,0:00:41.48,C,,0,0,0,,{\pos(540,1400)\fs104}A {\c&H41A4D9&}few{\c&HE4EDF2&} years later,
+Dialogue: 0,0:00:41.48,0:00:41.72,C,,0,0,0,,{\pos(540,1400)\fs104}A few {\c&H41A4D9&}years{\c&HE4EDF2&} later,
+Dialogue: 0,0:00:41.72,0:00:42.02,C,,0,0,0,,{\pos(540,1400)\fs104}A few years {\c&H41A4D9&}later,{\c&HE4EDF2&}
+Dialogue: 0,0:00:42.02,0:00:42.16,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} partners take
+Dialogue: 0,0:00:42.16,0:00:42.54,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}partners{\c&HE4EDF2&} take
+Dialogue: 0,0:00:42.54,0:00:42.78,C,,0,0,0,,{\pos(540,1400)\fs104}the partners {\c&H41A4D9&}take{\c&HE4EDF2&}
+Dialogue: 0,0:00:42.78,0:00:42.96,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}over{\c&HE4EDF2&} the chain,
+Dialogue: 0,0:00:42.96,0:00:43.06,C,,0,0,0,,{\pos(540,1400)\fs104}over {\c&H41A4D9&}the{\c&HE4EDF2&} chain,
+Dialogue: 0,0:00:43.06,0:00:43.43,C,,0,0,0,,{\pos(540,1400)\fs104}over the {\c&H41A4D9&}chain,{\c&HE4EDF2&}
+Dialogue: 0,0:00:43.43,0:00:43.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} drop
+Dialogue: 0,0:00:43.60,0:00:43.90,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}drop{\c&HE4EDF2&}
+Dialogue: 0,0:00:43.90,0:00:44.00,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} word Insta.
+Dialogue: 0,0:00:44.00,0:00:44.47,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}word{\c&HE4EDF2&} Insta.
+Dialogue: 0,0:00:44.47,0:00:45.01,C,,0,0,0,,{\pos(540,1400)\fs104}the word {\c&H41A4D9&}Insta.{\c&HE4EDF2&}
+Dialogue: 0,0:00:45.29,0:00:45.46,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}By{\c&HE4EDF2&} 1967,
+Dialogue: 0,0:00:45.46,0:00:46.51,C,,0,0,0,,{\pos(540,1400)\fs104}By {\c&H41A4D9&}1967,{\c&HE4EDF2&}
+Dialogue: 0,0:00:46.51,0:00:46.72,C,,0,0,0,,{\pos(540,1400)\fs98\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}there{\c&HE4EDF2&} are two hundred
+Dialogue: 0,0:00:46.72,0:00:46.84,C,,0,0,0,,{\pos(540,1400)\fs98}there {\c&H41A4D9&}are{\c&HE4EDF2&} two hundred
+Dialogue: 0,0:00:46.84,0:00:47.04,C,,0,0,0,,{\pos(540,1400)\fs98}there are {\c&H41A4D9&}two{\c&HE4EDF2&} hundred
+Dialogue: 0,0:00:47.04,0:00:47.32,C,,0,0,0,,{\pos(540,1400)\fs98}there are two {\c&H41A4D9&}hundred{\c&HE4EDF2&}
+Dialogue: 0,0:00:47.32,0:00:47.46,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}and{\c&HE4EDF2&} seventy-four
+Dialogue: 0,0:00:47.46,0:00:48.02,C,,0,0,0,,{\pos(540,1400)\fs104}and {\c&H41A4D9&}seventy-four{\c&HE4EDF2&}
+Dialogue: 0,0:00:48.02,0:00:48.71,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}restaurants.{\c&HE4EDF2&}
+Dialogue: 0,0:00:48.99,0:00:49.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}A{\c&HE4EDF2&} food giant called
+Dialogue: 0,0:00:49.08,0:00:49.28,C,,0,0,0,,{\pos(540,1400)\fs104}A {\c&H41A4D9&}food{\c&HE4EDF2&} giant called
+Dialogue: 0,0:00:49.28,0:00:49.56,C,,0,0,0,,{\pos(540,1400)\fs104}A food {\c&H41A4D9&}giant{\c&HE4EDF2&} called
+Dialogue: 0,0:00:49.56,0:00:49.82,C,,0,0,0,,{\pos(540,1400)\fs104}A food giant {\c&H41A4D9&}called{\c&HE4EDF2&}
+Dialogue: 0,0:00:49.82,0:00:50.39,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Pillsbury{\c&HE4EDF2&} buys
+Dialogue: 0,0:00:50.39,0:00:50.66,C,,0,0,0,,{\pos(540,1400)\fs104}Pillsbury {\c&H41A4D9&}buys{\c&HE4EDF2&}
+Dialogue: 0,0:00:50.66,0:00:50.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}the{\c&HE4EDF2&} company,
+Dialogue: 0,0:00:50.78,0:00:51.27,C,,0,0,0,,{\pos(540,1400)\fs104}the {\c&H41A4D9&}company,{\c&HE4EDF2&}
+Dialogue: 0,0:00:51.43,0:00:51.56,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}for{\c&HE4EDF2&} about eighteen
+Dialogue: 0,0:00:51.56,0:00:51.82,C,,0,0,0,,{\pos(540,1400)\fs104}for {\c&H41A4D9&}about{\c&HE4EDF2&} eighteen
+Dialogue: 0,0:00:51.82,0:00:52.28,C,,0,0,0,,{\pos(540,1400)\fs104}for about {\c&H41A4D9&}eighteen{\c&HE4EDF2&}
+Dialogue: 0,0:00:52.28,0:00:52.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}million{\c&HE4EDF2&} dollars.
+Dialogue: 0,0:00:52.60,0:00:53.15,C,,0,0,0,,{\pos(540,1400)\fs104}million {\c&H41A4D9&}dollars.{\c&HE4EDF2&}
+Dialogue: 0,0:00:53.41,0:00:53.62,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Jim{\c&HE4EDF2&} stays on as chief
+Dialogue: 0,0:00:53.62,0:00:53.93,C,,0,0,0,,{\pos(540,1400)\fs104}Jim {\c&H41A4D9&}stays{\c&HE4EDF2&} on as chief
+Dialogue: 0,0:00:53.93,0:00:54.06,C,,0,0,0,,{\pos(540,1400)\fs104}Jim stays {\c&H41A4D9&}on{\c&HE4EDF2&} as chief
+Dialogue: 0,0:00:54.06,0:00:54.14,C,,0,0,0,,{\pos(540,1400)\fs104}Jim stays on {\c&H41A4D9&}as{\c&HE4EDF2&} chief
+Dialogue: 0,0:00:54.14,0:00:54.38,C,,0,0,0,,{\pos(540,1400)\fs104}Jim stays on as {\c&H41A4D9&}chief{\c&HE4EDF2&}
+Dialogue: 0,0:00:54.38,0:00:55.05,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}executive.{\c&HE4EDF2&}
+Dialogue: 0,0:00:55.47,0:00:55.64,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} Pillsbury
+Dialogue: 0,0:00:55.64,0:00:56.16,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}Pillsbury{\c&HE4EDF2&}
+Dialogue: 0,0:00:56.16,0:00:56.28,C,,0,0,0,,{\pos(540,1400)\fs100\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}is{\c&HE4EDF2&} taking the business
+Dialogue: 0,0:00:56.28,0:00:56.60,C,,0,0,0,,{\pos(540,1400)\fs100}is {\c&H41A4D9&}taking{\c&HE4EDF2&} the business
+Dialogue: 0,0:00:56.60,0:00:56.70,C,,0,0,0,,{\pos(540,1400)\fs100}is taking {\c&H41A4D9&}the{\c&HE4EDF2&} business
+Dialogue: 0,0:00:56.70,0:00:57.08,C,,0,0,0,,{\pos(540,1400)\fs100}is taking the {\c&H41A4D9&}business{\c&HE4EDF2&}
+Dialogue: 0,0:00:57.08,0:00:57.18,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}in{\c&HE4EDF2&} a different
+Dialogue: 0,0:00:57.18,0:00:57.29,C,,0,0,0,,{\pos(540,1400)\fs104}in {\c&H41A4D9&}a{\c&HE4EDF2&} different
+Dialogue: 0,0:00:57.29,0:00:57.66,C,,0,0,0,,{\pos(540,1400)\fs104}in a {\c&H41A4D9&}different{\c&HE4EDF2&}
+Dialogue: 0,0:00:57.66,0:00:58.35,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}direction.{\c&HE4EDF2&}
+Dialogue: 0,0:00:58.45,0:00:58.60,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}And{\c&HE4EDF2&} in 1972,
+Dialogue: 0,0:00:58.60,0:00:58.68,C,,0,0,0,,{\pos(540,1400)\fs104}And {\c&H41A4D9&}in{\c&HE4EDF2&} 1972,
+Dialogue: 0,0:00:58.68,0:00:59.61,C,,0,0,0,,{\pos(540,1400)\fs104}And in {\c&H41A4D9&}1972,{\c&HE4EDF2&}
+Dialogue: 0,0:00:59.61,0:00:59.78,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}he{\c&HE4EDF2&} steps down.
+Dialogue: 0,0:00:59.78,0:01:00.08,C,,0,0,0,,{\pos(540,1400)\fs104}he {\c&H41A4D9&}steps{\c&HE4EDF2&} down.
+Dialogue: 0,0:01:00.08,0:01:00.49,C,,0,0,0,,{\pos(540,1400)\fs104}he steps {\c&H41A4D9&}down.{\c&HE4EDF2&}
+Dialogue: 0,0:01:01.07,0:01:01.30,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Jim{\c&HE4EDF2&} died in 1996.
+Dialogue: 0,0:01:01.30,0:01:01.56,C,,0,0,0,,{\pos(540,1400)\fs104}Jim {\c&H41A4D9&}died{\c&HE4EDF2&} in 1996.
+Dialogue: 0,0:01:01.56,0:01:01.68,C,,0,0,0,,{\pos(540,1400)\fs104}Jim died {\c&H41A4D9&}in{\c&HE4EDF2&} 1996.
+Dialogue: 0,0:01:01.68,0:01:02.71,C,,0,0,0,,{\pos(540,1400)\fs104}Jim died in {\c&H41A4D9&}1996.{\c&HE4EDF2&}
+Dialogue: 0,0:01:03.07,0:01:03.48,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Pillsbury{\c&HE4EDF2&} doesn't own
+Dialogue: 0,0:01:03.48,0:01:03.78,C,,0,0,0,,{\pos(540,1400)\fs104}Pillsbury {\c&H41A4D9&}doesn't{\c&HE4EDF2&} own
+Dialogue: 0,0:01:03.78,0:01:03.94,C,,0,0,0,,{\pos(540,1400)\fs104}Pillsbury doesn't {\c&H41A4D9&}own{\c&HE4EDF2&}
+Dialogue: 0,0:01:03.94,0:01:04.24,C,,0,0,0,,{\pos(540,1400)\fs102\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Burger{\c&HE4EDF2&} King anymore.
+Dialogue: 0,0:01:04.24,0:01:04.46,C,,0,0,0,,{\pos(540,1400)\fs102}Burger {\c&H41A4D9&}King{\c&HE4EDF2&} anymore.
+Dialogue: 0,0:01:04.46,0:01:05.01,C,,0,0,0,,{\pos(540,1400)\fs102}Burger King {\c&H41A4D9&}anymore.{\c&HE4EDF2&}
+Dialogue: 0,0:01:05.25,0:01:05.42,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}Even{\c&HE4EDF2&} the old
+Dialogue: 0,0:01:05.42,0:01:05.54,C,,0,0,0,,{\pos(540,1400)\fs104}Even {\c&H41A4D9&}the{\c&HE4EDF2&} old
+Dialogue: 0,0:01:05.54,0:01:05.70,C,,0,0,0,,{\pos(540,1400)\fs104}Even the {\c&H41A4D9&}old{\c&HE4EDF2&}
+Dialogue: 0,0:01:05.70,0:01:06.08,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}machine{\c&HE4EDF2&} is gone.
+Dialogue: 0,0:01:06.08,0:01:06.18,C,,0,0,0,,{\pos(540,1400)\fs104}machine {\c&H41A4D9&}is{\c&HE4EDF2&} gone.
+Dialogue: 0,0:01:06.18,0:01:06.63,C,,0,0,0,,{\pos(540,1400)\fs104}machine is {\c&H41A4D9&}gone.{\c&HE4EDF2&}
+Dialogue: 0,0:01:06.85,0:01:07.02,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}But{\c&HE4EDF2&} in the United
+Dialogue: 0,0:01:07.02,0:01:07.08,C,,0,0,0,,{\pos(540,1400)\fs104}But {\c&H41A4D9&}in{\c&HE4EDF2&} the United
+Dialogue: 0,0:01:07.08,0:01:07.20,C,,0,0,0,,{\pos(540,1400)\fs104}But in {\c&H41A4D9&}the{\c&HE4EDF2&} United
+Dialogue: 0,0:01:07.20,0:01:07.52,C,,0,0,0,,{\pos(540,1400)\fs104}But in the {\c&H41A4D9&}United{\c&HE4EDF2&}
+Dialogue: 0,0:01:07.52,0:01:07.82,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}States{\c&HE4EDF2&} and Canada,
+Dialogue: 0,0:01:07.82,0:01:07.90,C,,0,0,0,,{\pos(540,1400)\fs104}States {\c&H41A4D9&}and{\c&HE4EDF2&} Canada,
+Dialogue: 0,0:01:07.90,0:01:08.39,C,,0,0,0,,{\pos(540,1400)\fs104}States and {\c&H41A4D9&}Canada,{\c&HE4EDF2&}
+Dialogue: 0,0:01:08.39,0:01:08.54,C,,0,0,0,,{\pos(540,1400)\fs96\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}there{\c&HE4EDF2&} are almost seven
+Dialogue: 0,0:01:08.54,0:01:08.66,C,,0,0,0,,{\pos(540,1400)\fs96}there {\c&H41A4D9&}are{\c&HE4EDF2&} almost seven
+Dialogue: 0,0:01:08.66,0:01:09.11,C,,0,0,0,,{\pos(540,1400)\fs96}there are {\c&H41A4D9&}almost{\c&HE4EDF2&} seven
+Dialogue: 0,0:01:09.11,0:01:09.51,C,,0,0,0,,{\pos(540,1400)\fs96}there are almost {\c&H41A4D9&}seven{\c&HE4EDF2&}
+Dialogue: 0,0:01:09.51,0:01:09.92,C,,0,0,0,,{\pos(540,1400)\fs94\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}thousand{\c&HE4EDF2&} Burger Kings.
+Dialogue: 0,0:01:09.92,0:01:10.20,C,,0,0,0,,{\pos(540,1400)\fs94}thousand {\c&H41A4D9&}Burger{\c&HE4EDF2&} Kings.
+Dialogue: 0,0:01:10.20,0:01:10.67,C,,0,0,0,,{\pos(540,1400)\fs94}thousand Burger {\c&H41A4D9&}Kings.{\c&HE4EDF2&}
+Dialogue: 0,0:01:10.77,0:01:10.90,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}And{\c&HE4EDF2&} they're still
+Dialogue: 0,0:01:10.90,0:01:11.10,C,,0,0,0,,{\pos(540,1400)\fs104}And {\c&H41A4D9&}they're{\c&HE4EDF2&} still
+Dialogue: 0,0:01:11.10,0:01:11.34,C,,0,0,0,,{\pos(540,1400)\fs104}And they're {\c&H41A4D9&}still{\c&HE4EDF2&}
+Dialogue: 0,0:01:11.34,0:01:11.71,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}selling{\c&HE4EDF2&} Jim's
+Dialogue: 0,0:01:11.71,0:01:12.08,C,,0,0,0,,{\pos(540,1400)\fs104}selling {\c&H41A4D9&}Jim's{\c&HE4EDF2&}
+Dialogue: 0,0:01:12.08,0:01:12.30,C,,0,0,0,,{\pos(540,1400)\fs104\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H41A4D9&}big{\c&HE4EDF2&} burger.
+Dialogue: 0,0:01:12.30,0:01:12.79,C,,0,0,0,,{\pos(540,1400)\fs104}big {\c&H41A4D9&}burger.{\c&HE4EDF2&}
