@@ -32,6 +32,13 @@ class Cenas(Doc):
         s.tmp = f"/tmp/motor_v2/{os.path.basename(s.pasta)}_{formato}"; os.makedirs(s.tmp, exist_ok=True)
         s._gl = {}; s._monta()
 
+    def clip(s, i, src, par, dur, t, t0):
+        # o motor/doc.py guarda o clipe só por formato + número da cena; aqui a chave inclui o arquivo, para um vídeo não herdar o desenho de outro
+        st = os.stat(src); k = f"{os.path.abspath(src)}|{st.st_mtime_ns}|{st.st_size}|{par}|{dur:.3f}"; n = s.name
+        s.name = f"{n}_{hashlib.md5(k.encode()).hexdigest()[:12]}"
+        try: return super().clip(i, src, par, dur, t, t0)
+        finally: s.name = n
+
     # ---------- storyboard -> cenas ----------
     def quando(s, em, bloco):
         return 0.0 if em in ("inicio", 0) else s.TL.A(bloco, em) if em else s.TL.START[bloco]
