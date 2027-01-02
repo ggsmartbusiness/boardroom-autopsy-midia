@@ -24,9 +24,10 @@ A partir de 14/3/2027 (horário de verão dos EUA) manter os mesmos horários de
 | 2027-01-03 | short Toys R Us, Charles Lazarus (teste) | — | — | — | GvBk_ekbAyg (história, curto, 39,5 s; videos/2027-01-03-toys-r-us-historia) |
 | 2027-01-04 | short Starbucks (teste) | — | — | — | UyTmVRhNmgE (lista: mitos, curto, 37,5 s; videos/2027-01-04-starbucks-mitos) |
 | 2027-01-05 | short Burger King, Jim McLamore (teste) | — | — | — | MTGz-2ez-9M (história, longo, 73,4 s; videos/2027-01-05-burger-king-historia) |
+| 2027-01-06 | short Krispy Kreme (teste) | — | — | — | iAc9CL2xshY (lista: comparação, longo, 69,0 s; videos/2027-01-06-krispy-kreme-comparacao) |
 | 2027-01-09 | #010 Spirit Airlines (longo) + short Crumbl (teste) | roteiro pronto, aguardando a aprovação da pessoa (videos/2027-01-09-spirit-airlines) | — | — | a produzir (história, longo) |
 
-**Teste de shorts, 31/12/2026 a 13/01/2027:** 1 short por dia, só às 22:00 de Brasília (01:00 UTC do dia seguinte). 31/12 e 01/01 são história; a partir de 02/01 são dois formatos: dias pares, lista (números, mitos ou comparação); dias ímpares, história de uma pessoa. Próximo a produzir: 06/01, Krispy Kreme (comparação, longo). Regras e calendário: `/mnt/project-files/boardroom-autopsy/teste-shorts/plano.md`.
+**Teste de shorts, 31/12/2026 a 13/01/2027:** 1 short por dia, só às 22:00 de Brasília (01:00 UTC do dia seguinte). 31/12 e 01/01 são história; a partir de 02/01 são dois formatos: dias pares, lista (números, mitos ou comparação); dias ímpares, história de uma pessoa. Próximo a produzir: 07/01, KFC, Harland Sanders (história, curto). Regras e calendário: `/mnt/project-files/boardroom-autopsy/teste-shorts/plano.md`.
 A capa do longo da Toys R Us (9v8_3rPq3n0) foi trocada em 28/12, assim como as dos 8 longos já publicados: não subir as antigas de volta.
 
 Plano anterior ao teste (ver canal/ROTINA.md): longo diário até 24/12; a partir de 26/12, longo só aos sábados (20-25 min) e 3 shorts todos os dias.

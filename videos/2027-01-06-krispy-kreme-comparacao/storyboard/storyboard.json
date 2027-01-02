@@ -1,0 +1,505 @@
+{
+ "titulo": "Krispy Kreme, then vs now",
+ "tipo": "short",
+ "quadro": "Then vs Now",
+ "trilha": [
+  "covert-affair"
+ ],
+ "viradas": [
+  "But by the fall"
+ ],
+ "respiro": 0.5,
+ "cenas": [
+  {
+   "em": "inicio",
+   "tipo": "foto",
+   "imagem": "box",
+   "quadro": "geral",
+   "camera": "soco",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "gancho": "Hottest brand to *-$524M*"
+  },
+  {
+   "em": "What happened",
+   "tipo": "foto",
+   "imagem": "conc5",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.53,
+    0.45
+   ]
+  },
+  {
+   "em": "Then: it's 2003",
+   "tipo": "foto",
+   "imagem": "ponce",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.72,
+    0.45
+   ],
+   "legenda": [
+    "THEN",
+    "2003"
+   ]
+  },
+  {
+   "em": "calls it the",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "The *hottest brand* in America",
+    "rotulo": "Fortune, July 2003"
+   },
+   "transicao": "zoom",
+   "fundo": "neon"
+  },
+  {
+   "em": "Now: it's selling",
+   "tipo": "foto",
+   "imagem": "hq",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "legenda": [
+    "NOW",
+    "Winston-Salem headquarters"
+   ]
+  },
+  {
+   "em": "In December 2026",
+   "tipo": "foto",
+   "imagem": "canada",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "legenda": [
+    "Canada",
+    "Sold in December 2026"
+   ]
+  },
+  {
+   "em": "for about sixty",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 60,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "Canadian business sold, about",
+    "em": "sixty million"
+   },
+   "transicao": "zoom",
+   "fundo": "canada"
+  },
+  {
+   "em": "Then: a new",
+   "tipo": "foto",
+   "imagem": "conc10",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "legenda": [
+    "THEN",
+    "Opening day was an event"
+   ]
+  },
+  {
+   "em": "In Brick",
+   "tipo": "foto",
+   "imagem": "hat",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "legenda": [
+    "Brick, N.J.",
+    "Opened July 2003"
+   ]
+  },
+  {
+   "em": "dozens of people",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Camped out *overnight*"
+   },
+   "transicao": "zoom",
+   "fundo": "conc8"
+  },
+  {
+   "em": "Now: that store",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "That store? *Gone.*",
+    "rotulo": "Brick, New Jersey"
+   },
+   "transicao": "deslizar",
+   "fundo": "hat"
+  },
+  {
+   "em": "Then: you went",
+   "tipo": "foto",
+   "imagem": "prod",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "legenda": [
+    "THEN",
+    "You went to the doughnut"
+   ]
+  },
+  {
+   "em": "You saw the",
+   "tipo": "foto",
+   "imagem": "conc8",
+   "quadro": "medio",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.87,
+    0.45
+   ]
+  },
+  {
+   "em": "and you got",
+   "tipo": "foto",
+   "imagem": "dozen",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Now: the doughnut",
+   "tipo": "foto",
+   "imagem": "truck",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "legenda": [
+    "NOW",
+    "The doughnut comes to you"
+   ]
+  },
+  {
+   "em": "At the end of 2025",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "texto": "235",
+    "rotulo": "hot light shops in the U.S.",
+    "em": "two hundred and thirty-five",
+    "olho": "End of 2025"
+   },
+   "transicao": "zoom",
+   "fundo": "conc3"
+  },
+  {
+   "em": "of those hot",
+   "tipo": "foto",
+   "imagem": "conc8",
+   "quadro": "geral",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.87,
+    0.45
+   ]
+  },
+  {
+   "em": "and more than",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 7000,
+    "sufixo": "+",
+    "rotulo": "U.S. delivery spots",
+    "em": "seven thousand",
+    "olho": "End of 2025"
+   },
+   "transicao": "corte",
+   "fundo": "truck2"
+  },
+  {
+   "em": "in stores like",
+   "tipo": "foto",
+   "imagem": "wm",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "and Target",
+   "tipo": "foto",
+   "imagem": "target",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Then: thirty-three",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 33,
+    "prefixo": "$",
+    "sufixo": "M",
+    "rotulo": "profit in fiscal 2003",
+    "em": "thirty-three million",
+    "olho": "Then"
+   },
+   "transicao": "deslizar",
+   "fundo": "neon"
+  },
+  {
+   "em": "in profit",
+   "tipo": "foto",
+   "imagem": "ponce",
+   "quadro": "medio",
+   "camera": "sobe",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.72,
+    0.45
+   ]
+  },
+  {
+   "em": "Now: a loss",
+   "tipo": "anima",
+   "modelo": "numero",
+   "dados": {
+    "valor": 524,
+    "prefixo": "-$",
+    "sufixo": "M",
+    "rotulo": "net loss in 2025",
+    "em": "five hundred and twenty-four",
+    "olho": "Now",
+    "cor": "red"
+   },
+   "transicao": "deslizar",
+   "fundo": "ws"
+  },
+  {
+   "em": "Most of it",
+   "tipo": "foto",
+   "imagem": "ws",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "Then: in 2024",
+   "tipo": "foto",
+   "imagem": "mcd",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.7,
+    0.45
+   ],
+   "legenda": [
+    "THEN",
+    "March 2024"
+   ]
+  },
+  {
+   "em": "agreed to sell",
+   "tipo": "foto",
+   "imagem": "glazed",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "em": "Now: that deal",
+   "tipo": "anima",
+   "modelo": "impacto",
+   "dados": {
+    "texto": "Deal *over*",
+    "rotulo": "July 2025"
+   },
+   "transicao": "deslizar",
+   "fundo": "mcd",
+   "som": "impacto"
+  },
+  {
+   "em": "Krispy Kreme said",
+   "tipo": "foto",
+   "imagem": "truck2",
+   "quadro": "geral",
+   "camera": "esquerda",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "in line with demand",
+   "tipo": "foto",
+   "imagem": "delta",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "em": "But by the",
+   "tipo": "foto",
+   "imagem": "conc7",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "flash",
+   "cor": true,
+   "foco": [
+    0.35,
+    0.5
+   ],
+   "legenda": [
+    "Fall 2026",
+    "Losses shrinking"
+   ]
+  },
+  {
+   "em": "and the company",
+   "tipo": "foto",
+   "imagem": "conc4",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "em": "So what changed",
+   "tipo": "foto",
+   "imagem": "sign1",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "zoom",
+   "cor": true,
+   "foco": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "em": "People used to",
+   "tipo": "foto",
+   "imagem": "conc8",
+   "quadro": "geral",
+   "camera": "direita",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "em": "Now they can",
+   "tipo": "foto",
+   "imagem": "wm",
+   "quadro": "medio",
+   "camera": "direita",
+   "transicao": "deslizar",
+   "cor": true,
+   "foco": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "em": "on the way",
+   "tipo": "foto",
+   "imagem": "milk",
+   "quadro": "geral",
+   "camera": "aproxima",
+   "transicao": "corte",
+   "cor": true,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
